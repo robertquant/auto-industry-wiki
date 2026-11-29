@@ -1,7 +1,7 @@
 ---
 title: 换电模式 (NEV Battery Swap)
 created: 2026-08-09
-updated: 2026-11-16
+updated: 2026-11-29
 type: concept
 tags: [ev-tech, battery-tech, trend, ecosystem]
 sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md]
@@ -144,3 +144,7 @@ sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily
 - **极狐贝塔 S3 激光换电版 7.88 万（电池租用）上市**（[[baic]]）：宁德巧克力换电、99 秒换电、CLTC 535km——宁德换电标准下探 **8 万级**（激光雷达+城区 NOA 同步下放）；「极+时代」生态同步发布、2027 极狐全系推换电版
 - **蔚来黑河极寒换电站**（晨报 11/16）——换电体系向 -30℃ 级极寒工况验证延伸（[[nio]]）
 - 判断：**换电 2026H2 出现成本重构迹象**——巧克力降本把购入门槛打到 8 万内（车电分离）+ 极寒验证补场景短板：换电从「蔚来高端专属」向「平价+全气候」双扩张（对照 [[battery-swap-vs-ultra-fast-charging]] 的资产重/标准难两大质疑，低价车型放量是网络利用率的前提）
+
+## 2026-11-29 补充：首个纯电商用车底盘换电互换国标发布（晚报）
+- **QC/T 1325-2026 发布**（宁德时代牵头起草）：统一电池系统、换电机构、电气/冷却接口与通信协议——重卡换电「互联互通」铺路（新能源重卡 10 月渗透率已达 57.13%，[[2026-11-market-weak-start]]）
+- 判断：商用车换电标准化 = 换电网络利用率解绑的关键一步（[[catl]] 巧克力换电站 2520 座语境）——标准互换解决「资产重/标准难」质疑的商用侧（对照 [[geely-nio-swap-alliance]] 乘用车侧标准共建）

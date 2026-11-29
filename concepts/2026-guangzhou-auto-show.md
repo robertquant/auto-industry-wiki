@@ -1,7 +1,7 @@
 ---
 title: 广州车展 2026
 created: 2026-11-22
-updated: 2026-11-28
+updated: 2026-11-29
 type: concept
 tags: [trend, ecosystem, vehicle, sales]
 sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-evening.md, daily-news/2026-11-25-gasgoo-evening.md]
@@ -50,3 +50,9 @@ sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-
 - 交付兑现：一汽-大众 ID. AURA T6 订单破 5 万/交付 2 万辆（[[volkswagen]]）、广汽丰田铂智 20 万辆交付+Momenta R7 升级（[[gac-toyota]]）、上汽大通 RoboVAN 交付破万（[[autonomous-logistics-vehicle]]）、东风日产 NX7 上市 3 小时订单破万（[[nissan]]）、小米澎程累计交付破 6 万（[[xiaomi-auto]]）
 - 供应链签约：旗新动力×祺盛动力（对冲关税）、奔驰中国×北京奔驰合营（公示至 12/6，[[mercedes-benz]]）、途虎×郑州日产
 - 判断：车展价值从「首发声量」转向「订单与交付的转化场」——媒体日冷清不是行业冷清，是发布渠道迁移（广州→线上/生态大会/品牌自办）
+
+## 11/29 第三天：「叙事权换手」定局——首发权回流传统车企
+- **蔚小理零集体无全新首发**（晨报口径）：1106 台展车/首发 115 台/新能源 64%——首发权回流传统车企（红旗 H9、奕境 X9、宝马 i3、东风奕派 EP7 同日落地，[[hongqi-h9]]/[[imjing-x9]]/[[bmw]]）；华为乾崑独占半馆 + 宁德加码换电生态（[[huawei-auto]]、[[catl]]）
+- 新势力转向体系能力叙事：小米 11 月交付 6 万+（[[xiaomi-auto]]）、零跑 Q3 财报连续盈利（[[leapmotor]]）、小鹏 IRON 商业化时间表（[[xiaopeng]]）
+- 比亚迪第二海豹 07 13.59 万起（云辇-M 下放 13 万级）+ 海鲸锚定 30 万级（[[byd]]、[[byd-hai-jing]]）——「配置下放+旗舰上探」双线挤压
+- 判断：广州车展 2026 的完整叙事 = 传统车企「用中国供应链新车」回归发布主场、新势力「用财报和全球化」离开展台——车展从产品擂台变成供应链公开展（[[2026-paris-auto-show]] 对照）

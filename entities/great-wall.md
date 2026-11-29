@@ -1,7 +1,7 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-11-24
+updated: 2026-11-29
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
@@ -83,3 +83,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 
 ## 2026-11-23 更新：Hi4 全场景动力架构累计破 70 万辆
 - **Hi4 全场景动力架构累计破 70 万辆**（晚报口径）——长城插混技术路线规模化验证（对照 [[hybrid-efficiency-principle]]、[[changan]] 等混动阵营）
+
+## 2026-11-29 补充：大狗 PLUS HEV 上市 12.18-13.18 万（晚报）
+- **大狗 PLUS HEV 上市**（11/28）：限时 12.18-13.18 万、Hi2/Hi4 两套混动 + 无图 NOA——混动+智驾双下放 12 万级城市通勤/轻越野市场
+- 判断：长城在坦克百万辆（11/24 已录）的高端化之外，用大狗 PLUS 守住 10-13 万燃油基盘——Hi4 架构（累计 70 万辆）的边际成本红利持续兑现

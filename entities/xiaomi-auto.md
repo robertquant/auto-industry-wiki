@@ -1,7 +1,7 @@
 ---
 title: 小米汽车 (Xiaomi Auto)
 created: 2026-08-19
-updated: 2026-11-26
+updated: 2026-11-29
 type: entity
 tags: [oem-cn, vehicle, sales, export]
 sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -138,3 +138,7 @@ sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily
 - **纽北限量版套件下放量产选装**：DRS 鹅颈尾翼、宽体套件、碳纤维前铲 + 新增**两座赛道版**——赛道叙事从「限量图腾」变「量产选装」
 - 电池：宁德时代三元锂（[[catl]]）；预计 **2027 Q2 上市**、价格或上调
 - 判断：性能旗舰改款延续「SU7 Ultra 树标杆、SU7/YU7 走量」双轨；2027 Q2 节点与 2027 进欧洲（11/3 已录）同期——Ultra 承担「高性能出海名片」角色（[[xiaomi]]、[[china-oem-europe-top10-2026]]）
+
+## 2026-11-29 更新：11 月交付 6 万+、累计 88.4 万冲年底百万（晨报）
+- **11 月预计交付 6 万+**（爬坡目标兑现）、累计 88.4 万——年底百万辆仅剩约 11.6 万缺口（12 月需 11.6 万+，挑战仍大）
+- 判断：双车（SU7+YU7）+ 澎程增程线（[[xiaomi-pengcheng]]）形成「纯电+增程」双供给，冲百万的关键变量是澎程交付爬坡（对照 11/28 已录澎程累计破 6 万，[[2026-guangzhou-auto-show]]）；与 2027 出海欧洲节奏（11/3 已录）构成「先量后洋」路径（[[china-oem-europe-top10-2026]]）

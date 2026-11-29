@@ -1,7 +1,7 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-11-24
+updated: 2026-11-29
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md]
@@ -276,3 +276,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 ## 2026-11-23 更新：与欧宝 1 亿欧元工程大单（C 级 SUV）
 - **11/20 签约 1 亿欧元工程开发合同**：为欧宝开发 C 级 SUV（2028 上市）——从「共线生产」（[[stellantis]] 萨拉戈萨 B10，10/16 已录）升级为**反向技术输出**：Stellantis 在华之外依赖零跑技术输血
 - 判断：技术资产开始独立计价——「工程服务费」模式 = 中国车企欧洲第二收入曲线（对照 [[geely]]×[[renault]] 平台输出、[[horse-powertrain]]）；与 [[eu-hybrid-export-caps-2026]] 配额约束下「纯电免疫+本地化强化」逻辑互证
+
+## 2026-11-29 更新：Q3 财报连续盈利 + B05 西班牙纯电注册登顶（晨报）
+- **Q3 财报**：营收 317 亿（+63%）、交付 31 万台（+78%）、出口 6.33 万（+264%、占 20.4%）——连续盈利，新势力唯一「量利双增+出口高占比」样本
+- **B05 西班牙市场登顶**：11 月前 12 天纯电注册第一（4502 辆，压过 Model Y）——萨拉戈萨本地化生产（10/16 已录）+ 性价比路线的欧洲验证（[[china-oem-europe-top10-2026]]）；B10 已在萨拉戈萨量产
+- 判断：出口占比 20.4% + 西班牙本土登顶 = 「本地化生产→市场第一」闭环首次在欧洲兑现（对照 [[stellantis]] 合作输出模式）；中国军团欧洲份额 14.8%（晨报口径，[[china-oem-europe-top10-2026]]）的最大单品牌贡献者之一

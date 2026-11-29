@@ -1,7 +1,7 @@
 ---
 title: 世界模型
 created: 2026-05-01
-updated: 2026-11-28
+updated: 2026-11-29
 type: concept
 tags: [adas, l4, world-model]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-01.md, memory/2026-05-08.md, memory/2026-05-09.md, memory/2026-05-29.md, raw/articles/2026-05-30-ai-panorama.md, memory/2026-06-13.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-25-daily-digest.md]
@@ -191,3 +191,8 @@ VLA和世界模型不是替代或配合关系，而是**不同维度**的东西�
 
 ## 2026-11-28 补充：NWM 3.0 训练侧量化（AI 日报口径）
 - 数据量 **7 倍**、训练效率 **5 倍**（对照 11/26 已录推理侧：隐空间单步推演快 100 倍/端侧注意力算力 ↓36 倍）——训练侧+推理侧双端领先（[[nio]]）
+
+## 2026-11-29 补充：小米世界模型 2.0——因果 DiT + PAI-Bench 双第一（AI 日报）
+- **小米世界模型 2.0（11/27 发布）**：1260 万段视频语料、1-7 路摄像头输入、统一因果 DiT；闭环仿真碰撞率 1.2%→**0.4%**；门控线性注意力单层 7.15 倍提速、因果生成 3.72 倍；**PAI-Bench-G 驾驶 78.0 / 机器人 77.1 双第一**；交付 20 万+ clips 合成数据
+- 解读：小米把世界模型做成「智驾+机器人」共享底座（对照 [[xiaopeng]] RSI、[[nio]] NWM 3.0）——三家路线差异：蔚来打时延工程、小鹏打隐空间推演、小米打因果生成+统一架构（[[vla-world-model]]）；碰撞率 0.4% 指向「仿真闭环内的安全验证」新指标（[[training-loop]]）
+- 判断：世界模型竞争从「效果演示」全面进入「工程效率+安全指标」量化阶段（[[world-model]] 主线：生成效果→时延→因果一致性）

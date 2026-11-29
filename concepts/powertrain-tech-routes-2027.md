@@ -1,7 +1,7 @@
 ---
 title: 动力总成技术路线窗口（2027-28）
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-11-29
 type: concept
 tags: [ev-tech, battery-tech, trend, supply-chain]
 sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md]
@@ -30,6 +30,10 @@ sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily
 ## 电池路线（同周 CBIS2026）
 - **聚合物基固态**路线在 CBIS2026 声势上升，与硫化物路线形成路线之争（[[solid-state-battery]]）
 - 云山动力预测 **2030 年大圆柱市场规模 834GWh**——大圆柱 vs 方壳产能路线分歧持续（[[global-battery-market-2026]]）
+
+## 2026-11-29 补充：能耗限值 GB 36980.1 实施——效率从营销项变合规项（晚报）
+- 盖世研究院口径：前 9 月扁线电机占比 95.6%、碳化硅渗透率超 30%（1-7 月装机时效数据对照）——部件红利见顶、系统价值重估；**GB 36980.1 能耗限值实施后效率成为合规门槛**，典型纯电车仅 67% 电能到达车轮
+- 判断：能耗合规制替代营销制——「效率卷面」从供应商话术变成整车准入红线（[[hybrid-efficiency-principle]] 对照、[[auto-industry-profit-2026]] 利润挤压语境下成本重构再加速）
 
 ## 判断
 2027-28 是动力总成技术节奏窗口：SiC 平面化降价、铝线电机验证、HEV 出海定位、聚合物固态产业化四条线并行——供应商与车企的路线押注将在 2027 年产品周期兑现，需跟踪各路线量产时间表与装车数据（[[forecast-tracker]] 类追踪机制）。

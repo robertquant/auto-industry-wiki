@@ -1,7 +1,7 @@
 ---
 title: 深蓝汽车 (Deepal)
 created: 2026-06-15
-updated: 2026-11-26
+updated: 2026-11-29
 type: entity
 tags: [changan, china, ev, erev, adas]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-06-15.md, raw/articles/2026-10-07-daily-digest.md]
@@ -88,3 +88,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-06-15.md, raw/art
 ## 2026-11-26 更新：深蓝 L07 AI 激光版上市——激光雷达全系标配（广州车展）
 - **深蓝 L07 AI 激光版上市**（广州车展 11/27 窗口，见 [[2026-guangzhou-auto-show]]）：**一段式端到端 + 世界行为模型**（东风/长安系同源技术栈趋势，对照 [[dongfeng]] 10/30 已录）、**全系标配激光雷达**、**豆包大模型座舱**（[[volcengine]] 延续）
 - 判断：继 S07 AI 激光版 14.99 万（10/2 已录）后 L07 再验证「激光雷达标配化」——与零跑 Lafa5 激光雷达下探 10 万级（[[leapmotor-lafa5]]）同频，激光雷达重回中低端标配（[[lidar-penetration]]、[[speedtron]]）
+
+## 2026-11-29 补充：L07/S07 AI 激光版定价落地 + 订阅免费 OTA（AI 日报）
+- **L07/S07 AI 激光版 14.99 万起**（激光雷达+27 传感器）、**2027 订阅开通免费 OTA**——「激光雷达标配」+「订阅转免费」双下放：智驾订阅制商业化在中国市场进一步收缩（对照 [[huawei-ads]] 乾崑订阅模式语境）
+- 判断：长安系（[[changan]]）用「硬件全配+软件免费」抢 L3 准入前窗口的存量心智（[[l3-architecture-preemption-2026]]）——激光雷达中低端标配化（[[lidar-penetration]]）继续由央企系放量

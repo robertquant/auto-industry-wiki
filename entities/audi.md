@@ -1,7 +1,7 @@
 ---
 title: 奥迪 (Audi)
 created: 2026-10-23
-updated: 2026-11-20
+updated: 2026-11-29
 type: entity
 tags: [oem-eu, strategy, sales]
 sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md]
@@ -65,6 +65,10 @@ sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-
 - 关联：[[volkswagen]]（母集团）、[[saic]]（上汽合资盘）
 
 ## 2026-11-13 更新：AUDI DAY 2026——「世界智驾」+ 中国原生叙事
+
+## 2026-11-29 补充：长春 PPE 产能利用率 <10%、年亏约 36.3 亿（晨报）
+- **长春 PPE 工厂产能利用率不足 10%**，年亏损约 36.3 亿——PPE 平台（Q6 e-tron 家族）在华滞销的直接财务化（[[volkswagen]] 在华交付 -30.2% 的豪华端镜像）
+- 判断：PPE 空转 = 德系「平台先行、油车续命」在华策略的反例教材——E7X（11/13 已录，四方合作+900V+Momenta R7）承载奥迪中国翻盘，但产能错配的修复成本正在吃掉利润（对照 [[bmw]] i3 24.99 万起的定价激进程度）
 
 - **AUDI DAY 2026 于 11/13 晚 19:00 举行**：上汽奥迪 E7X / E5 Sportback 家族焕新登场，奥迪以「世界智驾」为主题——外资豪华首次用「中国原生」叙事打智驾牌（[[momenta]]、[[foreign-automakers-chinese-ad]]）
 - **E7X 特别版全系标配 900V 平台**（盖世 11/13 披露）+ 主打智能化升级——奥迪在华「电动化 + 智能化」双线提速信号

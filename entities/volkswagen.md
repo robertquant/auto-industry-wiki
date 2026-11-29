@@ -1,7 +1,7 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-11-28
+updated: 2026-11-29
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -356,5 +356,11 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 一汽-大众 ID. AURA L5 纯电掀背家轿开启预订：580 Plus/Pro/Max 三版本、双C架构（CMP+CEA）。AURA 系列在 T6（中型SUV）登顶之后的第二款走量车型——大众在华新能源产品密度继续加密（关联 [[id-era-5x]]）。
 
 ## 2026-11-28 更新：前三季营业利润仅 0.71 亿欧（-98.7%）、在华交付 -30.2%（晨报）
+
+## 2026-11-29 补充：裁员推进 + 基尔研究所「把大众卖给中国人」（晨报）
+- **10 万人裁员推进**（10/13 已录目标）；奥迪长春 PPE 工厂产能利用率 <10%、年亏约 36.3 亿（[[audi]]）——「德国高薪模式」坍塌的另一面是中国合资产能空转
+- **基尔世界经济研究所公开建议「把大众卖给中国人」**——德国主流智库把「卖身」写进政策讨论，象征意义大于现实：大众在华合资/技术合作已深度绑定中国供应链（ID.ERA 5X 两周订单破万，[[id-era-5x]]），但「主权车企」叙事在财务现实面前松动（对照 [[euro-stoxx-50-exit]]、[[q3-2026-earnings-season]]）
+- 晚报补充：广州车展展出 14 款新能源（今年已推 12 款）、大众安徽「与众」矩阵 1 款→4 款覆盖 A-B 级
+- 判断：前三季利润 -98.7% + 裁员 10 万 + 智库「卖身建议」= 大众的德国成本结构与中国市场叙事同时进入终局清算期（[[japanese-automaker-crisis-2026]] 同构）
 - 营业利润口径补充：前三季 0.71 亿欧、同比 **-98.7%**（对照 11/12 已录「Q3 经营亏损 58 亿欧、前 9 个月经营利润仅 0.1 亿欧」——两个口径均近归零，量级一致）
 - **在华交付 -30.2%**（前三季）——在华失速与 ID. AURA T6 新能源爆款（10 月 1.2 万辆已录）并行：结构性下滑+结构性爆款并存，合资转型「定点爆破」（[[id-era-5x]]、[[courizon]]）

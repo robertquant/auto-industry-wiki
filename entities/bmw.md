@@ -1,7 +1,7 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-11-26
+updated: 2026-11-29
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -225,5 +225,10 @@ Neue Klasse平台首款车型iX3市场反响超预期——订单逼近10万辆�
 - **召回扩大**：进口 5 系(1482)/8 系(1239)传动轴花键磨损（晨报口径）——品控风险延续
 
 ## 2026-11-26 补充：iX3 利润率指引 -0.5%~0.5%（晨报）
+
+## 2026-11-29 更新：新世代 i3 上市价落定 + R7 全系标配（晨报/晚报）
+- **新世代 i3 广州车展上市 24.99-31.99 万**（11/27 上市补全定价）：第六代 eDrive 全系标配、800V 高压平台、CLTC 708-1028km；40L/50L 搭载大圆柱电池，10%-80% 快充约 21 分钟（对照 [[bmw-i3-50]] 实测 1213km 纪录）
+- **Momenta 联合开发智驾辅助全系标配（R7 架构）**（[[momenta]]）——与 iX3（11/25 已录）同为「中国智驾供应链定义德系豪华智能化」产品线；**2027.1 交付**、全国统一价模式
+- 判断：i3 24.99 万起 = 德系「无退路」定价实证（晨报判断：能否跟住零跑奇瑞的欧洲定价压力测试）——ABB 纯电三系（[[mercedes-benz]] 纯电 E 级/[[audi]] E7X）进入中国供应链定价时代（[[china-tech-reverse-export]]）
 - **晨报口径**：新世代 iX3 国产上市 26.99 万起（11/23-25 已录），**利润率指引 -0.5%~0.5%**——26.99 万定价下单车利润贴近盈亏平衡线（对照 [[volkswagen]] 前 9 个月经营利润 0.1 亿欧、[[mercedes-benz]] 利润率 2.5%）
 - 判断：德系在华电动化「以利润换份额」进入指引化——豪华品牌纯电国产化定价普遍贴成本（[[entry-ev-profit-crisis]]）

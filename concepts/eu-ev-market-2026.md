@@ -1,7 +1,7 @@
 ---
 title: 欧洲EV市场2026
 created: 2026-07-02
-updated: 2026-10-23
+updated: 2026-11-29
 type: concept
 tags: [sales, trend, policy, prediction]
 sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md]
@@ -128,3 +128,8 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 - **瑞银：中国品牌年内欧洲份额或冲 20%**（8 月止 9.9% 口径）——关税加码（欧盟拟议对 EV 加税、英国拟跟进，见 [[eu-70x70-rule]]）前提下仍看翻倍
 - 驱动：本地化产能（匈牙利/西班牙工厂）+ 平价产品矩阵（[[leapmotor]] B10、[[byd]]）在油价高企窗口抢份额
 - 判断：预测若兑现，「每 3 辆 BEV 1 辆中国品牌」（10/8）将升级为「每 4-5 辆新车 1 辆中国品牌」——巴黎车展（[[2026-paris-auto-show]]）与瑞银预测互为验证节点
+
+## 2026-11-29 更新：10 月纯电单月首超油+柴总和——历史拐点（晨报）
+- **10 月欧盟纯电注册 27.98 万辆（+61.4%），单月首超汽油+柴油总和**——电气化从「渗透率叙事」进入「绝对量超越」阶段（对照 10/23 已录：前 9 月纯电份额 22.7%）
+- **中国军团欧洲份额升至 14.8%**：奇瑞 +150.8%、零跑 +246.4%、比亚迪 +118.9%、小鹏 +165.3%（细分见 [[china-oem-europe-top10-2026]]）
+- 判断：纯电绝对量反超 + 中国军团 14.8% 双重叠加 → **2027 年欧洲成为中外正面对撞主战场**（晨报判断）——德系纯电 E 级/i3（[[mercedes-benz]]、[[bmw]]）定价跟不住零跑奇瑞，本土化承诺（[[china-tech-reverse-export]]）只是防守起点

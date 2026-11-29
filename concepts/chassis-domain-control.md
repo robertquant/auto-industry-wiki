@@ -1,7 +1,7 @@
 ---
 title: 底盘域控 (Chassis Domain Control)
 created: 2026-10-06
-updated: 2026-11-19
+updated: 2026-11-29
 type: concept
 tags: [ev-tech, trend, system]
 sources: [raw/articles/2026-10-06-daily-digest.md, raw/articles/2026-10-17-daily-digest.md]
@@ -57,3 +57,7 @@ sources: [raw/articles/2026-10-06-daily-digest.md, raw/articles/2026-10-17-daily
 - **电控减振器 1-10 月装车 293.4 万套、渗透率 19.5%**（安致科技，第六届汽车AI智能底盘大会 11/18-19）；双阀装车 26.7 万套，明年量产双阀减振器、液压互联全主动悬架 2027 量产
 - **比博斯特、格陆博推进干式 EMB 与线控转向**——四重冗余 EMB 被视为 L4 级方向（[[emb-electromechanical-brake]]）
 - 判断：线控底盘进入产业化元年（对照 11/19 已录长城协同控制/交大直驱线控转向）——「物理AI重塑底盘」从概念到装车量
+
+## 2026-11-29 补充：2030 线控制动 90%/智能悬架 40% 预测（晚报，底盘大会口径）
+- **盖世研究院预测 2030 年：线控制动渗透率逼近 90%、智能悬架超 40%、市场规模破千亿**（第六届汽车AI智能底盘大会 11/28）——线控底盘从「L3/L4 刚需」升级为「标配渗透」赛道（对照 [[emb-electromechanical-brake]] EMB 最后拼图判断）
+- 判断：底盘域控（[[chassis-domain-control]] 主线）的量价齐升窗口与智驾下沉（[[lidar-penetration]]）同步——底盘成为继座舱、智驾之后的第三大内卷战场
