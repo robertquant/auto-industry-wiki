@@ -1,11 +1,16 @@
 ---
 title: 捷豹路虎 (Jaguar Land Rover)
 created: 2026-05-02
-updated: 2026-11-28
+updated: 2026-11-30
 type: entity
 tags: [jaguar, landrover, jlr, europe, tata]
-sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md]
+sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
+
+## 2026-11-30 补充：塔塔母子宫斗升级 + 纯电揽胜 GT 订单近 5000 份（晨报）
+- **塔塔母子公司治理冲突升级**——JLR 作为塔塔最大海外资产成为博弈焦点（对照 11/28 美国产卫士产能防守）
+- **纯电 Range Rover GT 订单近 5000 份**——启动预订后的首个订单数据点（对照 Range Rover Electric 反复跳票）；订单量级验证「纯电旗舰」在高端客群的接受度
+- 判断：母子宫斗 = JLR 转型期（Type 01/揽胜 GT 2027 窗口）的最大治理变量——资本层面不确定性与产品节奏并行
 
 ## 概述
 

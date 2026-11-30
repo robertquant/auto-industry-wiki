@@ -1,13 +1,19 @@
 ---
 title: 中欧混动出口协议（2026-10）
 created: 2026-10-10
-updated: 2026-11-24
+updated: 2026-11-30
 type: concept
 tags: [policy, export, europe, strategy, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, daily-news/2026-10-10-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-01-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, daily-news/2026-10-10-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 中欧混动出口协议（2026-10）
+
+## 2026-11-30 补充：12/1 正式生效坐实 + 小摩测算（晨报）
+- **12/1 生效坐实**：200 天临时保障措施至 2027/6/18、中国配额 191,780 辆（年化约 35 万）——欧方初稿仅 7 万辆、**30 轮谈判翻 5 倍**；超配额直接禁入（条例 (EU)2026/2614，11/24 已录细则）
+- **小摩测算**：若升级为 4 年最终措施，中国混动对欧出口将从约 80 万→35 万辆——**胜负手在 2027 年 6 月终裁**
+- **抢跑同框**：比亚迪滚装船「长沙」号 11/25 靠泊马赛（[[byd]]）——配额生效前的到岸冲量，与配额逻辑是同一事件的两面：短期冲高 → Q1 欧洲渠道库存压力，盯 12 月出口 + 终裁风向
+- 判断：配额从「谈判结果」进入「执行状态」——11/22 研判9 的政策检验期开始，本地化产能（[[byd-hungary-factory]]/[[leapmotor-stellantis]]）爬坡节奏成为配额内份额的唯一变量（[[chinese-oem-export]]）
 
 ## 2026-11-24 细则落地：临时保障措施条例 (EU)2026/2614（晚报）
 - **欧盟委员会 11/24 发布实施条例 (EU)2026/2614**，对部分新型混动乘用车进口实施临时保障措施，**12 月 1 日起生效，最长持续 200 天至 2027/6/18**

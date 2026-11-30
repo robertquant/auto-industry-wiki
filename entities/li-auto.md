@@ -1,13 +1,18 @@
 ---
 title: 理想汽车 (Li Auto)
 created: 2026-08-10
-updated: 2026-11-19
+updated: 2026-11-30
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 理想汽车 (Li Auto)
+
+## 2026-11-30 更新：官宣取消年度改款——两年一深度迭代（晨报）
+- **理想官宣取消年度改款、改为两年一次深度迭代**（2027 年仅 1-2 款新车）——新势力头部第一个公开退出「改款竞赛」
+- 判断：若被跟进 → 改款竞赛降温、供应链订单从「年度小改款」向「平台级大单」集中（[[tier1-mna-consolidation-2026]] 语境）；对理想自身，两年迭代周期与马赫 M100/VLA 2.5 的软件迭代节奏匹配——硬件少改、软件常新（[[li-auto-m100]]、[[vla-model]]）
+- 对照：理想连续 6 个月交付同比下滑（11/15 已录）——取消年度改款既是成本理性也是量价压力下的取舍
 
 ## 概述
 中国新势力车企，以增程路线起家，2026年全面转向"AI+汽车"战略。研发投入120亿（2025），其中AI占比50%达60亿。自研马赫M100芯片（1280 TOPS），VLA模型基于12亿公里数据驱动。

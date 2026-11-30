@@ -1,13 +1,19 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-11-26
+updated: 2026-11-30
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 宁德时代 (CATL)
+
+## 2026-11-30 更新：×华为乾崑换电深度协同——30#巧克力电池 100 度电版（晚报）
+- **乾崑生态大会（11/30）公布×华为乾崑巧克力换电深度协同成果**：宁德发布 **30# 巧克力电池首款 100 度电版**——超 700km 续航、3 秒级零百、99 秒极速换电、10 分钟补能 400km
+- **智能化协同**：换电站侧结合乾崑智驾**车位到车位**能力 + **云端 AI 调度**——车辆在途时提前预判并规划最优补能点；面向 L3/L4 实现**完全无人化补能**（车辆自主判断补能、自动驶入换电站、归位待命）
+- 2027 年 6000 座换电站/297 城目标重申（11/14 已录）——「网络规模（6000 座）+ 产品规格（100 度电）+ 智驾协同（乾崑）」三要素齐备，换电生态 2027 兑现期进入倒计时（[[nev-battery-swap]]、[[yinwang]]）
+- 判断：华为把「智驾找补能点」做成换电网络的调度大脑——补能竞争从「桩站密度」升级为「智驾×调度」的软实力竞争（对照 [[geely-nio-swap-alliance]] 标准战、[[ultra-fast-charging]] 超充阵营）
 
 ## 2026-11-24 更新：POSCO 三年锂协议 + eVTOL 航空电池密集落子（晚报）
 - **× POSCO 三年锂供应协议（2026-2028）**——韩系正极/锂源绑定宁德，供应已启动（上游锁料 + 出海合规背书）

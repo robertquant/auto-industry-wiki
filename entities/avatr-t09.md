@@ -1,10 +1,10 @@
 ---
 title: 阿维塔T09
 created: 2026-10-10
-updated: 2026-11-28
+updated: 2026-11-30
 type: entity
 tags: [vehicle, oem-cn, adas, ev-tech, export]
-sources: [raw/articles/2026-10-10-daily-digest.md]
+sources: [raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 阿维塔 T09
@@ -49,3 +49,7 @@ sources: [raw/articles/2026-10-10-daily-digest.md]
 
 ## 2026-11-28 更新：广州车展中国首秀，锚定 50 万级（晨报）
 - 11/27 广州车展中国首秀：明确锚定 **50 万级**市场（10 月巴黎车展全球首发已录）——华为乾崑首款高端旗舰的中国定价带正式落位（[[huawei-ads]]、[[huawei-auto]]）
+
+## 2026-11-30 补充：量产版广州车展首秀（晚报）
+- **T09 量产版广州车展首秀**（11/27）：50 万级全尺寸豪华 SUV，首发搭载**华为 XMC 3.0 太行智控底盘** + 最新乾崑智驾/鸿蒙座舱；近 5.3 米车身实现约 4.65 米最小转弯半径，**年内上市**
+- 太行智控底盘 = 华为底盘域控（[[chassis-domain-control]]、[[yinwang]] OpenChassis）在量产车型的首发载体之一——「底盘+智驾」打包方案进入 50 万级验证

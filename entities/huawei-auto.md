@@ -1,10 +1,10 @@
 ---
 title: 华为汽车生态 (Huawei Auto)
 created: 2026-09-09
-updated: 2026-11-27
+updated: 2026-11-30
 type: entity
 tags: [tier1, adas, cockpit, ai, ecosystem, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 华为汽车生态 (Huawei Auto)
@@ -153,3 +153,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **小艺多智能体协同**：拒识率 97%+，**A2A 打通支付宝**——Agent 跨应用执行闭环（对照 [[tencent-tai]]、[[di-di-xia]] 生态派）
 - **乾崑×宁德 99 秒换电**（10/19 已录 [[yinwang]]）继续落地：EP7 首发量产（[[dongfeng]]）+ 北京现代签约（[[hyundai]]）
 - 判断：乾崑生态大会的完整拼图——「星驰」把华为方案从高阶（乾崑 ADS）下沉到 L2 走量档，用架构标准化（WEWA）规模化收割存量市场；这对 [[horizon-robotics]]/[[blacksesame]] 等国产智驾芯片商的中低阶市场形成直接挤压（[[lidar-penetration]] 激光雷达标配化语境）
+
+## 2026-11-30 补充：OpenChassis——底盘接口标准化（AI日报）
+- **引望发布 OpenChassis**（乾崑 ADS + XMC 驾控融合原生架构）：与中汽学会/清华/同济共建底盘统一接口规范、面向车企/高校/标准组织开放（[[yinwang]]）——乾崑生态从智驾/座舱扩展到底盘层
+- 判断：华为「智驾（乾崑）+ 座舱（鸿蒙）+ 底盘（OpenChassis）+ 补能（换电协同）」四线生态闭环成形——2027 竞争从单点功能转向生态承载力（[[2026-guangzhou-auto-show]]）

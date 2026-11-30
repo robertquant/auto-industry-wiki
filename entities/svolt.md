@@ -1,10 +1,10 @@
 ---
 title: 蜂巢能源 (SVOLT)
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-30
 type: entity
 tags: [battery, battery-tech, supply-chain, oem-cn]
-sources: [raw/articles/2026-10-29-daily-digest.md]
+sources: [raw/articles/2026-10-29-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 蜂巢能源 (SVOLT)
@@ -41,3 +41,8 @@ sources: [raw/articles/2026-10-29-daily-digest.md]
 - [[battery-white-box]] - 车企穿透电池供应链趋势
 - [[ultra-fast-charging]] - 6C/900V 所服务的超快充生态
 - [[guangwan-jiyan]] - 同期固态/半固态量产玩家
+
+## 2026-11-30 更新：龙鳞甲量产装车——魏牌 V8X/V9X 全球首发（晨报）
+- **龙鳞甲混合固液超充电池量产装车**：魏牌 V8X/V9X EV 广州车展全球首发搭载（900V + 6C、5 分钟补能 260km）——蜂巢半固态电池包（10/29 量产）从「电池厂事件」成为「整车产品事件」（[[wey]]）
+- 命名克制印证杨红新「混合固液长期主流」判断（页首）——「混合固液」口径与宁德牵头安全国标术语红线一致（[[solid-state-battery]]、[[catl]]）
+- 判断：长城系（[[great-wall]]）高端品牌率先量产半固态 = 蜂巢「前瞻技术 + 规模化代工」价值锚点的首个整车兑现

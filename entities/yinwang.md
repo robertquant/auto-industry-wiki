@@ -1,13 +1,18 @@
 ---
 title: 华为引望 (Yinwang)
 created: 2026-10-23
-updated: 2026-11-27
+updated: 2026-11-30
 type: entity
 tags: [tier1, adas, ecosystem, strategy]
-sources: [raw/articles/2026-10-23-battery-swap-2026.md, memory/2026-10-23.md, daily-news/2026-10-23-gasgoo-evening.md]
+sources: [raw/articles/2026-10-23-battery-swap-2026.md, memory/2026-10-23.md, daily-news/2026-10-23-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 华为引望 (Yinwang)
+
+## 2026-11-30 更新：OpenChassis 发布——底盘生态层补位（汽车AI日报）
+- **11/28 广州车展发布 OpenChassis**（乾崑 ADS + XMC 驾控融合原生架构）——面向车企/高校/标准组织开放，与中汽学会/清华/同济共建**底盘统一接口规范**
+- 继「星驰」承接 L2（11/27 已录）后补上底盘生态层：**智驾/座舱/底盘三线全开**——实质抢 L3/L4 时代底盘控制权与数据入口
+- 判断：底盘接口标准若落地，比卖 ADS 更具长期绑定价值——车企换智驾方案容易、换底盘接口标准难（对照 [[chassis-domain-control]]）；与乾崑×宁德换电协同（上文）共同构成引望「智驾+底盘+补能」生态底座
 
 ## 概述
 引望智能技术有限公司——华为智能汽车解决方案（车BU）的独立运营实体，华为高级副总裁靳玉志任CEO。是乾崑智驾（[[huawei-ads]]）与鸿蒙智行生态（[[wenjie]]/[[zhijie]]/[[zunjie]]）背后的技术公司，也是华为汽车业务对外资本化合作的主体。

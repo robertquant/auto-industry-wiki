@@ -1,10 +1,10 @@
 ---
 title: 欧洲EV市场2026
 created: 2026-07-02
-updated: 2026-11-29
+updated: 2026-11-30
 type: concept
 tags: [sales, trend, policy, prediction]
-sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md]
+sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 欧洲EV市场2026
@@ -133,3 +133,7 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 - **10 月欧盟纯电注册 27.98 万辆（+61.4%），单月首超汽油+柴油总和**——电气化从「渗透率叙事」进入「绝对量超越」阶段（对照 10/23 已录：前 9 月纯电份额 22.7%）
 - **中国军团欧洲份额升至 14.8%**：奇瑞 +150.8%、零跑 +246.4%、比亚迪 +118.9%、小鹏 +165.3%（细分见 [[china-oem-europe-top10-2026]]）
 - 判断：纯电绝对量反超 + 中国军团 14.8% 双重叠加 → **2027 年欧洲成为中外正面对撞主战场**（晨报判断）——德系纯电 E 级/i3（[[mercedes-benz]]、[[bmw]]）定价跟不住零跑奇瑞，本土化承诺（[[china-tech-reverse-export]]）只是防守起点
+
+## 2026-11-30 补充：ACEA 1-9 月结构——HEV 居首、BEV 首超汽油（晨报）
+- **ACEA 1-9 月欧洲动力结构**：HEV 36.3% 居首、**BEV 22.7% 首次超过汽油**（燃油 -19.1%，10/23 已录）——纯电对燃油的结构性替代在「份额」与「单月绝对量」（10 月 27.98 万辆首超油+柴，11/29 已录）双向确认
+- **比亚迪 28.4 万辆跻身欧洲集团销量前十**（[[china-oem-europe-top10-2026]]）——中国单一品牌进入欧洲前十集团，是「中国军团份额 14.8%」的个体化证据（[[chinese-oem-export]]）

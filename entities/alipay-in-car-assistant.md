@@ -1,10 +1,10 @@
 ---
 title: 支付宝车载助手
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 type: entity
 tags: [system, cockpit, ai]
-sources: [raw/articles/2026-11-28-daily-digest.md]
+sources: [raw/articles/2026-11-28-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 支付宝车载助手
@@ -28,3 +28,7 @@ sources: [raw/articles/2026-11-28-daily-digest.md]
 - [[huawei-auto]] - A2A 支付宝通道
 - [[cockpit-ai-evolution]] - 座舱 AI 演进框架
 - [[in-cabin-ai-agent]] - 舱内 AI Agent 概念
+
+## 2026-11-30 补充：IDC 市场数据——AI 座舱方案从「聊天」转向「办事」（AI日报）
+- **IDC：2026H1 中国 AI 座舱方案市场 7.1 亿元、全年约 16.6 亿、2030 年 47.1 亿（CAGR ~30%）**——座舱决胜点从「会聊天」转向「能办事」：停车缴费/加油充电/高速通行/点单购票的舱内支付闭环成为核心场景（对照 [[cockpit-ai-capability-grading]] 分级框架）
+- 判断：互联网生态方借支付链路切入舱内服务分发——支付宝（交易）、腾讯（内容）、字节（模型）三方卡位服务分发权，主机厂座舱 OS 面临「服务层被第三方接管」风险（[[tencent-tai]]、[[volcengine]]、[[huawei-auto]] A2A 通道）

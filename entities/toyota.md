@@ -1,13 +1,17 @@
 ---
 title: 丰田 (Toyota)
 created: 2026-05-10
-updated: 2026-11-10
+updated: 2026-11-30
 type: entity
 tags: [toyota, japan, hybrid, ev, strategy, india, crisis]
-sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-05-10.md, memory/2026-05-27.md, memory/2026-06-26.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md]
+sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-05-10.md, memory/2026-05-27.md, memory/2026-06-26.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 丰田 (Toyota)
+
+## 2026-11-30 更新：10 月全球销量连续 9 个月下滑、中国 -25.4%（晚报）
+- **10 月全球 94.1 万辆（-6.3%），连续 9 个月下滑**；中国单月 -25.4%——在华电动化攻势下承压加剧
+- 对照：前三季全球 -3.4%（10/30 已录）、纯电 +127.4% 对冲有限；中国换帅（11/6 已录）+ 雷克萨斯上海 2027 投产（[[lexus]]）是「治理统一 + 高端本地化」双线底牌（[[japanese-automaker-crisis-2026]]）
 
 ## 概述
 全球销量第一大车企，电动化转型滞后，混合动力技术领先但纯电布局缓慢。

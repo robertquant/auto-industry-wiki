@@ -1,13 +1,18 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-11-30
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 中国车企出海 (Chinese OEM Export)
+
+## 2026-11-30 补充：出口连续 5 个月破百万 + NEV 占比连续 5 个月超 50%（晨报）
+- **出口连续 5 个月破百万辆、新能源占比连续 5 个月超 50%**——出口结构完成「油转电」切换：量（月百万）与质（NEV 过半）双指标站上平台期
+- 同框：比亚迪滚装船「长沙」号 11/25 靠泊马赛（[[byd]]）抢在 12.1 混动配额前冲量（[[eu-hybrid-export-caps-2026]]）——月百万平台期 + 配额落地 = 12 月出口数据首次体现「配额预期」挤压
+- 判断：出口叙事从「破纪录」进入「配额/合规约束下的结构优化」——本地化产能（[[export-tax-rebate-cut-2026]] 语境）成为唯一增量通道
 
 ## 2026-11-24 更新：39 国份额反超日本 + 出口占比 35%（晨报+晚报）
 - **1-9 月中国品牌在 39 个市场份额超日本**（日经口径），其中 14 个市场今年首次反超、欧洲占 8 个；日本 7 家车企 2026 财年全球销量预计 2,382 万辆（-1%）连续第三年收缩（[[japanese-automaker-crisis-2026]]）

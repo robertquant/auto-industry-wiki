@@ -1,13 +1,18 @@
 ---
 title: 换电模式 (NEV Battery Swap)
 created: 2026-08-09
-updated: 2026-11-29
+updated: 2026-11-30
 type: concept
 tags: [ev-tech, battery-tech, trend, ecosystem]
-sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md]
+sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 换电模式 (NEV Battery Swap)
+
+## 2026-11-30 更新：乾崑×宁德「无人化补能」路径成形（晚报）
+- **华为乾崑×宁德巧克力换电深度协同**（乾崑生态大会 11/30）：换电站侧结合乾崑智驾车位到车位能力 + 云端 AI 调度——车辆在途时提前预判并规划最优补能点；**面向 L3/L4 实现完全无人化补能**（车辆自主判断补能、自动驶入换电站、归位待命）（[[yinwang]]、[[catl]]）
+- 30# 巧克力电池 100 度电版发布（700km+/3 秒级零百/99 秒换电/10 分钟补能 400km）——巧克力电池从「标准块」向「大电量高性能块」扩展（对照 10/25 巧克力 26 号 800V 适配）
+- 判断：换电与智驾的耦合从「导航到站」升级为「调度+自主」——无人化补能是 L3/L4 商业化（[[l4-global-race-2027]]）的补能侧必要条件，宁德+引望联盟把「换电 + 自动驾驶」打包成卖点（对照 [[geely-nio-swap-alliance]]）
 
 ## 概述
 新能源汽车补能方式之一，通过更换电池实现快速补能。2026年8月蔚来第4000座换电站落成，累计换电突破1.2亿次。9月华为生态首次涉足换电，行业格局出现关键变化。

@@ -1,13 +1,18 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-11-29
+updated: 2026-11-30
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
+
+## 2026-11-30 更新：滚装船抢滩欧洲 + 马来西亚本地组装（晨报/晚报）
+- **滚装船「长沙」号 11/25 靠泊马赛**——赶在欧盟混动配额（12/1 生效，[[eu-hybrid-export-caps-2026]]）生效前抢滩欧洲：短期冲量 → Q1 欧洲渠道库存压力，盯 12 月出口与明年 6 月终裁
+- **马来西亚本地组装启动**（×Sime Motors）：首款车型 Shark 6 插混皮卡、Inokom 吉打州工厂、首批 2027Q1 推出——东南亚本地化产能再落一子（对照 [[thailand-ev-import-tax-2027]] 加税语境）
+- 车展包馆：海鲸 MPV（11/28 已录）+ 仰望鼎曜国内首秀（[[yangwang-dingyao]]）——海洋网上探 + 超豪华叙事同时输出
 
 ## 2026-11-25 更新：第 1900 万辆下线——方程豹钛9（晚报）
 - **11/9 第 1900 万辆新能源车西安下线**（距 1700 万辆仅 124 天，平均每 62 天新增百万辆）——量产速度再刷新行业纪录；下线车型 = **方程豹钛9**（首搭 DMS 混动平台+二代刀片闪充，综合续航 1630km，[[fangchengbao-ti9]]）

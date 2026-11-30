@@ -1,10 +1,10 @@
 ---
 title: 世界模型
 created: 2026-05-01
-updated: 2026-11-29
+updated: 2026-11-30
 type: concept
 tags: [adas, l4, world-model]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-01.md, memory/2026-05-08.md, memory/2026-05-09.md, memory/2026-05-29.md, raw/articles/2026-05-30-ai-panorama.md, memory/2026-06-13.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-25-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-01.md, memory/2026-05-08.md, memory/2026-05-09.md, memory/2026-05-29.md, raw/articles/2026-05-30-ai-panorama.md, memory/2026-06-13.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 世界模型
@@ -196,3 +196,7 @@ VLA和世界模型不是替代或配合关系，而是**不同维度**的东西�
 - **小米世界模型 2.0（11/27 发布）**：1260 万段视频语料、1-7 路摄像头输入、统一因果 DiT；闭环仿真碰撞率 1.2%→**0.4%**；门控线性注意力单层 7.15 倍提速、因果生成 3.72 倍；**PAI-Bench-G 驾驶 78.0 / 机器人 77.1 双第一**；交付 20 万+ clips 合成数据
 - 解读：小米把世界模型做成「智驾+机器人」共享底座（对照 [[xiaopeng]] RSI、[[nio]] NWM 3.0）——三家路线差异：蔚来打时延工程、小鹏打隐空间推演、小米打因果生成+统一架构（[[vla-world-model]]）；碰撞率 0.4% 指向「仿真闭环内的安全验证」新指标（[[training-loop]]）
 - 判断：世界模型竞争从「效果演示」全面进入「工程效率+安全指标」量化阶段（[[world-model]] 主线：生成效果→时延→因果一致性）
+
+## 2026-11-30 补充：世界动作模型（WAM）入场——慧仑科技 AWAM-1.8B（晚报）
+- **慧仑科技 AWAM-1.8B**（广汽孵化人形机器人公司，广州车展发布）：参数较原 70 亿模型减少约 **75%**、性能保留 95%+、端侧推理延迟 <30ms、断网可运行；执行前推演多种未来状态评估策略，执行层另设**独立安全协处理器**拦截危险动作，已部署 GoMate Mini 机器人
+- 解读：世界模型的「机器人侧」落地走**轻量化 + 端侧实时**路线——与车端世界模型（[[nio]] NWM 3.0 时延工程、[[xiaopeng]] 隐空间推演、[[xiaomi]] 因果 DiT）同源的「预测-决策」框架，但以 1.8B 小模型 + 安全协处理器做量产约束（[[humanoid-robot]]、[[physical-ai]]）；参数 -75%/性能保留 95% + 30ms 端侧 = 量化部署样本

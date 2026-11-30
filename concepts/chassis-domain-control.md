@@ -1,13 +1,18 @@
 ---
 title: 底盘域控 (Chassis Domain Control)
 created: 2026-10-06
-updated: 2026-11-29
+updated: 2026-11-30
 type: concept
 tags: [ev-tech, trend, system]
-sources: [raw/articles/2026-10-06-daily-digest.md, raw/articles/2026-10-17-daily-digest.md]
+sources: [raw/articles/2026-10-06-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 底盘域控 (Chassis Domain Control)
+
+## 2026-11-30 补充：华为引望 OpenChassis——底盘接口标准化入场（AI日报）
+- **引望 11/28 发布 OpenChassis**：乾崑 ADS + XMC 驾控融合原生架构，面向车企/高校/标准组织开放，与中汽学会/清华/同济共建**底盘统一接口规范**（[[yinwang]]）
+- 解读：华为把底盘竞争从「域控/线控硬件」延伸到「接口标准」层——车企换智驾方案容易、换底盘接口标准难；OpenChassis 若成规范，华为在 L3/L4 时代同时掌握智驾决策与底盘执行两个数据入口
+- 对照 11/19 长城智驾-底盘协同（[[great-wall]]）、11/29 线控渗透率预测——底盘域控战场进入「标准制定权」阶段：2030 线控制动 90% 的规模窗口上（11/29 已录），接口标准是比硬件份额更深的绑定
 
 ## 定义
 把传统分散的底盘电子控制（制动/转向/悬架/驱动/车身稳定）收敛到单一域控制器，配合线控执行器（线控转向、线控制动、主动悬架）实现整车级运动协同控制。是 L3/L4 时代的刚需——智驾决策需要底盘毫秒级可执行、冗余可兜底（见 [[l3-autonomous-driving]]）。

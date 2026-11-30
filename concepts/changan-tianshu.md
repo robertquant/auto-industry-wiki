@@ -1,10 +1,10 @@
 ---
 title: 长安天枢领航
 created: 2026-06-13
-updated: 2026-11-28
+updated: 2026-11-30
 type: concept
 tags: [changan, adas, vla, l3]
-sources: [memory/2026-06-13.md, memory/2026-06-15.md]
+sources: [memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 长安天枢领航
@@ -84,3 +84,7 @@ sources: [memory/2026-06-13.md, memory/2026-06-15.md]
 - 座舱 AI 升级「超级小安」：舱驾融合交互领航（[[cockpit-driving-fusion]] 语境）；同步开启天枢领航 Pro 城区 NCA OTA
 - 数据底座：每月 350 万条道路数据——一段式端到端的数据飞轮支撑（[[data-loop]]、[[training-loop]]）
 - 搭载验证：启源 Q06 上市 24h 订单 3.5 万台（Ultra 版占比近 50%）——天枢 Ultra 付费意愿实证（[[changan]]）
+
+## 2026-11-30 补充：数据闭环体量首披露（AI日报）
+- **数据闭环具体体量**：半年 12 万条用户反馈、月 350 万条道路数据（11/28 已录）、2500 万段驾驶样本——央企首个一段式端到端的数据底座首次量化
+- 判断：数据体量与头部（[[nio]] NWM 3.0 数据量 7 倍、[[xiaopeng]] RSI）仍有代差——天枢「追平而非领先」，差异化看实测接管率（[[data-loop]]、[[training-loop]]）
