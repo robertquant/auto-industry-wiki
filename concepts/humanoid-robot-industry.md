@@ -1,10 +1,10 @@
 ---
 title: 人形机器人产业 (Humanoid Robot Industry)
 created: 2026-08-09
-updated: 2026-11-13
+updated: 2026-12-01
 type: concept
 tags: [ai, trend, ecosystem]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md]
+sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 人形机器人产业 (Humanoid Robot Industry)
@@ -153,3 +153,6 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 ## 2026-11-16 更新：均胜「大脑背包」首台交付 + 供应链外溢实质化（盖世 11/16）
 - **均胜电子旗下宁波超平向宇树交付首台高算力「大脑背包」**（车载域控能力平移、适配宇树多形态机型）——11/11 的「交付大脑背包」从宣布进化为**实物交付**：汽车 Tier1 向人形机器人供核心部件的「第二曲线」进入实质阶段（[[humanoid-robot]]、[[terra-robotics]]）
 - 同期旁证：[[hesai]] 机器人动力模组出货超 **3.5 万套**（Q3 口径已录）——传感器/域控/动力模组多点开花，「车企供应链外溢」从个例变结构（对照 [[embodied-data-gap-2026]] 数据侧缺口）
+
+## 2026-12-01 补充：宇树成都基地揭牌——除杭州外最大基地（晚报）
+- **宇树 11/30 成都基地揭牌**（全国合作伙伴生态大会首次移出杭州）：聚焦公共安全、教育科研、文旅服务、工业巡检，联动数据采集中心回流算法数据——头部本体厂「制造+场景+数据」三地布局（[[embodied-data-gap-2026]] 数据缺口语境）

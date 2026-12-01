@@ -1,10 +1,10 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-12-01
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 奔驰 (Mercedes-Benz)
@@ -327,3 +327,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 ## 2026-11-28 更新：奔驰中国×北京奔驰拟设合营企业（晚报）
 - 新设合营企业采购乘用车零部件并内部供应北京奔驰：奔驰中国 70%/北京奔驰 30%，公示期至 12/6——合资零部件体系整合提速
 - 对照 11/24 已录「纯电 E 级近 100% 本土采购」：采购整合是「由中国定义」战略的供应链落地（[[china-tech-reverse-export]]、[[gac]] 语境同框）
+
+## 2026-12-01 更新：广州车展——VLE MPV 中国首秀 + Momenta R7 批量上车时间表（晚报）
+- **全新 VLE MPV 中国首秀**：800V 架构、CLTC 续航至高 810km、300kW+ 快充——奔驰在华电动化家族补上 MPV 空白（[[2026-guangzhou-auto-show]]）
+- **纯电 GLC 三款新车上市**
+- **Momenta R7 世界模型辅助驾驶量产与 OTA 时间表**：2026 首批搭载纯电 GLC 与纯电 CLA，覆盖高速/城区/泊车「车位到车位」；**2027 扩展至新长轴距 GLE、新一代 S 级**——R7 从「单车型试点」（11/8 已录）进入「全家族铺开」（[[momenta]]）
+- **奔驰 = Momenta 合作车企中路测覆盖城市最多的品牌**——豪华品牌智驾本土化进入实质交付阶段（对照 [[bmw]] 同芯线、[[audi]] Momenta R7 12 月 OTA）
+- 中国团队主导全新 AI 智能座舱同步落地——「由中国定义」从座舱延伸到智驾交付节奏（[[china-tech-reverse-export]]）

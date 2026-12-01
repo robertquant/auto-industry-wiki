@@ -1,10 +1,10 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-11-30
+updated: 2026-12-01
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 ## 2026-11-30 补充：R5 登陆日本 + 欧洲累计交付破 10 万（晨报）
@@ -467,3 +467,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 ## 2026-11-28 更新：福兰「生涯最大失误」细节 + Q3 电动车销量 +84.7%（晨报）
 - 福兰公开反思细节：2016-17 掌舵雷诺中国时没敢向戈恩说真话——「挤上末班车还没买票」（11/27 已录反思框架，今日补细节）
 - **Q3 电动车销量 +84.7%**——「中国工程+欧洲制造」验证（[[twingo-e-tech]] 10 月法国纯电销冠 4747 辆已录）；雷诺把研发直接搬进上海（[[renault-acdc-model]]），是欧洲传统阵营里答案最彻底的
+
+## 2026-12-01 补充：巴西 EX2（吉利 GEA 平台）本月投产 + Twingo 上海 21 个月降本 40%（晨报）
+- **巴西库里蒂巴工厂本月投产 EX2**——吉利 GEA 平台两款吉利车型年底投产（11/13 已录）的首款落地车型，命名 EX2
+- **Twingo 上海研发 21 个月降本 40%**——「中国工程、欧洲制造」（[[renault-acdc-model]]、[[twingo-e-tech]]）的成本数据背书：上海牵头开发 + 100 周投产（11/27 已录）口径下的降本量化
+- 判断：巴西 GEA 投产 = 雷诺-吉利合作从「平台授权」进入「产品落地」，南美复制欧洲 ACDC 模式（11/20 已录 38 亿雷亚尔联合投资语境）；Twingo 降本 40% 是欧洲平价电动生死线（[[entry-ev-profit-crisis]]）的直接答案

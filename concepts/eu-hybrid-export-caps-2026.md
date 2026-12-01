@@ -1,13 +1,19 @@
 ---
 title: 中欧混动出口协议（2026-10）
 created: 2026-10-10
-updated: 2026-11-30
+updated: 2026-12-01
 type: concept
 tags: [policy, export, europe, strategy, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, daily-news/2026-10-10-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, daily-news/2026-10-10-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 中欧混动出口协议（2026-10）
+
+## 2026-12-01 生效首日：配额执法状态 + 覆盖率测算（晨报）
+- **条例 (EU)2026/2614 正式生效**：中国 200 天配额 191,780 辆分三期（8.63/8.82/1.73 万），年化约 35 万——配额按窗口分段释放，抢跑窗口进一步细分（11/30 已录 200 天/19.2 万/年化 35 万，今日补三期分配）
+- **覆盖测算**：仅覆盖近 12 个月对欧出口 48.7 万辆的约 **40%**——配额墙首次给出精确「撞墙」量级（对照 11/01 已录 7 月单月 5.04 万 = 配额 1.7 倍口径）
+- **生效日同框的动作对冲**：[[byd]] 谈判收购英力士法国汉巴赫工厂（本地化产能）+ 滚装船「长沙」号抢跑到岸（11/30 已录）——配额首日即验证「本地化 + 抢跑」双轨应对
+- 判断：政策检验期（11/22 研判9）正式开始——12 月出口数据是首个检验样本；「配额内份额」的唯一变量仍是本地化产能爬坡（[[byd-hungary-factory]]、[[leapmotor-stellantis]]）
 
 ## 2026-11-30 补充：12/1 正式生效坐实 + 小摩测算（晨报）
 - **12/1 生效坐实**：200 天临时保障措施至 2027/6/18、中国配额 191,780 辆（年化约 35 万）——欧方初稿仅 7 万辆、**30 轮谈判翻 5 倍**；超配额直接禁入（条例 (EU)2026/2614，11/24 已录细则）

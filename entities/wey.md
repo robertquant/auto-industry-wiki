@@ -1,10 +1,10 @@
 ---
 title: 魏牌 (WEY)
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 type: entity
 tags: [oem-cn, vehicle, battery-tech, ev-tech]
-sources: [raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 魏牌 (WEY)
@@ -17,6 +17,9 @@ sources: [raw/articles/2026-11-30-daily-digest.md]
 - 意义：**半固态电池实质上车**——命名克制（「混合固液」不蹭「固态」），与此前宁德牵头安全国标的术语红线（电解液占比 5%-20% 只能叫「混合固液电池」，见 [[solid-state-battery]]）口径一致；晨报定性为本届广州车展最实质技术事件
 - **二代蓝山上市 28.98-32.98 万**——魏牌主力旗舰 SUV 换代的走量定价（承接 V8X/V9X 的高端叙事）
 - 长城年销进度 57.8%（奇瑞 78.2%/吉利 73.8%/比亚迪 72.4%）——自主头部唯一下滑主力，弃冲量保利润口径
+
+## 2026-12-01 补充：蓝山上市价口径待核（晨报）
+- 12/1 晨报口径「魏牌蓝山今日上市 26.98-30.98 万」与 11/30 录「二代蓝山 28.98-32.98 万」不一致——或为年款/配置口径差异（晨报未注明二代），两口径并存待核
 
 ## 判断
 - 龙鳞甲 900V/6C 的双高规格直指超充补能（[[ultra-fast-charging]]），半固态在长城系从「电池厂产能事件」变成「整车产品事件」——混合固液路线量产元年信号再强化（[[svolt]]、[[guangwan-jiyan]]）

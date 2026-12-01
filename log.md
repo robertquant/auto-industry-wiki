@@ -2035,3 +2035,14 @@
 - 导航更新：index.md Last updated 2026-11-30；Total 413→**415**（entities 187→188：车企中国 37→38；concepts 201→202：市场/趋势/政策 56→57）；新增 wey/eu7-regulation 条目；blurb 更新 10 条
 - 完整性校验：见下方 comm 输出
 - 未建页（单次提及未达阈值/已覆盖）：工信部委托中汽协核查17家车企60天账期承诺（单次提及，供应链政策）、安森美×长城电源 AI 数据中心 800V HVDC（单次提及，车企电源技术外溢AI算力——边缘事件）、彼欧 INWIN 2.0 高压油箱定点（并入 tier1-mna-consolidation-2026 语境未更新）、慧仑科技公司页（并入 world-model 概念，公司单次提及）、五菱/新i3 30L/40L/50L 明细（已录 bmw 11/29）、BBA Q3在华跌幅（并入 bba-ev-ranking-2026 语境）
+
+## [2026-12-01] ingest | 每日整理（晨报 + 汽车AI日报 + 盖世晚报；EU 配额生效首日）
+- 核心素材：EU (2026)2614 配额生效首日 + 千里 G-ASD 百万装车 + 乘联智能化指数 + 小米 YU7 GT 涨价 + 余凯回应 BIS
+- 新建 raw/articles/2026-12-01-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-01-gasgoo-evening.md）
+- 新建概念 1：**intelligence-index-2026**（乘联分会智能化指数：2026-10 总分 44.9、座舱 48.6/智驾 47.9/**舱外 25.5 洼地**；新能源渗透率 67.6% 创新高——智能化首次被官方口径拆成可量化维度）
+- 更新实体页 11：byd（谈判收购英力士法国汉巴赫工厂——配额生效日的本地化对冲）、fangchengbao-ti9（上市价 27.99-32.99 万落定+官宣首搭 DMS+「闪充中国」年底 2 万座+供应链结构观察）、qianli-tech（G-ASD 18 个月百万辆+WA-JEPA NAVSIM-v2 91.7/HD-Score 0.4462+L2/L4 共用底座三代并发）、horizon-robotics（余凯回应 BIS 新规：备货 4-6 个月不缺货——供应链窗口期=明年上半年关键变量）、mercedes-benz（VLE MPV 首秀 800V/810km+Momenta R7 2026 纯电GLC/CLA、2027 GLE/S级全家族铺开）、xiaomi-auto（11 月交付破 5 万确认连两月+YU7 GT 涨价 2 万至 40.99 万 2027.1.1 生效）、renault（巴西 EX2 本月投产+Twingo 上海 21 个月降本 40%）、changan（NEVO X 泰国首秀）、wey（蓝山上市价 26.98-30.98 口径待核）、leapmotor（2027Q1 萨拉戈萨再投产确认）、tesla（watch 12.3 股东大会 AI5/FSD 口径）
+- 更新概念页 7：eu-hybrid-export-caps-2026（生效首日：三期配额 8.63/8.82/1.73 万、仅覆盖近 12 月出口 48.7 万~40%）、city-noa-penetration（佐思口径第三方方案份额 31.6% +21.9pp 升至第二）、ultra-fast-charging（闪充实测 5 分钟 10%→70%/9 分钟 97%+年底 2 万座）、2026-guangzhou-auto-show（收官：新能源 64%、「合资反攻元年」论）、new-forces-landscape-2026（五强 Q3 对照：销量≠利润、盈利稳定性是生死线）、l3-mandatory-standard（冯兴亚三点建议：L3 专项立法+试点提速）、humanoid-robot-industry（宇树成都基地揭牌）
+- 更新对比页 1：2026-10-china-sales-battle（10 月车型榜：银河星愿 7.1 万居首、比亚迪四款占 42%；⚠️Model Y 口径冲突待核：11/12 录 7,807 辆 vs 今日晚报 3.23 万辆）
+- 导航更新：index.md Last updated 2026-12-01；Total 415→**416**（concepts 202→203）；新增 intelligence-index-2026 条目；blurb 更新 19 条
+- 完整性校验：comm 输出为空 ✅（416 注册 = 416 文件，0 缺失）；新增内容 wikilink 校验无断链（3 个锚点/别名链接为既有内容，非本次引入）
+- 未建页（单次提及未达阈值/已覆盖）：安森美两项日本供应链合作（SiC 混动功率链路渗透，边缘事件，素材已录）、宇树成都基地（并入 humanoid-robot-industry）、方程豹鲨鱼明日上市（12/2 预热）、星越L PLUS（12/6 未来事件）、冯兴亚第三点建议（口径未展开）

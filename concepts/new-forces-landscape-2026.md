@@ -1,10 +1,10 @@
 ---
 title: 新势力格局质变
 created: 2026-05-25
-updated: 2026-11-03
+updated: 2026-12-01
 type: concept
 tags: [sales, market-share, strategy, china, ev]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-25.md, raw/articles/2026-10-10-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-25.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 ## 概述
@@ -105,3 +105,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-25.md, raw/art
   3. 鸿蒙智行 -50.8% = 华为系多品牌（问界/智界/享界/尚界）内耗 + 基盘见顶信号，与零跑的「铁桶阵」对照
   4. Q4 收官看年度目标完成率（10/10 已录不足七成）：零跑/小米无压力，蔚来/理想进入保完成率模式
 
+
+## 2026-12-01 补充：五强 Q3 财报对照结论——销量不等于利润（晚报口径）
+- **新势力五强 Q3 财报对照**：交付排名 ≠ 盈利排名——「销量不等于利润，盈利稳定性才是生死线」成为五强财报的最短结论；[[leapmotor]] 连续盈利实证「先盈利再冲量」（Q3 317 亿/31 万台已录）
+- 判断：新势力竞争维度从「交付量军备」转向「盈利稳定性分层」——零跑（量+利+出口三优）、理想（利润稳定，取消年度改款 [[li-auto]]）vs 蔚来（AI 转型投入期）、小鹏（智驾技术兑现期）、小米（汽车亏损但交付放量）——2027 的分化线是现金与盈利节奏（[[q3-2026-earnings-season]] 八大车企量利倒挂语境延续）

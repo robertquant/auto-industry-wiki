@@ -1,10 +1,10 @@
 ---
 title: 广州车展 2026
 created: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-01
 type: concept
 tags: [trend, ecosystem, vehicle, sales]
-sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-evening.md, daily-news/2026-11-25-gasgoo-evening.md]
+sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-evening.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 广州车展 2026（11/27-12/6）
@@ -56,3 +56,8 @@ sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-
 - 新势力转向体系能力叙事：小米 11 月交付 6 万+（[[xiaomi-auto]]）、零跑 Q3 财报连续盈利（[[leapmotor]]）、小鹏 IRON 商业化时间表（[[xiaopeng]]）
 - 比亚迪第二海豹 07 13.59 万起（云辇-M 下放 13 万级）+ 海鲸锚定 30 万级（[[byd]]、[[byd-hai-jing]]）——「配置下放+旗舰上探」双线挤压
 - 判断：广州车展 2026 的完整叙事 = 传统车企「用中国供应链新车」回归发布主场、新势力「用财报和全球化」离开展台——车展从产品擂台变成供应链公开展（[[2026-paris-auto-show]] 对照）
+
+## 12/1 收官观察：新能源 64% + 推新节奏分化——「合资反攻元年」论（晚报）
+- **新能源 707 台约占 64%**（11/27 已录 63.9% 口径微调）、首发 115 台几乎全部来自传统车企——产品擂台叙事收尾
+- **推新节奏分化定型**：小鹏/蔚来转向 AI 叙事（图灵具身架构、AI 原生组织），比亚迪/吉利/奇瑞以换代补位，合资本土化反攻（宝马新世代 [[bmw]]、大众 VEGA 平台 [[volkswagen]]）
+- **「2026 = 跨国车企在华电动化反攻元年」论**（盖世引用乘联分会数据：10 月主流合资新能源零售 +69%）——合资从「防守」转「反攻」口径首次被数据背书（对照 [[gac-toyota]] 铂智 20 万辆、[[saic-gm]] 续约样本）

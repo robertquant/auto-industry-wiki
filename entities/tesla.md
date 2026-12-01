@@ -1,10 +1,10 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-11-24
+updated: 2026-12-01
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 特斯拉 (Tesla)
@@ -177,3 +177,6 @@ Cybercab投运后，MPCI（平均关键安全介入里程）成为行业关注�
 ## 2026-11-23 更新：马斯克称 AI5 设计基本完成、AI6 研发启动
 - **11/21 马斯克 X 口径**：AI5 设计基本完成、AI6 研发启动，**9 个月芯片迭代周期**目标（每 9 个月一代）；AI5 2027 年台积电量产替代 AI4
 - 判断：自研芯片迭代提速 = 与 [[nvidia]] 更彻底分流 + 智驾算力代差武器化（对照 [[auto-chip-competitive-landscape]] 供应确定性趋势）；9 个月周期若兑现，将显著压缩第三方车载芯片窗口
+
+## 2026-12-01 watch：12/3 股东大会——AI5/FSD 口径
+- 北京时间 12/4 凌晨特斯拉年度股东大会：关注 AI5 芯片口径（11/21 马斯克「设计基本完成、AI6 启动」，11/23 已录）与 FSD/TAD 监管节奏更新（[[tesla-tad-europe-2026]] 意大利首例后的欧洲推进）

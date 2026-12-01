@@ -1,10 +1,10 @@
 ---
 title: L3强制国标 (GB 44721—2026)
 created: 2026-08-06
-updated: 2026-10-26
+updated: 2026-12-01
 type: concept
 tags: [adas, policy, regulation, oem-cn]
-sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md]
+sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # L3强制国标 (GB 44721—2026)
@@ -161,3 +161,7 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 - **蔚来李斌 WNEVC**：2027-07-01 L3 强制法规落地 = **智驾下半场开启的标志**（[[nio]]）——法规时间表成为头部企业叙事锚点
 - 同日三分：何小鹏跳过 L3（[[xiaopeng]]）/ 比亚迪限定场景 L3 2028（[[byd]]）——同一强制法规下三种商业化路径（[[l3-autonomous-driving]]）
 - 判断：GB 44721-2026（8 月已发布）+ 工信部准入新规（10/21 征求意见，[[innovation-verification-regulation-2026]]）+ 本法规 2027.7.1 实施 = 监管三连闭环：准入管上市、标准管验证、强制国标管功能
+
+## 2026-12-01 补充：冯兴亚三点建议——L3 专项立法 + 试点提速（AI 日报）
+- **广汽冯兴亚（11.30 中国经济论坛）三点建议**：L3 专项立法 + 上路试点提速（第三点口径未展开）——车企一把手公开呼吁立法节奏，与监管部门 2027.7.1 强制实施时间表（页首）形成「试点先行、立法护航」呼应
+- 判断：头部车企（[[gac]]）开始主动推动 L3 商业化制度供给——监管三连（准入/标准/强制国标）后的「立法供给」成为下一热点（[[l3-architecture-preemption-2026]] 配置预埋语境）

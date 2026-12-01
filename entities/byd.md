@@ -1,13 +1,17 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-11-30
+updated: 2026-12-01
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
+
+## 2026-12-01 更新：谈判收购英力士汉巴赫工厂——配额生效日的本地化对冲（晨报）
+- **谈判收购英力士（Ineos）法国汉巴赫工厂**（原 Grenadier 硬派越野车工厂）——欧盟混动配额（[[eu-hybrid-export-caps-2026]]）生效首日的欧洲产能卡位动作，与滚装船「长沙」号抢跑到岸（11/30 已录）构成「抢配额窗口 + 建本地产能」双轨
+- 判断：法国工厂若落地，比亚迪欧洲产能从匈牙利（[[byd-hungary-factory]]，Ti7 禁售冻结生产待上诉）扩展到第二据点——「本地化产能」成为配额内份额的唯一变量（[[chinese-oem-export]]、[[china-tech-reverse-export]]）；汉巴赫承接硬派越野基因，与方程豹钛系（[[fangchengbao-ti9]]）产品线或有协同
 
 ## 2026-11-30 更新：滚装船抢滩欧洲 + 马来西亚本地组装（晨报/晚报）
 - **滚装船「长沙」号 11/25 靠泊马赛**——赶在欧盟混动配额（12/1 生效，[[eu-hybrid-export-caps-2026]]）生效前抢滩欧洲：短期冲量 → Q1 欧洲渠道库存压力，盯 12 月出口与明年 6 月终裁

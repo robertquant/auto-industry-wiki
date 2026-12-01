@@ -1,10 +1,10 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-11-29
+updated: 2026-12-01
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 零跑汽车 (Leapmotor)
@@ -281,3 +281,6 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 - **Q3 财报**：营收 317 亿（+63%）、交付 31 万台（+78%）、出口 6.33 万（+264%、占 20.4%）——连续盈利，新势力唯一「量利双增+出口高占比」样本
 - **B05 西班牙市场登顶**：11 月前 12 天纯电注册第一（4502 辆，压过 Model Y）——萨拉戈萨本地化生产（10/16 已录）+ 性价比路线的欧洲验证（[[china-oem-europe-top10-2026]]）；B10 已在萨拉戈萨量产
 - 判断：出口占比 20.4% + 西班牙本土登顶 = 「本地化生产→市场第一」闭环首次在欧洲兑现（对照 [[stellantis]] 合作输出模式）；中国军团欧洲份额 14.8%（晨报口径，[[china-oem-europe-top10-2026]]）的最大单品牌贡献者之一
+
+## 2026-12-01 补充：2027Q1 萨拉戈萨再投产（晨报）
+- **晨报口径：明年 Q1 借 Stellantis 萨拉戈萨工厂再投产新车型**——B10（10/16 已录）+ 第二款同厂追加（11/20 已录）的产能铺垫确认：零跑本地化产能阶梯式扩张，配额时代（[[eu-hybrid-export-caps-2026]]）纯电免疫逻辑强化（[[stellantis]]）

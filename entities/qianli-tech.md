@@ -1,10 +1,10 @@
 ---
 title: 千里科技 (Qianli Tech)
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-01
 type: entity
 tags: [system, adas, cockpit, ai, ecosystem]
-sources: [raw/articles/2026-10-25-daily-digest.md]
+sources: [raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 千里科技
@@ -24,3 +24,9 @@ sources: [raw/articles/2026-10-25-daily-digest.md]
 - [[zeekr]] / [[geely]] - 母体系
 - [[cabin-drive-integration]] - 舱驾融合趋势
 - [[qingzhou]] - 第三方智驾方案商对标
+## 2026-12-01 更新：G-ASD 装车破百万——第三方智驾放量里程碑（AI 日报）
+- **G-ASD 装车破百万：18 个月百万辆**——第三方方案商最快破百万节奏，对照 [[momenta]]（豪华品牌外包）、[[qingzhou]]（地平线阵营），三条第三方路线齐放量
+- **WA-JEPA 世界-动作模型**：NAVSIM-v2 91.7 EPDMS / HUGSIM 0.4462 HD-Score（开放式基准双第一）——世界模型从「生成质量」进入「动作预测」度量（[[world-model]]）
+- **L2/L4 共用数据仿真底座、三代并发**（L2+ 走量 / L3 架构 / L4 原生）——训练底座一次投入、多级复用（[[training-loop]]）
+- **佐思口径**：城市 NOA 第三方方案份额 **31.6%**（去年同期 9.7%，+21.9pp 升至第二）——第三方方案商从「补充选项」变「结构主力」（[[city-noa-penetration]]）
+- 判断：千里用吉利体系（[[geely]]）验证「先内部、后外部」供应商孵化路径（10/25 已录）后，G-ASD 破百万 = 第三方方案与车企自研（[[xiaopeng]] 图灵共驾同日 OTA 放量）两条路线同时兑现——智驾供应格局进入「双轨竞争」定型期

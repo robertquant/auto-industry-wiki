@@ -1,10 +1,10 @@
 ---
 title: 方程豹钛9
 created: 2026-10-08
-updated: 2026-11-25
+updated: 2026-12-01
 type: entity
 tags: [vehicle, oem-cn, platform]
-sources: [raw/articles/2026-10-08-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md]
+sources: [raw/articles/2026-10-08-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 方程豹钛9
@@ -65,3 +65,10 @@ sources: [raw/articles/2026-10-08-daily-digest.md, daily-news/2026-11-10-gasgoo-
 ## 2026-11-25 增补：第 1900 万辆下线车型 + 折叠智舱量产样本（晚报/央广网）
 - **比亚迪第 1900 万辆新能源车下线车型 = 钛9**（11/9 西安，距 1700 万辆仅 124 天）——旗舰承担「里程碑车型」叙事（[[byd]]）
 - 央广网 11/24 以钛9为**折叠智舱量产样本**：折叠方向盘 + 线控转向产业化案例（11/22 已录折叠方向盘实装细节）——L3/L4 执行域量产成果获央媒背书（[[chassis-domain-control]]）
+
+## 2026-12-01 更新：正式上市价落定 27.99-32.99 万 + DMS 平台官宣首搭（晚报）
+- **三款车型指导价 27.99-32.99 万，置换价 27.39 万起**（11/22 已录 27.99 万起的下限落定，今日补全价段）
+- **官宣首搭 DMS 超级混动平台**（11/20「DMS 混动」口径的正式化）+ 云辇-A 双腔空悬与后轮转向全系标配、顶配可折叠方向盘（[[chassis-domain-control]]）
+- **闪充配套「闪充中国」计划**：二代刀片闪充实测口径 5 分钟 10%→70%、9 分钟满充 97%，年底 2 万座闪充站（[[ultra-fast-charging]]）——补能从技术事件变基建事件
+- **供应链结构观察（晚报）**：弗迪系承担动力总成/域控/车灯/转向，外采集中在算力芯片、感知硬件、制动——比亚迪「自研自供为主 + 高端外采并存」结构固化（[[battery-white-box]] 语境）
+- 判断：27.99 万起 + 全系标配云辇-A = 35 万级方盒子军备竞赛锚点定价，与 [[denza]] Z9 GT 双子星矩阵（11/20 已录）价位分仓继续清晰

@@ -1,10 +1,10 @@
 ---
 title: 超快充技术军备竞赛
 created: 2026-05-03
-updated: 2026-11-06
+updated: 2026-12-01
 type: concept
 tags: [battery, charging, 800v, catl, byd, technology]
-sources: [memory/2026-05-03.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md]
+sources: [memory/2026-05-03.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 ## 概述
@@ -104,3 +104,7 @@ sources: [memory/2026-05-03.md, raw/articles/2026-10-30-daily-digest.md, daily-n
 - **9 月新能源零售渗透率 67% 创新高**；油转电用户**补能焦虑约占购车决策权重三分之一**——补能首次被量化进购车决策
 - 规模对照：比亚迪闪充站 12,165 座（年底目标 2 万座、海外再建 6,000）；特斯拉在华超充站 2,500 座；吉利×蔚来换电联盟 2030 目标 1 万座（[[geely-nio-swap-alliance]]）；引望联合宁德时代/时代电服将乾崑智驾接入巧克力换电网络
 - 判断：补能从「卖车配套」升级为**战略资产**——网络密度直接兑换购车决策；但全行业仍处投入期，**盈利模型与换电标准之争尚未收敛**——「第三次跃迁」= 补能成为车企生态卡位战主战场（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-01 补充：闪充实测口径 + 「闪充中国」年底 2 万座（晚报）
+- **二代刀片闪充实测口径**：5 分钟 10%→70%、9 分钟满充 97%（[[fangchengbao-ti9]] 首搭 DMS + 二代刀片上市同框）——此前「5 分钟充好/9 分钟充饱」表述的工程化实证
+- **「闪充中国」计划：年底 2 万座闪充站**（对照 11/6 已录比亚迪闪充站 12,165 座年底目标）——补能从「电池技术」进入「网络基建」军备（[[nev-battery-swap]] 换电同框 = 闪充+换电双轨时代）

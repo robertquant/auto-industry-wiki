@@ -1,10 +1,10 @@
 ---
 title: 长安汽车 (Changan)
 created: 2026-08-17
-updated: 2026-11-29
+updated: 2026-12-01
 type: entity
 tags: [oem-cn, ev-tech, vehicle]
-sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 长安汽车 (Changan)
@@ -184,3 +184,6 @@ sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-
 - **国内首块 L3 正式号牌（渝 AD0001Z，2025.12）+ 2026 年 L4 Robotaxi 测试牌照**——从「附条件准入」（11/27 已录）到「正式号牌」的落地实证（[[l3-mass-production-2026]]、[[l3-mandatory-standard]]）
 - 技术底座：L3 累计重庆 500 万公里路测、覆盖 191 类场景要素（超国标 10 倍）、零事故零违规；智能化投入累计 225 亿+、团队 7500 人
 - 判断：长安把 L3 牌照军备竞赛（[[l3-architecture-preemption-2026]]）的「量」到「质」都做了——191 类场景要素意味着测试标准远超国标基线，2027.7.1 强制国标（[[ads-light-standard-2026]]）前央企系继续抢「合规话语权」
+
+## 2026-12-01 补充：NEVO X 泰国首秀（晨报）
+- **长安海外品牌 NEVO 首款车型 X 今日泰国首秀**——泰国产能（10/17 已录）的产品落地：长安出海从「贸易出口」进入「基地化+本地化产品」阶段（[[chinese-oem-export]]；[[thailand-ev-import-tax-2027]] 关税墙语境下本地化必要性再确认）

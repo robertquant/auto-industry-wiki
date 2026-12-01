@@ -1,10 +1,10 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-12-01
 type: entity
 tags: [chip, adas, ai, tier1]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 地平线 (Horizon Robotics)
@@ -127,3 +127,8 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 - **舱驾融合芯片 + 车载智能操作平台 2026Q4 量产**——[[cabin-driving-fusion]] 赛道从发布进入量产（对照 [[starry-sky-chip]] 星空双线）
 - **上汽大众 ID.ERA 5X 两周订单破万（征程 6H）**（[[id-era-5x]]）：征程 6H 已在上汽大众 ID. AURA T6（10 月新能源中型 SUV 销冠、订单破 5 万，[[volkswagen]]）与 ID.ERA 5X 双线装车——合资走量通道成型
 - 节奏确认：征程累计 1500 万套/500 款定点，**1000 万→1500 万仅 12 个月**（10/5 已录 1500 万套口径）；份额对照（昇腾 610 86 万颗/14.4%、英伟达盖世口径 1-9 月 37.4%）见 [[auto-chip-competitive-landscape]]
+
+## 2026-12-01 更新：余凯回应 BIS 新规——备货 4-6 个月、芯片不缺货（晚报）
+- **余凯 12/1 发文回应美国 BIS 新规**：重点保障客户顺利生产和出货，**芯片整体不存在断货情况**——部分芯片供货 4-6 个月、部分持续出货
+- 产品线全览：J2/J3/J5、J6B/J6M/J6E/J6P、S6P 及机器人旭日系列——征程/星空/机器人三线矩阵（[[starry-sky-chip]] 语境）
+- 判断：**芯片供应链窗口期 = 明年上半年关键变量**（[[advanced-node-capacity-2027]]、[[us-ai-chip-export-controls-2026]]）——备货 4-6 个月 ≈ 覆盖到 2027 年中，与配额/新规节奏（2027.6 终裁窗口，[[eu-hybrid-export-caps-2026]] 同构）构成「政策风暴前夜」缓冲带；中长期国产替代窗口进一步打开（[[auto-chip-competitive-landscape]]）

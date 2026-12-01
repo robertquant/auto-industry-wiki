@@ -1,10 +1,10 @@
 ---
 title: 城市 NOA 渗透率突破 15%
 created: 2026-05-30
-updated: 2026-11-16
+updated: 2026-12-01
 type: concept
 tags: [adas, city-noa, penetration-rate, data]
-sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 城市 NOA 渗透率突破 15%
@@ -69,3 +69,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-pa
 ## 10/6 更新：8月装机 42.7 万台、渗透率 27.9%
 - **8月城市 NOA 装机 42.7 万台、渗透率 27.9% 创年内新高，但增速放缓**——渗透率曲线进入平台期（对照华为份额 1月 24.4%→8月 16.0%，见 [[huawei-auto]]）
 - 判断：增量逻辑从「功能有无」转向「体验+价格带下沉」，第三方方案商（[[momenta]]、[[yuanrong-qixing]]）贡献近九成增量
+
+## 2026-12-01 更新：佐思口径——第三方方案份额 31.6% 升至第二（AI 日报）
+- **城市 NOA 第三方方案（非车企自研）份额 31.6%**（去年同期 9.7%，+21.9pp 升至第二）——第三方方案商从「补充选项」变「结构主力」（[[qianli-tech]] G-ASD 18 个月百万辆同日放量）
+- 判断：第三方与车企自研（[[xiaopeng]] 图灵共驾、[[huawei-ads]] 乾崑）双轨齐放量——城市 NOA 竞争焦点从「方案归属」转向「体验交付速度」（[[ai-co-driving]] 12 月 OTA 同框）

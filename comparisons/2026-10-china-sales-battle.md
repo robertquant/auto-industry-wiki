@@ -1,10 +1,10 @@
 ---
 title: 2026年10月中国车企销量战报
 created: 2026-11-02
-updated: 2026-11-12
+updated: 2026-12-01
 type: comparison
 tags: [sales, comparison, oem-cn, trend]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-11-02-daily-digest.md, memory/2026-11-02.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md]
+sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-11-02-daily-digest.md, memory/2026-11-02.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 2026年10月中国车企销量战报
@@ -65,3 +65,8 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 - **Model Y 10 月暴跌至 7,807 辆**——自主 10-15 万车型绞杀共振下的标志性失速（[[tesla]]；对照 8 月纯电霸榜时 Model Y 仍在头部，见 [[forecast-tracker]] 08-23 记录）
 - **奔腾小马成黑马**——微型/入门市场在总量探底期的结构性亮点
 - 总量背景：崔东树预计 2026 全年零售约 **1,850 万台（近 6 年谷底）** vs 10 月渗透率约 67% 创新高——「渗透率新高与总量探底并存」= 价格战在透支增量而非创造增量（[[nev-penetration-60-percent]]）
+
+## 12/1 补录：10 月新能源车型榜（晚报）
+- **银河星愿 7.1 万居首**、比亚迪元 6.9 万次席、**比亚迪四款进前十合计超 17 万占榜单 42%**；特斯拉 Model Y 第六（3.23 万）；燃油榜奇瑞瑞虎 7 以 2.13 万领跑
+- ⚠️ **Model Y 口径冲突待核**：11/12 已录「10 月暴跌至 7,807 辆」（乘联零售口径）vs 今日晚报车型榜 3.23 万辆（第六）——统计口径差异（零售 vs 批发/终端）或数据更正，两口径并存（[[tesla]]）
+- 判断：10 万级（星愿/元）与 20 万+（Model Y 修复）两端同强、比亚迪霸榜结构延续；车型榜验证「总量探底但头部车型集中度上升」——价格战淘汰赛进入尾部出清阶段（[[2026-11-market-weak-start]]）
