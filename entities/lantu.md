@@ -1,7 +1,7 @@
 ---
 title: 岚图 (Voyah)
 created: 2026-11-19
-updated: 2026-11-27
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, vehicle, policy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md]
@@ -41,3 +41,6 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily
 - **2027 款岚图泰山广州车展亮相并全球预售：43.99 万，12 月上旬上市**——岚图首个 40 万+ 旗舰（[[lantu-taishan]]）
 - 规格：华为乾崑 ADS 5 四激光 + 鸿蒙座舱 HarmonySpace 6 + 宁德 120kWh 三元锂电池 + 全域 800V（[[800v-platform]]）+ 虎踞底盘 A
 - 判断：资质落地（11 月已录）后岚图用旗舰上探 40 万+——央企高端新能源「品牌冲高」与港股资产叙事同频；乾崑全家桶配置 = 技术叙事完全切换华为系（[[huawei-auto]]）
+## 2026-12-02 更新：11月交付 13,047 辆（晚报）
+- **11 月交付 13,047 辆；1-11 月累计交付同比 +5%**——泰山（[[lantu-taishan]]，12 月上旬上市）进入放量节奏（[[2026-11-china-sales-battle]]）
+- 判断：泰山 43.99 万旗舰上探 + 资质落地（11 月已录）后，岚图进入「港股资产叙事 + 40 万级冲高」双轨验证期

@@ -1,7 +1,7 @@
 ---
 title: 捷豹路虎 (Jaguar Land Rover)
 created: 2026-05-02
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [jaguar, landrover, jlr, europe, tata]
 sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
@@ -67,7 +67,7 @@ sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, euro
 
 ## 关系网络
 
-- [[tata]] - 母公司（印度塔塔汽车）
+- tata - 母公司（印度塔塔汽车，无独立页面）
 - [[chery]] - 合资伙伴（神行者品牌）
 - [[geely]] - 潜在合作方（玛莎拉蒂模式）
 
@@ -133,3 +133,7 @@ sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, euro
 ## 2026-11-28 更新：× Stellantis 敲定美国产卫士——避 15% 关税（晨报）
 - 与 [[stellantis]] 敲定美国本地生产卫士（Defender），规避美国关税（15% 档）——「欧洲豪华品牌 × 欧洲多品牌集团」产能互换样本（[[north-america-ev-trade-barriers-2026]]）
 - 对照 11/23 已录海牙临时禁令（Ti7 外观设计权，[[byd-ti7-eu-design-ban]]）：JLR 在欧用法律武器防守、在美用产能落地防守——双线防御姿态
+
+## 2026-12-02 更新：「神行者」启动 100 家销交服中心招标（晚报）
+- **神行者（Shenxingzhe）启动 100 家销交服中心招标**：基于奇瑞纯电平台（[[shenxingzhe-8]]）、**常熟工厂生产、先在中国销售**——判断：JLR 中国战略只剩「借奇瑞下场」（[[chery]]）
+- 对照 11/28 已录美国产卫士（产能防守）：JLR 全球「欧用法律、美用产能、中用奇瑞」三线防御布局成形

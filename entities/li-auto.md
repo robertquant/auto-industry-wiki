@@ -1,7 +1,7 @@
 ---
 title: 理想汽车 (Li Auto)
 created: 2026-08-10
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
@@ -258,3 +258,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/
 ## 2026-11-19 理想×宁德时代「分手」内幕（21汽车深度）
 - 2025Q4 i6 电池独家供应协议 **8000 包仅交付 4000 包**；积压约 4 万订单年内只交 2.9 万台（i6 延期近万台量级）
 - 理想转向电池深度自研：[[li-auto-lianshan-battery]] 连山电池 + 电机，叠加自研 [[li-auto-m100]] 芯片与 VLA——自研边界从芯片扩到电池，与宁德时代、英伟达两大供应商关系同时重构
+
+## 2026-12-02 更新：11月 45,250 结束两月双降（战报）
+- **11月交付 45,250（+36.4%）结束连续两月同比双降**；**MEGA 连续 3 个月 50万+ MPV 销冠**（[[2026-11-china-sales-battle]]）
+- 判断：MEGA 单点爆款验证「跳出改款竞赛、两年一迭代」（11/30 已录）的聚焦策略——纯电 MPV 场景扛起增量

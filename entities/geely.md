@@ -1,7 +1,7 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-11-28
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, strategy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
@@ -299,3 +299,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-11-28 更新：银河 M8 预售定价落地 19.98-23.58 万（晨报补细节）
 - 三档 19.98/21.58/23.58 万（广州车展窗口预售，11/26 已录 19.98 万起）；**千里浩瀚 H5 + 激光雷达**——智驾硬件上探轿车品类（[[qianli-tech]]）
 - 银河系列 37 个月破 200 万辆后，M8 主打 20 万级插混轿车——银河从走量（星愿）向主力轿车价格带上探（[[2026-guangzhou-auto-show]]）
+
+## 2026-12-02 更新：11月 312,237 辆、海外出口首破百万（战报）
+- **11月 312,237 辆；出口 107,295（+155%）占 34.4%、连续第六个月单月出口超 10 万**；**1-11月海外出口首破百万（1,012,118 辆，+166.5%）**（[[2026-11-china-sales-battle]]）
+- 晚报口径新能源占比升至 63.9%——海外已成第二增长引擎（[[chinese-oem-export]]、[[china-oem-europe-top10-2026]]）

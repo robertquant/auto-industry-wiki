@@ -1,7 +1,7 @@
 ---
 title: 乘联分会智能化指数（2026）
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 type: concept
 tags: [trend, cockpit, adas, sales]
 sources: [raw/articles/2026-12-01-daily-digest.md]
@@ -39,3 +39,6 @@ sources: [raw/articles/2026-12-01-daily-digest.md]
 ## 待观察
 - 指数发布频率与口径稳定性（月度 vs 季度；样本车型范围）
 - 舱外指数能否撬动「停车/充电/生态」场景的产品投入（[[nev-battery-swap]]、[[v2g-2026]] 同域）
+## 2026-12-02 补充：舱外洼地的补位动作——奔驰 × Meta AI 眼镜（AI日报）
+- **奔驰 × Meta AI 眼镜整合进座舱数字化体验**（导航/电话走眼镜、媒体走车内音响）——车企开始用穿戴设备补「舱外 25.5」洼地：入口之争从车内屏幕延伸到「离车不断连」的账号与服务绑定（[[mercedes-benz]]、[[cockpit-ai-evolution]]）
+- 判断：指数洼地本身就是产品机会清单——舱外场景（停车/充电/穿戴）的生态绑定动作将持续（对照 [[alipay-in-car-assistant]] 支付入口）

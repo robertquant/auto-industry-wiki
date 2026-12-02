@@ -1,7 +1,7 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
@@ -214,3 +214,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 - **×北控合作**：十五五高密度换电网络 + 环卫物流车队场景——换电 B 端场景再扩（[[nev-battery-swap]]）
 - **巧克力换电站 2520 座**（11/26 口径，9 月底 2500+ 座，11/14 已录）——与引望×宁德首个量产落地 EP7（[[dongfeng]]）同框，换电生态进入「网络+车型」双兑现期
 - 判断：宁德以「标准制定权（国标牵头）+ 场景绑定（北控）+ 生态落地（EP7）」三重身份巩固补能话语权（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-02 更新：30# 巧克力电池 100kWh 版 + 10月装车 99.4GWh（晚报）
+- **30# 巧克力电池 100kWh 版首发**（11/26 乾崑生态大会预告、12/2 细节披露）：**700km+ 续航 / 99 秒极速换电 / 峰值 6C 超充 / 600kW 峰值放电（3秒级零百）**、明年推多电量版本；**华为乾崑智驾 × 巧克力换电生态打通**——云端 AI 调度「一键到站、即换即走」，为 L3/L4 无感补能铺路；「电池管家」7×24 监测 + 在网电池终身质保（[[nev-battery-swap]]、[[battery-swap-vs-ultra-fast-charging]]）
+- **10 月动力电池装车 99.4GWh（+18.2%）**、1-10 月累计 675.6GWh（+16.9%）；宁德 44.0% 居首但**双雄份额松动、二线（国轩/中创新航/亿纬）崛起**——供应链多元化加速（[[global-battery-market-2026]]、[[ternary-vs-lfp-2026]]）

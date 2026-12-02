@@ -1,7 +1,7 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
@@ -92,3 +92,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 ## 2026-11-29 补充：大狗 PLUS HEV 上市 12.18-13.18 万（晚报）
 - **大狗 PLUS HEV 上市**（11/28）：限时 12.18-13.18 万、Hi2/Hi4 两套混动 + 无图 NOA——混动+智驾双下放 12 万级城市通勤/轻越野市场
 - 判断：长城在坦克百万辆（11/24 已录）的高端化之外，用大狗 PLUS 守住 10-13 万燃油基盘——Hi4 架构（累计 70 万辆）的边际成本红利持续兑现
+
+## 2026-12-02 更新：11月 136,084 辆——坦克/魏牌失速（战报）
+- **11月 136,084 辆；海外 1-11月 61 万达标**；**坦克 -48.7%、魏牌 -30.9% 双失速** vs 欧拉 +172.7%（低基数）（[[2026-11-china-sales-battle]]）
+- 判断：品牌置换加速样本——高端化品牌在本轮淘汰赛中率先失速，2027 年更多二线品牌将被内部清算（[[new-forces-landscape-2026]]）；魏牌半固态上车（[[wey]]）尚未扭转销量

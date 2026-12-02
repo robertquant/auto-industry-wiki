@@ -1,7 +1,7 @@
 ---
 title: 固态电池技术路线
 created: 2026-05-03
-updated: 2026-11-26
+updated: 2026-12-02
 type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -245,3 +245,7 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily
 - **QSEs 室温聚合固态电解质**——室温条件下聚合制备，降本潜力指向规模化（盖世 11/11）
 - **西安电子科技大学薄型涂层工艺**——薄型化涂层路线，降界面阻抗/提能量密度
 - 产业坐标：对照 [[guangwan-jiyan]]（全球首家第三方认证+量产下线）、[[langu-xinnengyuan]]（氧化物电解质多基地）——固态电池进入「材料工艺创新密集期」
+
+## 2026-12-02 更新：产业化顺序共识——「先机器人、后飞行器、再汽车」（晚报）
+- 盖世刊文口径：小鹏、恩力动力一致认为产业化大概率「先机器人、后飞行器、再汽车」，装车验证要到 2027 年前后；能量密度与成本曲线（目前为液态电池 5-10 倍）是最大约束——**2026 更多是技术验证年而非量产年**
+- 判断：产业化顺序已成行业共识（11/25 小鹏仲亮、11/26 曾毓群口径互相印证）——车企固态叙事与量产节奏的预期差将持续，机器人场景先行（[[humanoid-robot-industry]]）

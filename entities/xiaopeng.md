@@ -1,7 +1,7 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-11-29
+updated: 2026-12-02
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
 
@@ -289,3 +289,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-11-29 补充：IRON 商业化时间表定档（AI 日报）
 - **IRON 人形机器人商业化时间表**：2027.1 硬件量产 → Q1 门店实习 → Q2 商业客户发布 → 下半年全球发售；76 自由度、1500+ 触点、80% 触觉覆盖、3 颗图灵芯片 2250 TOPS（[[li-auto-m100]] 语境对照自研芯片复用）
 - 判断：IRON 时间表与 [[xiaopeng-yoyo]]（Robotaxi 2027 广州）、图灵共驾 OTA（2026.12）三线并进——小鹏把 2027 定义为「AI 具身商业化元年」（[[humanoid-robot-industry]]、[[embodied-data-gap-2026]]）；「门店实习→商业客户」路径 = 人形机器人从展示品到服务业劳动力的进度条
+
+## 2026-12-02 更新：11月首破 6 万 + 图灵芯片转对外供应（战报/AI日报）
+- **11月交付 60,041（+63%）首破 6 万创纪录**（[[2026-11-china-sales-battle]]）
+- **顾宏地（12/1 CNBC）：在售全系已搭载自研图灵芯片、不再采购英伟达；计划打包「芯片+AI模型+智驾系统」外供车企/机器人厂商；大众已采用**（联研 ID.UNYX 08 于 3 月合肥量产）——智驾竞争从车型上升到平台层（[[xpeng-chip-external-supply]]）
+- 判断：芯片从成本项变第三业务线（Robotaxi [[xiaopeng-yoyo]] 3000 TOPS 同源）；「客户=竞争对手」矛盾决定短期只落地非直接竞争方（[[yinwang]] 引望模式复制）

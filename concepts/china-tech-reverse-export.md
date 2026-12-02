@@ -1,7 +1,7 @@
 ---
 title: 中国技术反向输出
 created: 2026-04-30
-updated: 2026-11-20
+updated: 2026-12-02
 type: concept
 tags: [strategy, china, europe, partnership]
 sources: [raw/articles/2026-04-30-renault-daily.md, memory/2026-06-19.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md]
@@ -107,3 +107,6 @@ sources: [raw/articles/2026-04-30-renault-daily.md, memory/2026-06-19.md, daily-
 智驾输出成为中国技术出海的新范式。区别于传统的整车出口或平台输出，智驾是"核心关键技术"的输出，对欧洲车企的产业链影响更为深远。
 
 相关：[[momenta]]、[[huawei-ads]]、[[xiaopeng]]、[[zhuoyu]]
+## 2026-12-02 更新：从智驾方案输出延伸到自研芯片——大众采用小鹏图灵（AI日报）
+- **大众已采用小鹏自研图灵芯片**（联研 ID.UNYX 08 于 3 月合肥量产），小鹏计划整包外供（[[xpeng-chip-external-supply]]）——反向输出从方案级（[[momenta]]/[[huawei-ads]]）延伸到芯片级，模式对标华为引望（[[yinwang]]）
+- 判断：外资车企成为中国智驾技术栈确定性买家；「技术换市场」的交换物从平台/方案升级为芯片 + AI 模型（对照 [[china-oem-europe-top10-2026]] 出口配额化语境）

@@ -1,7 +1,7 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-02
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -334,3 +334,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **Momenta R7 世界模型辅助驾驶量产与 OTA 时间表**：2026 首批搭载纯电 GLC 与纯电 CLA，覆盖高速/城区/泊车「车位到车位」；**2027 扩展至新长轴距 GLE、新一代 S 级**——R7 从「单车型试点」（11/8 已录）进入「全家族铺开」（[[momenta]]）
 - **奔驰 = Momenta 合作车企中路测覆盖城市最多的品牌**——豪华品牌智驾本土化进入实质交付阶段（对照 [[bmw]] 同芯线、[[audi]] Momenta R7 12 月 OTA）
 - 中国团队主导全新 AI 智能座舱同步落地——「由中国定义」从座舱延伸到智驾交付节奏（[[china-tech-reverse-export]]）
+
+## 2026-12-02 更新：× Meta 战略合作——AI 眼镜成为座舱新入口（AI日报）
+- **奔驰成为首家把 Meta AI 眼镜直接整合进汽车数字化体验的车企**（MB.OS 基底）：导航提示、电话通过眼镜播放，媒体内容仍走车内音响，无缝流转
+- 判断：座舱交互外溢穿戴设备——呼应乘联「舱外智能化指数 25.5」洼地（[[intelligence-index-2026]]）；屏幕竞争卷不动了，入口之争延伸到「离车不断连」的账号与服务绑定（[[cockpit-ai-evolution]]、[[alipay-in-car-assistant]]）

@@ -1,7 +1,7 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
@@ -369,3 +369,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - 判断：前三季利润 -98.7% + 裁员 10 万 + 智库「卖身建议」= 大众的德国成本结构与中国市场叙事同时进入终局清算期（[[japanese-automaker-crisis-2026]] 同构）
 - 营业利润口径补充：前三季 0.71 亿欧、同比 **-98.7%**（对照 11/12 已录「Q3 经营亏损 58 亿欧、前 9 个月经营利润仅 0.1 亿欧」——两个口径均近归零，量级一致）
 - **在华交付 -30.2%**（前三季）——在华失速与 ID. AURA T6 新能源爆款（10 月 1.2 万辆已录）并行：结构性下滑+结构性爆款并存，合资转型「定点爆破」（[[id-era-5x]]、[[courizon]]）
+
+## 2026-12-02 更新：CARIAD 重振计划将公布 + 印度关税纠纷 + 采用小鹏芯片（晚报/AI日报）
+- **CARIAD 12 月预计公布重振计划**：再裁约 1000 人、2027-2031 削减 61 亿欧投资、团队 6500→4300 人——判断：软件自研路线终结（[[courizon]] 合资承接判断强化）
+- **大众向印度法院质疑零部件进口关税区别对待**——新兴市场关税博弈（对照 [[eu-hybrid-export-caps-2026]] 配额）
+- **大众已采用小鹏图灵芯片**（联研 ID.UNYX 08 于 3 月合肥量产）——外资车企成为中国智驾技术栈确定性买家（[[xpeng-chip-external-supply]]、[[china-tech-reverse-export]]）

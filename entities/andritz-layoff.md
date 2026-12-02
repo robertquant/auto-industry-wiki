@@ -52,4 +52,4 @@ sources: [raw/articles/2026-07-07-daily-topics.md]
 ## 相关页面
 - [[eu-ev-market-2026]] - 欧洲EV市场动态
 - [[ice-supplier-divergence]] - 燃油车供应商分化
-- [[supply-chain]] - 供应链动态
+- supply-chain - 供应链动态（无独立页面）

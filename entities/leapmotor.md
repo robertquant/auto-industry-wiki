@@ -1,7 +1,7 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-12-01
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
@@ -284,3 +284,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 
 ## 2026-12-01 补充：2027Q1 萨拉戈萨再投产（晨报）
 - **晨报口径：明年 Q1 借 Stellantis 萨拉戈萨工厂再投产新车型**——B10（10/16 已录）+ 第二款同厂追加（11/20 已录）的产能铺垫确认：零跑本地化产能阶梯式扩张，配额时代（[[eu-hybrid-export-caps-2026]]）纯电免疫逻辑强化（[[stellantis]]）
+
+## 2026-12-02 更新：11月 111,823 连续 5 个月破 10 万（战报）
+- **11月全球交付 111,823（+59%）连续 5 个月破 10 万**；**1-11月出口超 20 万辆提前完成全年目标**；前三季度净利 2.5 亿连续季度盈利（[[2026-11-china-sales-battle]]）
+- 判断：量利双增 + 出口提前达标 = 「销量≠利润」命题下的例外样本（[[new-forces-landscape-2026]]）

@@ -1,7 +1,7 @@
 ---
 title: 2026年11月零售开局走弱
 created: 2026-11-13
-updated: 2026-11-27
+updated: 2026-12-02
 type: concept
 tags: [trend, sales, policy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md]
@@ -49,3 +49,5 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **盖世口径：前十个月零售累计跌超 20%、金九银十消失，全年零售预计约 1850 万辆（回到十二年前水平）**——「近十年最艰难一年」定性（[[2026-guangzhou-auto-show]] 开幕评论）
 - 10 月新能源零售 110.9 万辆、渗透率 67.5%；**11 月上半月渗透率超 70%**
 - 判断：总量回十二年 + 渗透率创新高 = 油电切换快、蛋糕变小——内需总量收缩成为 2027 车企「出海+高端化」之外最硬的约束（[[china-brand-market-share-2026]]）
+## 2026-12-02 补充：11月全月口径定性（战报）
+- 乘联分会口径：11 月 1-22 日零售约 -25%、新能源 -13%——定性「结构性托底、淘汰赛」；战报日出口全线高增印证「总量收缩 + 出口唯一增长极」（[[2026-11-china-sales-battle]]）

@@ -1,7 +1,7 @@
 ---
 title: 三元锂 vs 磷酸铁锂（2026装车结构逆转）
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-02
 type: comparison
 tags: [comparison, battery-tech, trend, pricing]
 sources: [raw/articles/2026-11-12-daily-digest.md, daily-news/2026-11-12-gasgoo-evening.md]
@@ -40,3 +40,11 @@ sources: [raw/articles/2026-11-12-daily-digest.md, daily-news/2026-11-12-gasgoo-
 - [[solid-state-battery]] - 下一代电池路线（对三元/铁锂都是变量）
 - [[byd]] - 铁锂+刀片技术主导者
 - [[yangwang]] - 铁锂高性能化（30C 放电）实证
+## 2026-12-02 更新：10月装车数据——铁锂占比升至 86.9%（晚报）
+
+| 维度 | 磷酸铁锂 | 三元锂 |
+|------|-----------|--------|
+| 10月装车 | 86.3GWh 占 **86.9%** | 占 **12.9%**（同比 **-22.8%**） |
+
+- 10 月国内动力电池装车 99.4GWh（+18.2%）、1-10 月累计 675.6GWh（+16.9%）；纯电装车占比 83.0%（[[global-battery-market-2026]]、[[catl]]）
+- 判断：三元同比 -22.8% 加速收缩、铁锂占比新高——「高端标签易主」从 9 月跌破 15% 走向 10 月跌破 13%；宁德双雄份额松动背景下铁锂内部二线竞争成为新变量

@@ -1,7 +1,7 @@
 ---
 title: 2026年汽车行业AI工程化
 created: 2026-09-19
-updated: 2026-11-01
+updated: 2026-12-02
 type: concept
 tags: [ai, trend, oem-cn, sw, strategy]
 sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-11-01-daily-digest.md]
@@ -87,3 +87,7 @@ AI在汽车行业正经历类似于2020-2021年「电动化从概念到量产」
 ## 2026-11-01 更新：AI WORLD 年会——「钱投错层」警示
 - **83.7% 车企 AI Agent 投入在办公/客服「浅水区」**；研发/生产/供应链等纵深场景仅 **16.3%**（央广网 10/30 口径）——工程化「元年」的另一面：投入结构仍集中在轻场景
 - 判断：浅水区（办公/客服）是「流量生意」（对照 [[tencent-tai]] 工具链底座），深水区（研发/制造/供应链）是「效率生意」但门槛高——车企 AI 预算的 80% 以上押在低壁垒场景，说明工程化从「有没有」到「深不深」还有一整个组织周期（[[organization-friction]]）；16.3% 的纵深投入正是 [[ai-auto-rnd-whitepaper]] 白皮书主张的错位所在
+
+## 2026-12-02 更新：AI 投资蔓延供应链中游（AI日报）
+- **德赛西威 × 阿里云 AI 框架战略合作**（智能座舱/智算基础设施/AI Agent）+ **华勤技术 50 亿元定增**（25 亿 AI 算力集群、6 亿智能网联汽车电子）
+- 判断：座舱竞争从「卖硬件」转向「算力+模型+Agent」打包交付——Tier1 自己没有大模型和智算只能绑云厂商（[[tencent-tai]] 同域）；AI 投资从整车厂蔓延供应链中游，账期与产能利用率是后续检验指标

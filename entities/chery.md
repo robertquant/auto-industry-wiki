@@ -1,7 +1,7 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md]
@@ -186,3 +186,6 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 ## 2026-11-28 更新：单月出口 19.47 万辆（+61.5%，晨报口径）
 - 出口王地位延续（8 月 19.7 万已录）；1-9 月中国大盘出口 820.5 万辆 +65.8%，全年破千万无悬念（[[chinese-oem-export]]）
 - 判断：出口占比超 70% 的结构（10/20 已录）继续强化——国内总量收缩（[[2026-11-market-weak-start]]）下出口是唯一增长极
+
+## 2026-12-02 更新：11月 274,851 辆、出口占 67%（战报）
+- **11月 274,851 辆；出口 183,599（+34.3%）占 67%**——出口王结构继续强化（11/28 已录单月出口 19.47 万，口径一致）（[[2026-11-china-sales-battle]]、[[china-export-leaders-2026]]）

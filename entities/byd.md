@@ -1,7 +1,7 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-01
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -363,3 +363,7 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 - **第二代海豹 07 上市 13.59 万起**：云辇-M 磁流变悬挂（此前 30 万+ 专属）下放 13 万级——比亚迪「技术旗舰配置→走量价格带」的下放速度再次刷新（对照 [[denza-n8]] 技术堆料、[[song-ultra-dmi]] 智驾下放）
 - 海鲸 MPV 锚定约 30 万级（晨报口径，[[byd-hai-jing]]）——海洋网在 13 万级（海豹 07）与 30 万级（海鲸）两端同步扩张
 - 判断：广州车展叙事权换手样本（[[2026-guangzhou-auto-show]]）——比亚迪不带新品牌叙事，靠「配置下放+旗舰上探」双线挤压；云辇-M 下放使 13 万级底盘竞争进入「磁流变」时代（对照 [[chassis-domain-control]]）
+
+## 2026-12-02 更新：11月销量 500,170 重回 50 万（战报）
+- **11月 500,170 辆（+4.2% 止跌回升，创年内新高）**：乘用车 493,087、出口新能源 172,834（占 34.6%）；王朝海洋 427,512 为绝对基盘、方程豹 50,258（钛7 单月贡献 33,906）；1-11月累计 412.2 万（-1.44%）（[[2026-11-china-sales-battle]]）
+- 判断：国内负增长背景下出口占比 34.6% + 方程豹/仰望高端上探成为双增长支点（[[chinese-oem-export]]）

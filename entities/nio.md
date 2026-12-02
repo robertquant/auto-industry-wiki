@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-11-30
+updated: 2026-12-02
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
@@ -264,3 +264,7 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **AI 原生组织量化数据披露**：**7500+ Agent / 290 万实例**；研发人效 **+43%** / 综合效率 **+35%** / 库存周转 **+23%** / 交付达成率 **99%**（NIO IN 2026 后续口径）——六层架构（11/26 已录）从「叙事」进入「数字兑现阶段」（[[ai-engineering-2026]]）
 - **广州车展三品牌同台**：NIO + 乐道 + 萤火虫 10 款车型 + 12 项全栈技术；**ES8 玄金揽月特别版上市（五座 43.48 万起）**；**乐道 L60 黑骑士版首发**，L60 累计交付近 12 万台
 - 判断：AI 组织效率数字（人效 +43%）是「AI 原生」叙事的关键背书——新势力估值竞争从车型销量延伸到组织效率（对照 [[xiaopeng]] 图灵 AI 共驾 [[ai-co-driving]]、[[li-auto]] 自研芯片路线）
+
+## 2026-12-02 更新：11月 34,323、萤火虫首破万 + ET5T 定档（战报/晚报）
+- **11月交付 34,323**；**萤火虫单月首破万台、11/27 达成第 10 万台里程碑**（连续三个月刷新纪录）；乐道 L90 累计交付 7 万、一年保值率 76.4% 居 30 万级新能源大型 SUV 第一；子品牌合计贡献过半销量（[[2026-11-china-sales-battle]]）
+- **全新 ET5T 定档 12/19 NIO Day 发布**——三品牌梯队化放量 + 换代窗口开启（对照 [[leapmotor]] 连续 5 个月破 10 万）

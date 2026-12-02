@@ -2046,3 +2046,14 @@
 - 导航更新：index.md Last updated 2026-12-01；Total 415→**416**（concepts 202→203）；新增 intelligence-index-2026 条目；blurb 更新 19 条
 - 完整性校验：comm 输出为空 ✅（416 注册 = 416 文件，0 缺失）；新增内容 wikilink 校验无断链（3 个锚点/别名链接为既有内容，非本次引入）
 - 未建页（单次提及未达阈值/已覆盖）：安森美两项日本供应链合作（SiC 混动功率链路渗透，边缘事件，素材已录）、宇树成都基地（并入 humanoid-robot-industry）、方程豹鲨鱼明日上市（12/2 预热）、星越L PLUS（12/6 未来事件）、冯兴亚第三点建议（口径未展开）
+
+## [2026-12-02] ingest | 每日整理（晨报 + 汽车AI日报 + 盖世晚报；11月战报日 + 小鹏芯片外供）
+- 新建 raw/articles/2026-12-02-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-02-gasgoo-evening.md）
+- 新建对比页 1：**2026-11-china-sales-battle**（11月战报：比亚迪50.02万重回50万/出口17.28万占34.6%、吉利312,237+出口首破百万1,012,118(+166.5%)、奇瑞出口占67%、长城坦克-48.7%/魏牌-30.9%失速、零跑111,823连5个月破10万量利双增、小鹏60,041首破6万、理想结束两月双降、鸿蒙智行均价近40万但同比-53.2%；大盘11/1-22零售-25%/新能源-13%定性「结构性托底、淘汰赛」）
+- 新建概念 1：**xpeng-chip-external-supply**（小鹏图灵芯片外供=华为引望模式复制：顾宏地CNBC披露全系搭载图灵不再采购英伟达、打包「芯片+AI模型+智驾系统」外供车企/机器人厂、大众已采用ID.UNYX 08合肥量产；先天矛盾「客户=竞争对手」、短期只落地非直接竞争方）
+- 更新实体页 15：byd（11月战报）、geely（出口首破百万）、chery（出口占67%）、great-wall（坦克/魏牌失速）、leapmotor（出口提前达标）、xiaopeng（首破6万+芯片外供）、li-auto（结束两月双降+MEGA销冠）、nio（萤火虫首破万+ET5T定档12/19）、xiangjie（鸿蒙智行38,343/均价近40万）、saic（43.9万创年内新高）、lantu（13,047）、catl（30#巧克力100kWh版细节+10月装车99.4GWh/宁德44%双雄松动）、volkswagen（CARIAD重振计划将公布/印度关税纠纷/采用小鹏芯片）、jaguar-land-rover（神行者100家销交服中心招标/常熟生产/借奇瑞下场）、mercedes-benz（×Meta AI眼镜座舱新入口）
+- 更新概念页 5 + 对比页 1：solid-state-battery（产业化顺序共识：先机器人后飞行器再汽车/2026=验证年）、nev-battery-swap（乾崑×巧克力打通/电池管家7×24+终身质保）、ternary-vs-lfp-2026（10月铁锂86.9%/三元12.9%同比-22.8%）、intelligence-index-2026（奔驰Meta=舱外洼地补位）、china-tech-reverse-export（延伸至芯片级）、ai-engineering-2026（AI投资蔓延供应链中游）、2026-11-market-weak-start（11月定性）
+- 断链修复 3：jaguar-land-rover [[tata]]、andritz-layoff [[supply-chain]]、nev-battery-swap [[supply-chain]]——均为「相关页面」脚注幻影链接，改纯文本
+- 导航更新：index.md Last updated 2026-12-02；Total 416→**418**（concepts 203→204、comparisons 14→15）；新增 2 条目；blurb 更新 20 条
+- 完整性校验：comm 输出为空 ✅（418 注册 = 418 文件，0 缺失）；更新页 wikilink 校验无断链（锚点/别名链接为既有内容）
+- 未建页（单次提及未达阈值/已覆盖）：VinFast 3.7亿美元收购日产/奔驰越南工厂（并入出海语境，单次提及）、乐道L90保值率数据（并入 nio）、华勤/德赛西威公司页（并入 ai-engineering-2026）、奔驰×Meta合作细节（并入 mercedes-benz/intelligence-index-2026）、ID.UNYX 08（并入 volkswagen/xpeng-chip-external-supply）、丰田10月数据（11/30已录）
