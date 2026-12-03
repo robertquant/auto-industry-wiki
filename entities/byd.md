@@ -1,7 +1,7 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-02
+updated: 2026-12-03
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -367,3 +367,8 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 ## 2026-12-02 更新：11月销量 500,170 重回 50 万（战报）
 - **11月 500,170 辆（+4.2% 止跌回升，创年内新高）**：乘用车 493,087、出口新能源 172,834（占 34.6%）；王朝海洋 427,512 为绝对基盘、方程豹 50,258（钛7 单月贡献 33,906）；1-11月累计 412.2 万（-1.44%）（[[2026-11-china-sales-battle]]）
 - 判断：国内负增长背景下出口占比 34.6% + 方程豹/仰望高端上探成为双增长支点（[[chinese-oem-export]]）
+
+## 2026-12-03 更新：120km/h L3 批量路测启动 + 方程豹鲨鱼上市（晨报/AI日报）
+- **获 120km/h L3 路测许可，12/2 启动批量上路实测**：腾势 N9 天神之眼方案，璇玑 A3（自研 4nm 芯片）+ 算法 + 整车架构全栈自研，覆盖感知/算力/控制/执行**十重冗余**（[[byd-xuanji-a3]]）；2023 年全国首张 L3 高快速路牌照、2024 年首批 L3 准入试点后瞄准产品成熟度验证（[[l3-mass-production-2026]]）
+- **方程豹鲨鱼皮卡国内上市 21.68 万起**：DMO 平台 + 1.5T 双电机、亏电油耗 7.2L——海外先行（Shark 6）后「海归」转内销（[[fangchengbao-shayu]]）
+- 判断：120km/h 批量实测 = L3 从「牌照竞速」进入「验证里程竞速」（[[l3-mandatory-standard]] 2027 国标窗口）；比亚迪用全栈自研（璇玑 A3）对冲华为系（[[huawei-ads]]），与 Waymo×AMD（[[waymo]]）共同加速「去英伟达化」（[[autonomous-driving-chips]]）

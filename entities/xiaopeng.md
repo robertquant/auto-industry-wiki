@@ -1,7 +1,7 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-02
+updated: 2026-12-03
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
 
@@ -294,3 +294,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **11月交付 60,041（+63%）首破 6 万创纪录**（[[2026-11-china-sales-battle]]）
 - **顾宏地（12/1 CNBC）：在售全系已搭载自研图灵芯片、不再采购英伟达；计划打包「芯片+AI模型+智驾系统」外供车企/机器人厂商；大众已采用**（联研 ID.UNYX 08 于 3 月合肥量产）——智驾竞争从车型上升到平台层（[[xpeng-chip-external-supply]]）
 - 判断：芯片从成本项变第三业务线（Robotaxi [[xiaopeng-yoyo]] 3000 TOPS 同源）；「客户=竞争对手」矛盾决定短期只落地非直接竞争方（[[yinwang]] 引望模式复制）
+
+## 2026-12-03 补充：IRON 定价超 30 万、利润率或 50%（晚报）
+- **何小鹏给 IRON 定价：超 30 万元（约 4.5 万美元），利润率可能 50%**——车企机器人业务首次给出明确「高价高利」定价锚点（11/29 已录商业化时间表补价格维度）
+- 判断：50% 利润率锚点 = 人形机器人被定价为「智驾级毛利」产品（[[humanoid-robot-industry]]）——对比汽车行业 3.2% 利润率（[[auto-industry-profit-2026]]），机器人叙事自带估值溢价；兑现前提仍是 2027.1 硬件量产（11/29 已录）

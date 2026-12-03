@@ -1,7 +1,7 @@
 ---
 title: Waymo
 created: 2026-10-09
-updated: 2026-10-30
+updated: 2026-12-03
 type: entity
 tags: [oem-us, adas, trend, export]
 sources: [raw/articles/2026-10-09-daily-digest.md, comparisons/waymo-vs-tesla-robotaxi-2026.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md]
@@ -45,3 +45,8 @@ Alphabet 旗下 L4 自动驾驶公司，全球 Robotaxi 运营实绩的绝对领
 ## 2026-10-30 更新：入局日本（×丰田 bZ4X）
 - **10/30 官宣 × [[toyota]]**：2027 年日本 bZ4X 全无人出租，后拓英国等右舵市场；高冈工厂量产线装 Waymo 硬件——日本首个本土量产车全无人出租
 -扩张路线图更新：美国 15 城 + 欧洲 + 日本——「市场扩张竞赛」继续（见 [[waymo-vs-tesla-robotaxi-2026]]）
+
+## 2026-12-03 更新：×AMD 官宣 + 计算架构首次公开（AI日报）
+- **12/1 官宣采用 AMD 嵌入式 x86 CPU 承载感知/规划/实时控制**——**首次公开计算架构**：自研 5nm ASIC 超 1000 TOPS + AMD x86 异构，合作方 7 家（AMD/英伟达/美光/三星/闪迪/Socionext/台积电）
+- 判断：**「去英伟达化」不是去算力**——Waymo 保留英伟达（7 家合作方之一）但核心感知算力自研 ASIC + x86 多元异构（对照 [[byd]] 国产 4nm 全栈自研同日 L3 实测）：智驾护城河从「买到最好的芯片」变「自己定义算力 + 跑最多验证数据」（[[autonomous-driving-chips]]、[[auto-chip-competitive-landscape]]）
+- 更新：技术底座（页首）扩展为「自研算力 + 数据飞轮」双底座

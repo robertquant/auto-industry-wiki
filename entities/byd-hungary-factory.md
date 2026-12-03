@@ -1,7 +1,7 @@
 ---
 title: 比亚迪匈牙利工厂
 created: 2026-06-16
-updated: 2026-11-23
+updated: 2026-12-03
 type: entity
 tags: [byd, europe, strategy, investment]
 sources: [memory/2026-06-16.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md]
@@ -47,3 +47,8 @@ sources: [memory/2026-06-16.md, raw/articles/2026-10-17-daily-digest.md, raw/art
 ## 2026-11-23 更新：Ti7 欧盟禁售令冻结匈牙利工厂生产（重大冲击）
 - **海牙法院 11/20 临时禁令**：禁止 Ti7 在欧盟销售/进口 + **禁止匈牙利工厂生产 Ti7**，罚金上限 1000 万欧（[[byd-ti7-eu-design-ban]]）——匈牙利厂投产初期即遭核心车型生产冻结
 - 判断：欧洲本地化战略（[[eu-hybrid-export-caps-2026]] 配额内份额胜负手，10/20 已录）新增知识产权风险维度；匈牙利厂产能可转向其他车型（海鸥/Atto 系列），但 Ti7 欧洲计划（2026 年前后投放窗口）受实质挫伤
+
+## 2026-12-03 更新：塞格德工厂定档 2027 投产（晚报）
+- **12/2 王传福会见匈牙利总理毛焦尔·彼得**：塞格德工厂时间表落定——**2027 年投产、目标年产能 30 万辆、总投资 40 亿欧、占地 300 公顷**；一期 15 万辆，**首产 Dolphin Surf（海鸥欧洲版）**，配套刀片电池产线；投产时点从 2025 年一路后移至今（[[byd]]）
+- **闪充站配套**：2027 年底前 30 多国建成 3000 座闪充站（匈牙利 50 座，[[ultra-fast-charging]]）
+- 判断：欧盟反补贴税 + 混动配额（[[eu-hybrid-export-caps-2026]]）背景下本地化生产是唯一通路——2027 投产踩在配额终裁（2027.6）与强制国标窗口前；Ti7 禁令（11/23 已录）后产能转向 Dolphin Surf/海鸥系，验证「禁售单一车型不锁产能」判断（[[eu-industrial-accelerator-act]]）

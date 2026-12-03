@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-02
+updated: 2026-12-03
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
@@ -268,3 +268,7 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 ## 2026-12-02 更新：11月 34,323、萤火虫首破万 + ET5T 定档（战报/晚报）
 - **11月交付 34,323**；**萤火虫单月首破万台、11/27 达成第 10 万台里程碑**（连续三个月刷新纪录）；乐道 L90 累计交付 7 万、一年保值率 76.4% 居 30 万级新能源大型 SUV 第一；子品牌合计贡献过半销量（[[2026-11-china-sales-battle]]）
 - **全新 ET5T 定档 12/19 NIO Day 发布**——三品牌梯队化放量 + 换代窗口开启（对照 [[leapmotor]] 连续 5 个月破 10 万）
+
+## 2026-12-03 更新：Q3 连续四季度盈利 + 吉利体系换电车型披露（晨报）
+- **Q3 财报：经调整净利 8.38 亿，连续四季度盈利**；营收 339.55 亿（+55.8%）、毛利率 17.2%——「17% 毛利率平台 + 持续盈利」在主流新势力中站稳（对照 [[leapmotor]] 连续盈利口径，[[new-forces-landscape-2026]]）
+- **李斌披露：吉利体系将推适配蔚来标准的换电车型**——[[geely-nio-swap-alliance]] 从「资本互持 + 标准共建」走向「车型落地」，换电朋友圈从口头走向实质（[[nev-battery-swap]]）

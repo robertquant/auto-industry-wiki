@@ -1,7 +1,7 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-03
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -180,3 +180,8 @@ Cybercab投运后，MPCI（平均关键安全介入里程）成为行业关注�
 
 ## 2026-12-01 watch：12/3 股东大会——AI5/FSD 口径
 - 北京时间 12/4 凌晨特斯拉年度股东大会：关注 AI5 芯片口径（11/21 马斯克「设计基本完成、AI6 启动」，11/23 已录）与 FSD/TAD 监管节奏更新（[[tesla-tad-europe-2026]] 意大利首例后的欧洲推进）
+
+## 2026-12-03 更新：传弃 AI4.5 + 上海工厂 11 月交付转负（晚报）
+- **传放弃 AI4.5 芯片**（《信息报》）：内存带宽问题（原用于下一代 FSD）；**AI5/AI6 转由整车团队主导**（原主要面向 Optimus 设计）；三星已拿 165 亿美元得州泰勒厂 A16 合同——FSD 算力路线再生变数（⚠️传闻口径，12/4 凌晨股东大会为验证窗口，11/23 已录）
+- **上海工厂 11 月交付 85,729 辆（同比 -1.1%）**：终结连续 12 个月同比增长——产品周期与竞争压力开始体现在数据上（对照 [[byd]] 11 月重回 50 万）
+- 判断：AI4.5 弃用 = 芯片迭代「9 个月周期」（11/23 已录）的路径修正——内存带宽瓶颈把重心推向 AI5/AI6（[[auto-chip-self-develop]]）；上海转负是「出口基地」模式（11/24 已录）下的内需收缩信号（[[chinese-oem-export]] 语境）

@@ -1,7 +1,7 @@
 ---
 title: Twingo E-Tech
 created: 2026-06-25
-updated: 2026-11-27
+updated: 2026-12-03
 type: entity
 tags: [renault, europe, entry-ev, china-tech]
 sources: [memory/2026-06-25.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
@@ -107,3 +107,7 @@ sources: [memory/2026-06-25.md, raw/articles/2026-10-17-daily-digest.md, raw/art
 
 ## 2026-10-30 更新：上海 ACDC 主导 22 个月
 -**上海 ACDC 主导开发、22 个月完成**——「中国速度」压缩开发周期实证（见 [[renault-acdc-model]]、[[automotive-rd-speed]]），平价电动车的中国供应链开发范式
+
+## 2026-12-03 更新：定价落地——法国 12/16 开放订购、西班牙 19,862 欧（晨报）
+- **定价落地**：法国 12/16 开放订购；西班牙促销价 **19,862 欧**——<2 万欧锚点兑现（10/16 已录目标口径），正面拦截中国低价小车（[[renault]]、[[entry-ev-profit-crisis]]）
+- 判断：但「欧洲制造」标签缺失可能排除补贴资格（[[eu-industrial-accelerator-act]] 12/3 已录）——平价定价与补贴资格的裂缝是走量风险（[[france-social-leasing-2026]] 语境）

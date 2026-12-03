@@ -1,7 +1,7 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-12-02
+updated: 2026-12-03
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md]
@@ -189,3 +189,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 ## 2026-12-02 更新：11月 274,851 辆、出口占 67%（战报）
 - **11月 274,851 辆；出口 183,599（+34.3%）占 67%**——出口王结构继续强化（11/28 已录单月出口 19.47 万，口径一致）（[[2026-11-china-sales-battle]]、[[china-export-leaders-2026]]）
+
+## 2026-12-03 更新：越南合资工厂投产——本地化体系输出（晨报）
+- **越南合资工厂投产**：一二期合计 **12 万辆/年**产能——东南亚本地化产能落子（[[chinese-oem-export]]）
+- 判断：出口王（11 月出口占 67%，12/2 已录）从「整车出口」向「本地制造体系输出」演进——与吉利国际研究院（[[geely]]）、比亚迪塞格德（[[byd-hungary-factory]]）同周共振：出海竞争进入「体系本地化」阶段

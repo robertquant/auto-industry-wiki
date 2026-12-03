@@ -1,7 +1,7 @@
 ---
 title: 智驾芯片格局
 created: 2026-06-30
-updated: 2026-11-19
+updated: 2026-12-03
 type: concept
 tags: [chip, autonomous-driving, ai, chinese]
 sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, memory/2026-08-18.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, memory/2026-11-08.md]
@@ -182,3 +182,8 @@ sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-n
 ## 2026-11-19 高通 8650 中阶收割 + 零跑 LKC 数据
 - **高通 SA8650P 下探 10 万级**：[[leapmotor-lafa5]] 双芯片方案（8295P+8650）官宣——骁龙 Ride 抢中阶，蚕食英伟达 Orin 以下区间；已在合资端落地（[[gac-toyota]] 铂智3X Orin→8650）——第三方智驾平台 10-30 万价格带加速收割
 - **零跑 LKC**（自研底层视觉方案）出货超 45 万台、L2 出货 105 万套（11/18 披露）——自研低阶方案走量 vs 高阶外购（高通）的「两条腿」结构验证：中阶市场自研与外购并存
+
+## 2026-12-03 更新：「去英伟达化」中美同步加速——Waymo 自研 ASIC + 比亚迪国产 4nm（AI日报）
+- **Waymo 首次公开计算架构**（12/1 × AMD 官宣）：自研 5nm ASIC 超 1000 TOPS + AMD 嵌入式 x86 CPU（感知/规划/实时控制），合作方 7 家保留英伟达（[[waymo]]）——美国侧「自研 ASIC + x86 多元异构」
+- **比亚迪 120km/h L3 批量实测**：璇玑 A3 国产 4nm 全栈自研（[[byd-xuanji-a3]]、[[byd]]）——中国侧「自研芯片 + 验证里程」
+- 判断：智驾护城河从「买到最好的芯片」变成「**自己定义算力 + 跑最多的验证数据**」——单押英伟达的路越走越窄（[[nvidia]] 中国份额 45.1%→28.5% 已录）；中美头部玩家同周摆上「自研算力」牌桌（对照 [[tesla]] AI5/AI6 整车团队主导、[[xiaopeng]] 图灵外供 [[xpeng-chip-external-supply]]）

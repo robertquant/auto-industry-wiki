@@ -1,7 +1,7 @@
 ---
 title: 2026年11月中国车企销量战报
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 type: comparison
 tags: [comparison, sales, oem-cn, trend]
 sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md]
@@ -41,3 +41,9 @@ sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-
 - [[2026-10-china-sales-battle]] - 上月战报（48.5 万/环比口径对照）
 - [[2026-09-china-sales-battle]] - 9 月战报
 - [[china-export-leaders-2026]] - 出口排名
+
+## 12/3 补充：乘联批发口径——11 月新能源批发预估 185 万辆（+8%）
+
+- **乘联分会口径（12/3）**：11 月新能源乘用车厂商批发预估 **185 万辆（+8%、环比 +4%）**，增速显著高于大盘；厂商预估：比亚迪 49.3 万、吉利 21.8 万、奇瑞 12.4 万、长安 12.4 万、零跑 11.1 万、小鹏 6.0 万、小米 5 万+、理想 4.5 万、蔚来 3.4 万（与页首车企战报口径互证）
+- 「五重推力」：高油价油电替代、出口高增、新势力新车放量、碳酸锂成本回落、以旧换新年末冲刺——但定性**结构性叠加而非内需全面反转**
+- **剪刀差警示**：批发 185 万（+8%）vs 零售渗透率 71.3% 而乘用车零售同比下滑——年末冲量后 2027 购置税减半窗口收窄才是真正考题（[[2026-11-market-weak-start]]、[[auto-price-hike-2026]]）

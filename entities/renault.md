@@ -1,7 +1,7 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-03
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -472,3 +472,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **巴西库里蒂巴工厂本月投产 EX2**——吉利 GEA 平台两款吉利车型年底投产（11/13 已录）的首款落地车型，命名 EX2
 - **Twingo 上海研发 21 个月降本 40%**——「中国工程、欧洲制造」（[[renault-acdc-model]]、[[twingo-e-tech]]）的成本数据背书：上海牵头开发 + 100 周投产（11/27 已录）口径下的降本量化
 - 判断：巴西 GEA 投产 = 雷诺-吉利合作从「平台授权」进入「产品落地」，南美复制欧洲 ACDC 模式（11/20 已录 38 亿雷亚尔联合投资语境）；Twingo 降本 40% 是欧洲平价电动生死线（[[entry-ev-profit-crisis]]）的直接答案
+
+## 2026-12-03 更新：Twingo 定价落地 + 「欧洲制造」标签矛盾显性化（晨报/晚报）
+- **Twingo E-Tech 定价落地**：法国 12/16 开放订购、西班牙促销价 **19,862 欧**——<2 万欧锚点兑现，正面拦截中国低价小车（[[twingo-e-tech]]、[[entry-ev-profit-crisis]]）；吉利巴西合资（持股 26.4%）按计划 2026 下半年投产（[[geely]]）
+- **雷诺呼吁欧盟「欧洲制造」标签灵活性**：现行框架下 R4/R5/Twingo 三款电车无法获标签 → 被排除在补贴方案外——本土化率规则与平价电动车战略的矛盾显性化（[[eu-industrial-accelerator-act]]）
+- 判断：<2 万欧定价 + 欧洲制造标签困境同框 = 雷诺「中国供应链成本」与「欧盟本地化规则」的夹缝生存——标签细则成为 2027 前雷诺欧洲政策博弈焦点

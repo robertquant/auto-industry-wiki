@@ -1,7 +1,7 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-02
+updated: 2026-12-03
 type: entity
 tags: [oem-cn, strategy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
@@ -303,3 +303,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-12-02 更新：11月 312,237 辆、海外出口首破百万（战报）
 - **11月 312,237 辆；出口 107,295（+155%）占 34.4%、连续第六个月单月出口超 10 万**；**1-11月海外出口首破百万（1,012,118 辆，+166.5%）**（[[2026-11-china-sales-battle]]）
 - 晚报口径新能源占比升至 63.9%——海外已成第二增长引擎（[[chinese-oem-export]]、[[china-oem-europe-top10-2026]]）
+
+## 2026-12-03 更新：新设国际研究院 + 蔚来标准换电车型披露（晨报）
+- **新设国际研究院**——出海从「卖车 + 建厂」向「研发体系输出」升级（[[chinese-oem-export]]）
+- **李斌披露：吉利体系将推适配蔚来标准的换电车型**（[[nio]] 12/3 晨报口径）——[[geely-nio-swap-alliance]] 首个车型落地信号：换电联盟从「网络互补」进入「产品互通」（[[nev-battery-swap]]）
+- 判断：国际研究院 = 本地化体系输出的组织形态——与奇瑞越南合资工厂（[[chery]]）同周落地，出海竞争从产能布局进入「研发 + 组织本地化」维度

@@ -1,7 +1,7 @@
 ---
 title: 北汽集团 (BAIC)
 created: 2026-10-23
-updated: 2026-11-16
+updated: 2026-12-03
 type: entity
 tags: [oem-cn, sales, strategy, policy]
 sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entities/baic-xingtan-5x.md, concepts/l3-mass-production-2026.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
@@ -45,3 +45,8 @@ sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entitie
 - **北汽新能源董事长刘观桥**：**2027 年极狐全系推换电版**
 - 联动：宁德巧克力换电站已建 **2500+ 座（9 月底）**，**2027 规划 6000 座 / 297 城**（[[nev-battery-swap]]）
 - 判断：北汽把「换电」做成极狐差异化标签——5 万级购入门槛 + 城区 NOA 标配化 = 用「车电分离」打 10 万内智驾平权（对照 [[hongqi-tiangong-07]] 17 万级激光雷达锚点）；但换电站密度（巧克力网络）与月租经济性是走量前提（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-03 更新：11 月新能源首破 4.6 万辆——双品牌同创新高（晚报）
+- **北汽新能源 11 月销售 46,512 辆（+44.9%、环比 +44.5%）创单月新高**；1-11 月累计 24.4 万（+39.9%）
+- 明细：**极狐 38,504**（阿尔法 T7 破 1 万、15-20 万级中大型纯电 SUV 销冠）、**享界 8,008**（G9 环比 +50%，[[xiangjie]]）
+- 判断：行业批发环比仅 +4% 背景下增量来自自身产品周期而非大盘（[[2026-11-market-weak-start]]）——极狐 + 享界双品牌放量 = 北汽新能源从「换电差异化」（11/14 已录）进入「产品周期红利」阶段

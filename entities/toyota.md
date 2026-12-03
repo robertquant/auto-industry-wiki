@@ -1,7 +1,7 @@
 ---
 title: 丰田 (Toyota)
 created: 2026-05-10
-updated: 2026-11-30
+updated: 2026-12-03
 type: entity
 tags: [toyota, japan, hybrid, ev, strategy, india, crisis]
 sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-05-10.md, memory/2026-05-27.md, memory/2026-06-26.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
@@ -174,3 +174,7 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-10-01-daily
 ## 2026-11-10 更新：凯美瑞时隔三年重返日本——美产逆进口（日经 11/10）
 - **最快本月（11 月）在日本重新上市美国生产的凯美瑞**，早于原定 2026 秋季计划，定位日本市场主力轿车
 - 判断：「美产日销」逆进口 = 日本本土轿车产能/成本结构无法支撑 + 美国工厂产能富余的再平衡——Home 市场车型结构被电动化与成本逻辑重排（[[japanese-automaker-crisis-2026]]）；丰田历来保留本土旗舰制造，此次让美国产线反哺本土是产业空心化的罕见信号（对照北美混动加码的本田，[[honda-china]]）
+
+## 2026-12-03 补充：现金减半计划——2031 年降至 7 万亿日元（晚报）
+- **计划 2031 年 3 月把手头现金从 15 万亿减至 7 万亿日元（约 434 亿美元）**——腾出空间投向股东回报与软件投入
+- 判断：日系巨头罕见「大股东回报 + 软件转型」双承诺——对照中国车企研发强度（[[ai-in-automotive-rd]]）与日系在华失速（[[japanese-automaker-crisis-2026]]），丰田用资本结构改革回应转型资金需求（[[ai-software-engineering]] 语境）

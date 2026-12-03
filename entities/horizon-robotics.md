@@ -1,7 +1,7 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-12-01
+updated: 2026-12-03
 type: entity
 tags: [chip, adas, ai, tier1]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -132,3 +132,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 - **余凯 12/1 发文回应美国 BIS 新规**：重点保障客户顺利生产和出货，**芯片整体不存在断货情况**——部分芯片供货 4-6 个月、部分持续出货
 - 产品线全览：J2/J3/J5、J6B/J6M/J6E/J6P、S6P 及机器人旭日系列——征程/星空/机器人三线矩阵（[[starry-sky-chip]] 语境）
 - 判断：**芯片供应链窗口期 = 明年上半年关键变量**（[[advanced-node-capacity-2027]]、[[us-ai-chip-export-controls-2026]]）——备货 4-6 个月 ≈ 覆盖到 2027 年中，与配额/新规节奏（2027.6 终裁窗口，[[eu-hybrid-export-caps-2026]] 同构）构成「政策风暴前夜」缓冲带；中长期国产替代窗口进一步打开（[[auto-chip-competitive-landscape]]）
+
+## 2026-12-03 补充：机器人基模三连发——从车载智驾向机器人底座延伸（晚报）
+- **机器人实验室接连公布三项基础模型成果**：原生视频几何基础模型 **LoFT**、具身操作基座模型等——「给机器人配齐眼睛、大脑和小脑」（[[physical-ai]]）
+- 判断：地平线从车载智驾（征程/星空）向机器人基座模型延伸——与宇树成都基地（12/1 已录 [[humanoid-robot-industry]]）、小鹏 IRON 定价（12/3 已录 [[xiaopeng]]）共振，车载 AI 公司向具身智能「感知基座」卡位
