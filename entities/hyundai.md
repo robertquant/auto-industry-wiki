@@ -6,6 +6,11 @@ type: entity
 tags: [hyundai, kia, korea, ev, hybrid]
 sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
 ---
+## 2026-12-04 更新：Motional 拉斯维加斯无安全员商业化（AI日报）
+- **Motional（现代×安波福合资）拉斯维加斯无安全员 Robotaxi 商业化**（12/3）：现代系、**Uber 平台**、**IONIQ 5**；2022 年以来受监督试点累计 **100 万英里**——现代自动驾驶资产从试点进入商业化
+- 意义：美国 L4 三线并进格局成形——特斯拉（Cybercab 订单+里程，[[tesla]]）/ Waymo（运营实绩，[[waymo]]）/ Motional（现代系 Uber 生态）——传统车企系 Robotaxi 商业化样本（[[l4-global-race-2027]]）
+
+
 
 # 现代起亚 (Hyundai-Kia)
 

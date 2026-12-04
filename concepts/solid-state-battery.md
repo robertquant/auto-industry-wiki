@@ -6,6 +6,11 @@ type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
+## 2026-12-04 补充：超威动力立项全固态——竞赛蔓延至二线电池厂（晚报）
+- **超威动力布局全固态锂离子电池研发项目**——固态产业化竞赛从头部（[[catl]]/[[svolt]]/[[guangwan-jiyan]]）蔓延至二线电池厂
+- 判断：二线厂以固态立项寻求差异化卡位，但「2026=技术验证年」共识（12/2 已录）下多数项目停留在实验室口径——警惕发布/量产口径泡沫，产业化节奏判断不变
+
+
 
 ## 2026-11-26 更新：首个安全国标立项——半固态/全固态统一标尺（晚报）
 - **工信部 11/23 下达《固态锂离子电池和电池组安全技术规范》国标制定计划**：宁德时代、中国电子技术标准化研究院牵头，**首个同时覆盖半固态与全固态体系的国家级安全规范**（[[catl]]）

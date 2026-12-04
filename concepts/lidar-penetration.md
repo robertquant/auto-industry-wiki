@@ -6,6 +6,11 @@ type: concept
 tags: [adas, trend, supply-chain]
 sources: [memory/2026-07-31.md]
 ---
+## 2026-12-04 更新：图达通年下线破 100 万台——规模化拐点（晚报）
+- **图达通激光雷达年下线首次破 100 万台**（11/30）——禾赛/速腾（[[hesai]]/[[speedtron]]）之外第三家进入百万级年产，国产激光雷达规模化拐点坐实
+- 判断：百万台 = 成本曲线继续下行，激光雷达标配化（15 万级乃至 10 万级，[[leapmotor-lafa5]]）的供应端基础——「摄像头夜雨短板→激光雷达绕不过」判断的产能侧验证
+
+
 
 # 激光雷达下沉 (LiDAR Penetration)
 
@@ -69,7 +74,7 @@ sources: [memory/2026-07-31.md]
 
 ## 关系网络
 - [[autonomous-driving-chips]] - 算力芯片演进
-- [[adas]] - 智驾技术全景
+- [[l3-autonomous-driving]] - L3自动驾驶技术（智驾技术全景）
 - [[byd]] - 天神之眼保有量领先
 - [[huawei-auto]] - ADS方案下沉
 - [[l3-mandatory-standard]] - L3强制国标加速激光雷达需求

@@ -6,6 +6,13 @@ type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
+## 2026-12-04 更新：雷诺周报——新总部启用 + 西班牙数字化 + 巴西 GEA 量产落地
+- **布洛涅-比扬古新总部启用**（MarkLines 11/27）：NewR（13 层 2.45 万㎡）+ XWork（7 层 1.5 万㎡），容纳集团企业部门 + Mobilize Financial Services，**NewR 为注册总部**——组织整合的物理落地标志
+- **西班牙引入 Engineering Connect 数字工具**（12/1）：统一监测质量/成本/工期/项目指标；帕伦西亚工厂 5 款车（Austral/Espace/Rafale 等）首批部署——数字化从研发走向工厂运营
+- **巴西吉利平台量产落地**：Ayrton Senna 工厂（库里蒂巴都市圈）启动 **EX5 EM-i 插混 SUV 本地生产**（美洲首款吉利车型、年内上市）；**EX2 纯电本月投产**（40.2kWh LFP/289km）；追加 20 亿雷亚尔投资，2025-27 累计 58 亿雷亚尔（承接 12/1 EX2 投产 + 9 月 58 亿口径）
+- **本周判断：雷诺进入「执行期」**——战略宣布放缓，重心转向成本/数字化/产能落地；巴西为实质支点（吉利 GEA 本地化对冲中国车企南美攻势，[[china-tech-reverse-export]]）；年底看点：Twingo 上市（12/16 订购）+ R5 销量冲刺，欧洲 EV 份额 Q3 +84.7% 能否守住 Q4（[[eu-ev-market-2026]]）
+
+
 
 ## 2026-11-30 补充：R5 登陆日本 + 欧洲累计交付破 10 万（晨报）
 - **雷诺 R5 上月登陆日本**——品牌在日本市场的首款正规纯电（此前以「不在中国卖车」回避正面竞争，11/27 已录），欧洲累计交付破 10 万

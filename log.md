@@ -2066,3 +2066,12 @@
 - 导航更新：index.md Last updated 2026-12-03；Total 418→**420**（entities 188→190：车企美国 2→3、产品/平台 34→36）；新增 fangchengbao-shayu/ford 条目；blurb 更新 24 条
 - 完整性校验：comm 输出为空 ✅（420 注册 = 420 文件，0 缺失；额外链接为独立分库 index，属预期）
 - 未建页（单次提及未达阈值/已覆盖）：柯马泰国 EEC 基地（供应链边缘事件）、VinFast Q3 净亏 10 亿美元（并入出海语境，12/2 收购线已录）、地平线基模三连发（并入 horizon-robotics）、丰田现金减半（并入 toyota）、乘联「五重推力」口径（并入 2026-11-china-sales-battle）、特斯拉 AI4.5 弃用传闻（并入 tesla，12/4 凌晨股东大会为验证窗口）、雷诺罗「欧洲制造」标签（并入 eu-industrial-accelerator-act/renault 双页）、北汽阿尔法 T7 销冠（并入 baic）
+
+## [2026-12-04] ingest | 每日整理（汽车AI日报 + 雷诺周报 + 盖世晚报；特斯拉股东大会落定 + 雷诺进入执行期）
+- 新建 raw/articles/2026-12-04-daily-digest.md（AI日报+雷诺周报+晚报要点素材；晚报原文已在 daily-news/2026-12-04-gasgoo-evening.md）
+- 无新建页面（今日主题均落入已有页面，未达新页阈值）
+- 更新实体页 7：tesla（股东大会落定：AI5延期至2027Q2验证12/3弃AI4.5传闻、Optimus 2027Q4规模化、Cybercab本月销售明年扩量、FSD付费客户170万+V15、欧盟/中国审批12月进展希望、无监督FSD 2027全球运行99%信心、×SpaceX评估合并、Terafab自建芯片厂+100GW太阳能；Robotaxi里程破1000万英里、奥斯汀服务区+56%至689平方英里、向北扩城；NHTSA六项FMVSS修订落地）、renault（新总部启用布洛涅-比扬古NewR+XWork、西班牙Engineering Connect数字化、巴西EX5 EM-i量产/EX2本月投产、2025-27累计58亿雷亚尔；本周判断=进入「执行期」）、hyundai（Motional拉斯维加斯无安全员商业化：Uber平台/IONIQ 5/试点累计100万英里——传统车企系Robotaxi样本）、ford（排气系统隐患全球召回近80万辆，中国市场待确认）、chery（赵长江转任奇瑞营销副主任兼iCAR执行副总——华为系高管回流）、caocao-robotaxi（第二代Robotaxi落地苏杭、第三代原生车型率先投放——RoboX城市规模化复制）、xinchi-x10（×QNX联合AI座舱方案：X10+Hypervisor 8.0单芯片全舱交互）
+- 更新概念页 5：l4-global-race-2027（美国L4三线并进：法规NHTSA FMVSS修订+订单Cybercab销售+里程1000万英里；Motional入场）、un-autonomous-driving-regulation-2026（NHTSA六项FMVSS修订即将落地——美国国别细则成型）、lidar-penetration（图达通年下线首破100万台——第三家百万级年产）、powertrain-tech-routes-2027（马威W-pin铝线电机量产实践确认，170+专利）、solid-state-battery（超威动力立项全固态——竞赛蔓延至二线电池厂）
+- 导航更新：index.md Last updated 2026-12-04；Total 维持 **420**（无新页，blurb 更新 13 条）
+- 完整性校验：见下方 comm 输出
+- 未建页（单次提及未达阈值/已覆盖）：诺德股份×中创新航铜箔供货协议（37.3万吨/400亿，供应链单次事件）、维泛智能天使轮（具身智能「大小脑」芯片融资）、慕尼黑工业大学自主式AI芯片（单次提及）、星越L PLUS 12/6上市（未来事件）、蔚来ET5T 12/19发布（12/2已录）、乘联「五重推力」细节（并入2026-11-china-sales-battle已覆盖）

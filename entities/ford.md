@@ -6,6 +6,11 @@ type: entity
 tags: [oem-us, strategy, export, supply-chain]
 sources: [raw/articles/2026-12-03-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, entities/catl.md]
 ---
+## 2026-12-04 更新：排气系统隐患全球召回近 80 万辆（晚报）
+- **全球召回近 80 万辆**（排气系统隐患，NHTSA 12/2 披露），中国市场是否涉及待确认——「弃欧守美 + 技术外购」重组期（12/3 已录科隆停产）的质量面考验
+- 判断：转型阵痛叠加质量事件，北美现金流是 2027 前主承压项（[[china-tech-reverse-export]] 接收方样本、[[catl]] 授权合作语境）
+
+
 
 # 福特 (Ford)
 

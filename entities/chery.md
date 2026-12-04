@@ -6,6 +6,11 @@ type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md]
 ---
+## 2026-12-04 更新：赵长江转任奇瑞 iCAR 执行副总（晚报）
+- **人事变动**：原智界执行董事赵长江出任奇瑞市场与营销副主任兼 **iCAR 执行副总**（12/4）——华为智选车「界」品牌高管回流奇瑞体系
+- 判断：iCAR 品牌战略权重提升信号（奇瑞国内年轻化/新势力化布局），亦折射智界品牌组织调整（[[zhijie]]）；出口王之外补国内高端与新能源矩阵（[[chinese-oem-export]]）
+
+
 
 # 奇瑞汽车 (Chery)
 

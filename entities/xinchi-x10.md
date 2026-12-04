@@ -6,6 +6,11 @@ type: entity
 tags: [chip, cockpit, ai, tier1]
 sources: [raw/articles/2026-09-26-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
 ---
+## 2026-12-04 更新：×QNX 联合 AI 智能座舱方案（晚报）
+- **QNX × 芯驰联合发布 AI 座舱方案**（12/3）：基于 **X10 SoC + QNX Hypervisor 8.0**，单芯片 Android 架构承载全舱智能交互——外资基础软件与国产 SoC 深度绑定（[[qnx-hypervisor]]）
+- 判断：X10 从单品供货升级为「SoC+Hypervisor」打包方案，座舱芯片竞争进入软硬捆绑阶段（[[cabin-drive-integration]]、[[qualcomm-auto]] 语境）
+
+
 
 # 芯驰X10 (Xinchi X10)
 

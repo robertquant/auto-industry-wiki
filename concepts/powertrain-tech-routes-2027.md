@@ -6,6 +6,11 @@ type: concept
 tags: [ev-tech, battery-tech, trend, supply-chain]
 sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md]
 ---
+## 2026-12-04 补充：马威 W-pin 铝线电机量产实践确认（晚报）
+- **马威科技披露 W-pin 铝线电机量产实践**：**170+ 专利**，铝线低成本替代铜线——从 11/20 峰会「铝线电机验证」口径升级为量产实践 = 电驱下一个降本拐点坐实（[[battery-electrode-stacking]] 工艺降本同向叙事）
+- 判断：铝线电机与扁线（前 9 月 95.6%）、SiC 渗透率超 30% 并列 2027-28 动力总成降本主线——铜价高位下的材料替代逻辑（上游涨价语境 [[lithium-price-surge-2026]]）
+
+
 
 # 动力总成技术路线窗口（2027-28）
 

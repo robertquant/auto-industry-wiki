@@ -6,6 +6,11 @@ type: concept
 tags: [policy, regulation, l3, autonomous-driving]
 sources: [memory/2026-06-28.md]
 ---
+## 2026-12-04 更新：NHTSA 无方向盘/踏板法规即将落地——美国国别细则成型（AI日报）
+- **NHTSA 六项 FMVSS 修订即将落地**（12/3）：允许无方向盘/踏板车辆合规上路，**Cybercab 合规路径明确**——全球首个 ADS 法规（6/24，页首）之下，美国国别实施细则走到最后一步（日本 11/3 已录）
+- 意义：美国 L4 三线并进（法规+订单+里程）——法规松绑为 [[tesla]] Cybercab 量产交付扫清制度障碍；对照中国 GB 44721-2026（[[l3-mandatory-standard]]）与欧盟 TAD 审批（[[tesla-tad-europe-2026]]），三大市场「无方向盘」准入规则趋同
+
+
 
 # 联合国自动驾驶法规获批
 

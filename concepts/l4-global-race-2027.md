@@ -6,6 +6,14 @@ type: concept
 tags: [adas, trend, prediction]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-11-03-daily-digest.md, memory/2026-11-03.md, daily-news/2026-11-03-gasgoo-evening.md, raw/articles/2026-11-25-daily-digest.md]
 ---
+## 2026-12-04 更新：美国 L4 三线并进——法规+订单+里程同日兑现（AI日报）
+- **法规**：NHTSA 六项 FMVSS 修订即将落地，无方向盘/踏板合规路径明确（[[un-autonomous-driving-regulation-2026]]）
+- **订单**：特斯拉股东大会——Cybercab 本月少量销售、明年扩量；无监督 FSD 2027 全球运行（99% 信心）（[[tesla]]）
+- **里程**：特斯拉 Robotaxi 累计破 **1000 万英里**（奥斯汀服务区 +56% 至 689 平方英里，向北扩城）
+- **新玩家**：Motional（现代系）拉斯维加斯无安全员商业化（Uber 平台/IONIQ 5/试点累计 100 万英里，[[hyundai]]）——美系三线 + 传统车企系入场
+- 判断：美国侧从「叙事竞速」进入「实绩兑现」——法规、订单池、安全里程三维度同时有硬数据，2027 全球 L4 节点年的美方筹码增厚
+
+
 
 # L4 全球落地竞速（2027 节点年）
 

@@ -6,6 +6,17 @@ type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
+## 2026-12-04 更新：股东大会落定——AI5延期至2027Q2、FSD监管竞速、Robotaxi里程破千万（AI日报）
+- **AI5 量产推迟至 2027 Q2**（此前口径 2026 年底）——验证 12/3「弃 AI4.5（内存带宽）」传闻后的路线归位：自研芯片从战略叙事转向工程现实，算力升级周期以年计（[[auto-chip-self-develop]]、[[byd-xuanji-a3]] 对照国产节奏）
+- **Optimus 2027 Q4 规模化**；**Cybercab 本月少量销售、明年扩量**（承接 11/15 开放购买、12 月首批交付口径，[[cybertruck]] 产能转移语境）
+- **FSD 付费客户 170 万 + V15 推送**（Q3 财报口径为活跃订阅 174 万——两口径并列待核）；监督版安全 7 倍人驾（无口径背书，谨慎引用）
+- **监管竞速**：欧盟/中国审批希望 12 月有进展（[[tesla-tad-europe-2026]] 意大利首例后的下一步）；无监督 FSD 2027 全球运行（99% 信心）
+- **Robotaxi 里程破 1000 万英里**（12/3）：奥斯汀服务区 +56% 至 689 平方英里（~1785km²），向北扩至朗德罗克/利安德/乔治敦——「里程叙事」进入 [[waymo]] 的安全数据维度（[[waymo-vs-tesla-robotaxi-2026]]）
+- **NHTSA 无方向盘/踏板法规即将落地**：六项 FMVSS 修订，Cybercab 合规路径明确（[[un-autonomous-driving-regulation-2026]]）——美国 L4 三线并进（法规+订单+里程）闭环
+- **资本叙事**：×SpaceX 成立特别委员会评估合并；自建芯片厂 Terafab + 美国 100GW 太阳能扩产
+- 判断：股东大会口径 =「AI5 延期 + 并购讨论 + 监管推进」三件事——自动驾驶叙事从发布会参数转向合规与运营实绩兑现（[[l4-global-race-2027]]）
+
+
 
 # 特斯拉 (Tesla)
 

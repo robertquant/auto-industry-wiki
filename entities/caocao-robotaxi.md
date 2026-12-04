@@ -6,6 +6,11 @@ type: entity
 tags: [vehicle, adas, strategy, oem-cn]
 sources: [raw/articles/2026-10-21-daily-digest.md, raw/articles/2026-10-31-daily-digest.md]
 ---
+## 2026-12-04 更新：第二代 Robotaxi 加速落地苏杭（晚报）
+- **第二代 Robotaxi 落地苏州/杭州**，**第三代原生车型率先投放**——RoboX 战略进入城市规模化复制阶段（承接 11/27 阿联酋 RAKTA 试点）
+- 判断：从「样车下线」到「苏杭双城投放」，吉利系出行网络与原生 Robotaxi 的闭环进入复制期（[[geely]]、[[native-robotaxi-2026]]、[[l4-global-race-2027]]）
+
+
 
 # 曹操出行×吉利原生Robotaxi（Eva Cab）
 
