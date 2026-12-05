@@ -1,7 +1,7 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md]
@@ -13,6 +13,11 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 
 # 奇瑞汽车 (Chery)
+
+## 2026-12-05 更新：11 月战报补——出口占比 66.8% 但高端断崖（晨报）
+- **11 月 274,851 辆（12/2 已录）补充**：出口 183,599（+34.3%）占 **66.8%**；**本地化生产占比 48%、年底破 50%**——海外从「卖车」转向「基地化组装」（[[chinese-oem-export]]）
+- **高端断崖**：星途 4,698（**-60.9%**）、智界 4,121（**-65%**）——出口王的国内高端线失速，**20-40 万价格带内耗是 2027 最大考题**（对照 [[zhijie]] 独立资质后交付仍弱、[[chery-export-dependency]]）
+- 判断：奇瑞「出口强、国内高端弱」剪刀差扩大——出口红利掩护不了高端矩阵溃缩，iCAR 人事布局（12/4 赵长江）与高端回补直接相关（[[zhijie]]、[[xiaopeng]] 高端对照）
 
 ## 2026-11-24 更新：前 10 月 250 万 +9.3%（晨报）
 - **奇瑞集团前 10 月销量 250 万（+9.3%），与[[geely]]（254.5 万 +2.7%）为前十集团唯二正增长**——出口王地位支撑逆势增长（[[china-export-leaders-2026]]）

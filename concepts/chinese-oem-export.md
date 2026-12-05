@@ -1,13 +1,17 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-11-30
+updated: 2026-12-05
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 中国车企出海 (Chinese OEM Export)
+
+## 2026-12-05 补充：日经预测 2026 出口超 1100 万辆（晚报）
+- **日经援引分析：2026 年中国汽车出口预计突破 1100 万辆**（较 2025 年 +50% 以上）；**2027 年前后完善当地生产体系应对出口目的地监管加严**（[[eu-industrial-accelerator-act]]、[[north-america-ev-trade-barriers-2026]] 语境）
+- 判断：1100 万预测与「本地化生产体系」同框 = 出口叙事正式进入「产能本地化」阶段——整车出口峰值临近（对照 [[export-tax-rebate-cut-2026]] 退税下调、混动配额 [[eu-hybrid-export-caps-2026]]），汉巴赫收购/奇瑞本地化 48%（[[byd]]、[[chery]]）均为该预测的产能侧验证
 
 ## 2026-11-30 补充：出口连续 5 个月破百万 + NEV 占比连续 5 个月超 50%（晨报）
 - **出口连续 5 个月破百万辆、新能源占比连续 5 个月超 50%**——出口结构完成「油转电」切换：量（月百万）与质（NEV 过半）双指标站上平台期

@@ -1,13 +1,17 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-12-05
 type: entity
 tags: [oem-eu, strategy, ecosystem]
 sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
+
+## 2026-12-05 更新：零跑 B03 欧洲预售——B 系第三款（晨报）
+- **零跑 B03 开启欧洲预售**（晨报口径）：39.8/53kWh、WLTP 300-390km、2.5C——承接 B10（萨拉戈萨投产）与 B05（同厂追加）的 B 系第三款（[[leapmotor]]）
+- 判断：Stellantis「引进中国性价比车型」从单点变矩阵——B 系组合强化欧洲低价市场份额，缓解 14 品牌矩阵欧洲平价电动单点撑场问题（10/5 摩通下调评级语境）
 
 ## 概述
 欧洲第四大汽车集团（标致/雪铁龙/菲亚特/欧宝等14品牌），[[leapmotor]]出海的关键合作伙伴。以「技术输出+本地化生产」模式引入中国性价比车型，是欧洲传统巨头中唯一把中国智造「引进欧洲本土生产」的玩家。

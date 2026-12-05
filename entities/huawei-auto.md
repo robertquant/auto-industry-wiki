@@ -1,13 +1,17 @@
 ---
 title: 华为汽车生态 (Huawei Auto)
 created: 2026-09-09
-updated: 2026-11-30
+updated: 2026-12-05
 type: entity
 tags: [tier1, adas, cockpit, ai, ecosystem, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 华为汽车生态 (Huawei Auto)
+
+## 2026-12-05 更新：HIMA 电池双供扩容——新增中创新航+国轩（晚报）
+- **华为 HIMA（鸿蒙智行）新增中创新航与国轩高科为电池供应商**——「去宁德化」三线策略的华为侧样本（对照 [[li-auto]]、[[xiaomi-auto]]）；高端核心车型宁德仍为首选（晚报口径通用判断）
+- 判断：HIMA 五界（[[xiangjie]]/[[wenjie]]/[[zhijie]]/[[zunjie]]/[[shangjie]]）放量带来的电池多源化是供应链安全常规操作（[[battery-white-box]]），不改变乾崑智驾绑定（[[huawei-ads]]）的生态核心
 
 ## 2026-11-24 更新：数字车钥匙 2200 万开通（晚报）
 - **华为钱包数字车钥匙累计开通 2200 万**（月均新增超 100 万、覆盖约 50 家车企，NFC/蓝牙/星闪），2027 拓海外（中/新/德/俄四站点，暂不开放蓝牙无感解锁——中继攻击风险）——生态入口渗透数据

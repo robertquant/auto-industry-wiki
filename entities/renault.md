@@ -1,11 +1,16 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
+## 2026-12-05 更新：雷诺 2026 指引——营业利润率 ~5.5%、FCF ~€10 亿（晨报）
+- **2026 年指引**：营业利润率约 **5.5%**、自由现金流约 **10 亿欧元**——欧洲主流车企中偏保守的盈利承诺（对照 [[stellantis]] 北美修复、[[volkswagen]] 利润危机，[[q3-2026-earnings-season]]）
+- 同框：Twingo 定价落地（12/3 已录）+ R5 欧洲交付破 10 万（11/30 已录）——指引含金量直接挂钩欧洲小型车放量（[[dacia]] 结构性拖累未解）
+- 判断：5.5% 营业利润率指引 = 「欧洲防守（平价纯电）+ 巴西/南美进攻（吉利 GEA）」双线下半年执行期的验收线（承接 12/4「执行期」判断）
+
 ## 2026-12-04 更新：雷诺周报——新总部启用 + 西班牙数字化 + 巴西 GEA 量产落地
 - **布洛涅-比扬古新总部启用**（MarkLines 11/27）：NewR（13 层 2.45 万㎡）+ XWork（7 层 1.5 万㎡），容纳集团企业部门 + Mobilize Financial Services，**NewR 为注册总部**——组织整合的物理落地标志
 - **西班牙引入 Engineering Connect 数字工具**（12/1）：统一监测质量/成本/工期/项目指标；帕伦西亚工厂 5 款车（Austral/Espace/Rafale 等）首批部署——数字化从研发走向工厂运营

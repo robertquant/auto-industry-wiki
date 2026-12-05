@@ -1,13 +1,18 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-02
+updated: 2026-12-05
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 宁德时代 (CATL)
+
+## 2026-12-05 更新：「去宁德化」三线策略定性 + ×福田电池租赁合资（晚报）
+- **电池「去宁德化」三线策略成型**（DoNews）：主机厂「**深化宁德合作 + 拓展二供 + 布局自研**」并行——理想（欣旺达 8.79%/中创新航，[[sunwoda]]）、小米（四家供应商，Sky Nomad 弃宁德，[[xiaomi-auto]]）、华为 HIMA（中创新航+国轩，[[huawei-auto]]）；**高端核心车型宁德仍首选**——份额承压但高端锚点未失（对照 [[ternary-vs-lfp-2026]]、10 月装车宁德 44% 双雄松动口径）
+- **×福田合资成立电池租赁公司**（注册资本 2 亿、各持 50%）：新能源卡车电池经营性租赁——宁德向「电池银行」运营延伸（[[foton]]、[[nev-battery-swap]]）
+- 判断：宁德应对「去宁德化」的两手——高端保份额（产品力）+ 电池资产运营（租赁/换电生态，30#巧克力 [[nev-battery-swap]]）；2027 份额承压是明牌，但二供产能的品控/出货稳定性将反向验证宁德溢价合理性（[[battery-white-box]]）
 
 ## 2026-11-30 更新：×华为乾崑换电深度协同——30#巧克力电池 100 度电版（晚报）
 - **乾崑生态大会（11/30）公布×华为乾崑巧克力换电深度协同成果**：宁德发布 **30# 巧克力电池首款 100 度电版**——超 700km 续航、3 秒级零百、99 秒极速换电、10 分钟补能 400km

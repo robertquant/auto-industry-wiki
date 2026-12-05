@@ -1,13 +1,17 @@
 ---
 title: 小米汽车 (Xiaomi Auto)
 created: 2026-08-19
-updated: 2026-12-01
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, vehicle, sales, export]
-sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 小米汽车 (Xiaomi Auto)
+
+## 2026-12-05 更新：电池供应商扩容至四家——Sky Nomad 弃宁德（晚报）
+- **供应商扩容至宁德、弗迪、中创新航、欣旺达四家**；**Sky Nomad 系列弃用宁德**（此前 11/19 已录 19 年款 YU7 增程 Sky Nomad 装欣旺达）——「去宁德化」从单车型到系列级（[[catl]]、[[sunwoda]]；对照 [[battery-white-box]] 车企穿透式管理）
+- 判断：小米在电池环节复制手机供应链的多源策略，与 17 亿入股欣旺达（11/2 已录）构成「股权+配置表」双锁定；高端核心车型宁德仍为首选（今日晚报口径通用判断）
 
 ## 2026-11-25 更新：Q3 财报——交付 10.1 万 + 汽车/AI 亏 34 亿（晨报）
 - **Q3 交付 100,975 辆**（季度口径；10 月单月首破 5 万，11/11 已录）；**汽车+AI 创新业务亏损约 34 亿**——规模上量但单车亏损仍显著（对照 [[xiaopeng]] Q3 毛利率 18.9% 量利双升）

@@ -1,13 +1,18 @@
 ---
 title: 欣旺达动力（Sunwoda）
 created: 2026-11-02
-updated: 2026-11-06
+updated: 2026-12-05
 type: entity
 tags: [battery, oem-cn, supply-chain]
-sources: [raw/articles/2026-11-02-daily-digest.md, daily-news/2026-11-02-gasgoo-evening.md, entities/li-auto-lianshan-battery.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md]
+sources: [raw/articles/2026-11-02-daily-digest.md, daily-news/2026-11-02-gasgoo-evening.md, entities/li-auto-lianshan-battery.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 欣旺达动力
+
+## 2026-12-05 更新：「去宁德化」三线策略核心标的——理想持股口径更新（晚报）
+- **理想出资 26.5 亿入股欣旺达，晚报口径持股 8.79%**（前录口径 11.17%/11.7%，两口径并存待核——可能为不同轮次/口径）——理想电池「**L8 换装欣旺达电芯、i6 选用中创新航**」（[[li-auto]]）：自研电芯标准+双代工产能落地为配置表事实
+- **小米供应商扩容至四家**（宁德/弗迪/中创新航/欣旺达），Sky Nomad 系列弃宁德（[[xiaomi-auto]]）——欣旺达同时承接理想+小米双客户，代工产能稀缺性上升
+- 判断：主机厂「深化宁德+拓展二供+自研」三线并行（[[catl]]、[[battery-white-box]]），高端核心车型宁德仍首选——欣旺达是「第二电池体系」的最大产能受益方，2027 年宁德份额承压语境下的定价能力提升
 
 欣旺达电子（消费电池龙头）旗下动力电池业务主体，车企资本入股的「电池代工+技术合作」热门标的。2026 年内先后获理想、小米两家新势力入股。
 

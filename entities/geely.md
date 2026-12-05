@@ -1,13 +1,18 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, strategy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
 ---
 
 # 吉利汽车 (Geely Auto)
+
+## 2026-12-05 更新：超级 AI 增程技术发布 + 银河 V900 首发 + 年度目标完成率 82.8%（晚报）
+- **全新一代「超级 AI 增程」技术发布**（12/5）：李传海（副总裁/研究院院长）——调研十几套方案后增程被判为最优解；**40 万级 AI 全场景家庭旗舰 MPV 银河 V900 首发搭载**（[[geely-galaxy-v900]]）——增程从续航工具向 AI 智能化载体升级（[[range-extender-trend]]）
+- **2026 年度目标完成率 82.8%**（285.8 万辆/345 万目标）——自主头部最高档（对照长城 65.4%、长安 65.7%，[[2026-11-china-sales-battle]]）
+- 判断：吉利 2026 收官节奏双线——量（82.8% 完成率）+ 技术叙事（AI 增程）；增程智能化是 2027 与理想/小米增程军备的新维度（[[li-auto]]、[[xiaomi-pengcheng]]）
 
 ## 概述
 中国自主品牌龙头之一，2026年H1收入1736亿元，核心归母净利润96.8亿元。2026年8月完成重大管理层交接：李书福辞任董事会主席，安聪慧接任。战略转向纯电高压超快充，不再研发传统燃油动力总成。

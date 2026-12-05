@@ -4,10 +4,15 @@ created: 2026-08-10
 updated: 2026-12-02
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 理想汽车 (Li Auto)
+
+## 2026-12-05 更新：i6 首月破 2 万 + 「去宁德化」配置表落地（晨报/晚报）
+- **11 月交付 45,250（+36.4%，12/2 已录）补充：i6 首个完整月破 2 万**——纯电 i 系列放量验证（[[li-auto-i6]] 自研芯片+连山电池双叙事）
+- **电池三线策略落地**：L8 换装欣旺达电芯、i6 选用中创新航（晚报口径）——连山电池体系（[[li-auto-lianshan-battery]]）「电芯自研+双代工」从纸面进配置表；理想 26.5 亿入股欣旺达持股口径更新至 8.79%（与前录 11.17%/11.7% 并存待核，[[sunwoda]]）
+- 判断：理想是「深化宁德（高端核心车型仍首选）+拓展二供（欣旺达/中创新航）+布局自研（连山）」三线策略的最完整样本（[[battery-white-box]]、[[catl]]）
 
 ## 2026-11-30 更新：官宣取消年度改款——两年一深度迭代（晨报）
 - **理想官宣取消年度改款、改为两年一次深度迭代**（2027 年仅 1-2 款新车）——新势力头部第一个公开退出「改款竞赛」

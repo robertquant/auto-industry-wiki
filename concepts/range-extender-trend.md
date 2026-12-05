@@ -1,13 +1,17 @@
 ---
 title: 增程技术趋势 (Range Extender Trend)
 created: 2026-07-31
-updated: 2026-10-11
+updated: 2026-12-05
 type: concept
 tags: [ev-tech, battery-tech, trend]
 sources: [memory/2026-07-31.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md]
 ---
 
 # 增程技术趋势 (Range Extender Trend)
+
+## 2026-12-05 更新：吉利「超级 AI 增程」——增程智能化新维度（晚报）
+- **吉利发布全新一代「超级 AI 增程」技术**（12/5）：李传海（研究院院长）——调研十几套方案后增程被判为最优解；**银河 V900（40 万级 AI 全场景家庭旗舰 MPV）首发搭载**（[[geely-galaxy-v900]]）
+- 判断：增程竞争新增「**AI 增程**」维度——从油耗/续航参数战升级为「增程 × 座舱/智驾 AI」融合叙事；收缩期重定价（页首 9 月判断）之外，头部玩家开始用 AI 给增程重新定义溢价（对照 [[li-auto]]、[[xiaomi-pengcheng]] 重定价打法）
 
 ## 概述
 2026年增程式电动车技术演进方向：纯电续航突破400km，"大电池小油箱"成为主流策略。增程从"过渡技术"定位升级为独立技术路线，与新势力、传统车企形成新的竞争格局。

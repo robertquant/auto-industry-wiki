@@ -1,13 +1,18 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
+
+## 2026-12-05 更新：欧洲双线定档——汉巴赫 1 月落槌 + L3 商业化指向 2028（晨报）
+- **收购英力士法国汉巴赫工厂（前 Smart 工厂）明年 1 月落槌，主打混动**——12/1 谈判线推进为定档；与塞格德（[[byd-hungary-factory]] 2027 投产/30 万辆）构成欧洲双据点，混动产能对冲欧盟配额（[[eu-hybrid-export-caps-2026]]）
+- **120km/h L3 批量实测（12/3 已录）商业化指向 2028**——验证里程竞速的终点口径（[[l3-mass-production-2026]]）
+- 判断：「收购+自建」双线本土化 = 出口逻辑从卖车到产能出海的最激进样本（[[chinese-oem-export]]、[[china-tech-reverse-export]]）
 
 ## 2026-12-01 更新：谈判收购英力士汉巴赫工厂——配额生效日的本地化对冲（晨报）
 - **谈判收购英力士（Ineos）法国汉巴赫工厂**（原 Grenadier 硬派越野车工厂）——欧盟混动配额（[[eu-hybrid-export-caps-2026]]）生效首日的欧洲产能卡位动作，与滚装船「长沙」号抢跑到岸（11/30 已录）构成「抢配额窗口 + 建本地产能」双轨

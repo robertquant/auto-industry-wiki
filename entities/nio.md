@@ -1,13 +1,17 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 蔚来 (NIO)
+
+## 2026-12-05 更新：李斌 16 次「有信心」——全年盈利目标 vs Q4 指引下滑（晚报）
+- **媒体沟通会李斌 16 次提及「有信心」**回应 2026 全年盈利目标；蔚来自 2025 Q4 起**连续四季度盈利**，但 **Q4 营收/交付指引同比下滑引发资本市场担忧**——李斌：不会因短期股价变化忽略经营实质
+- 判断：盈利「连续性」与「指引下滑」的矛盾 = 换电重资产模式下全年盈利承诺的信任考验（[[nev-battery-swap]]）；吉利体系将推蔚来标准换电车型（12/3 已录）是 2027 增量支点（[[geely-nio-swap-alliance]]）
 
 ## 2026-11-30 更新：全新 ES8 累计交付 17 万台 + AI 组织口径修正（晚报/AI日报）
 - **全新 ES8 累计交付 17 万台**（11/29 澳门第 17 万台交付）：上市 14 个月月均超 1 万，2026 年 1-10 月零售 11.9 万辆，**大型 SUV + 40 万级双细分第一**；第 17 万台车主原为德系豪华 SUV/日系 MPV 用户——客群从传统豪华向高端纯电迁移的实证（对照 [[bba-ev-ranking-2026]]）

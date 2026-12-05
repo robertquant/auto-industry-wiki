@@ -1,13 +1,17 @@
 ---
 title: 换电模式 (NEV Battery Swap)
 created: 2026-08-09
-updated: 2026-12-02
+updated: 2026-12-05
 type: concept
 tags: [ev-tech, battery-tech, trend, ecosystem]
 sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 换电模式 (NEV Battery Swap)
+
+## 2026-12-05 更新：商用车「车电分离」——福田×宁德电池租赁合资（晚报）
+- **福田×宁德合资电池租赁公司**（注册资本 2 亿、各持 50%）：新能源卡车电池经营性租赁与场景运营——商用车「车电分离」从标准（11/29 底盘换电互换标准 QC/T 1325-2026）进商业模式（[[foton]]、[[catl]]）
+- 判断：商用车电池租赁 = 电池资产化的第二路径（乘用车走换电联盟 [[geely-nio-swap-alliance]]、卡车走租赁），宁德同时押两条资产化路线
 
 ## 2026-11-30 更新：乾崑×宁德「无人化补能」路径成形（晚报）
 - **华为乾崑×宁德巧克力换电深度协同**（乾崑生态大会 11/30）：换电站侧结合乾崑智驾车位到车位能力 + 云端 AI 调度——车辆在途时提前预判并规划最优补能点；**面向 L3/L4 实现完全无人化补能**（车辆自主判断补能、自动驶入换电站、归位待命）（[[yinwang]]、[[catl]]）

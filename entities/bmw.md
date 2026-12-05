@@ -1,13 +1,17 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-12-03
+updated: 2026-12-05
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
 
 # 宝马 (BMW)
+
+## 2026-12-05 更新：新世代 iX 带头全国统一定价——豪华品牌销售模式重构（晚报）
+- **宝马新世代 iX 等最新电动车型带头全国统一定价**，改变传统经销议价模式、省去经销商议价环节——一线豪华借电动车攻势重塑销售模式（承接 iX3 11/25 全国统一价 26.99-33.99 万，[[bmw-i3-50]] 语境）
+- 判断：统一定价=对经销商渠道控制力的再夺回 + 新车价格体系保护（[[dealer-margin-crisis]] 经销商毛利-21.4% 语境）；德系豪华三强中宝马先走到定价直营化（对照 [[mercedes-benz]]、[[audi]]）
 
 ## 2026-11-25 更新：新世代 iX3 正式上市（晨报）
 - **iX3 今日上市：26.99-33.99 万全国统一价**（11/11 预售定档兑现）——Neue Klasse 中国首款量产车进入交付主周期；Momenta 智驾全系标配（[[momenta]]）

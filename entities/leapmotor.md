@@ -1,13 +1,17 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-12-02
+updated: 2026-12-05
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md]
 ---
 
 # 零跑汽车 (Leapmotor)
+
+## 2026-12-05 更新：B03 欧洲预售——B 系第三款（晨报）
+- **Stellantis × 零跑 B03 开启欧洲预售**（晨报口径）：39.8/53kWh 两版、WLTP 300-390km、**2.5C 快充**——B 系欧洲矩阵（B10 萨拉戈萨投产、B05 同厂追加）第三款落地（[[leapmotor-stellantis]]、[[stellantis]]）
+- 判断：B03 补 B 系入门/走量档——零跑欧洲从「单一爆款」转向「B 系组合」，规模分摊萨拉戈萨产能（2027Q1 再投产确认后产能利用率是关键变量）
 
 ## 2026-11-24 更新：欧宝 C 级 SUV 1 亿欧元工程大单细节（晨报）
 - **协议金额 1 亿欧元**，开发全新 C 级 SUV，**2028 年 9 月萨拉戈萨量产**——工程大单从「意向」进入排产阶段（[[leapmotor-stellantis]]）
