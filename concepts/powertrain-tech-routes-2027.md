@@ -1,10 +1,10 @@
 ---
 title: 动力总成技术路线窗口（2027-28）
 created: 2026-11-20
-updated: 2026-11-29
+updated: 2026-12-06
 type: concept
 tags: [ev-tech, battery-tech, trend, supply-chain]
-sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md]
+sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 ## 2026-12-04 补充：马威 W-pin 铝线电机量产实践确认（晚报）
 - **马威科技披露 W-pin 铝线电机量产实践**：**170+ 专利**，铝线低成本替代铜线——从 11/20 峰会「铝线电机验证」口径升级为量产实践 = 电驱下一个降本拐点坐实（[[battery-electrode-stacking]] 工艺降本同向叙事）
@@ -45,3 +45,7 @@ sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily
 
 ## 相关
 - [[solid-state-battery]] · [[global-battery-market-2026]] · [[800v-platform]] · [[ternary-vs-lfp-2026]] · [[dmi-technology]] · [[changan]]
+
+## 2026-12-06 补充：马威 W-pin 铝线电机进入客户验证（晚报）
+- **马威 W-pin 铝线电机进入客户验证阶段**（12/4 已录 170+ 专利量产实践确认）——铝代铜降本（成本+轻量化）从「路线判断」进入「客户验证」，盖世定性「铝战铝胜」拐点
+- 判断：铝线电机若验证通过，2027-28 动力总成窗口的「降本线」优先级上升——与 SiC 平面化降价同行（[[800v-platform]]），电机导体材料替代成继扁线（95.6%，11/29 已录）之后的下一个工艺迭代点

@@ -1,7 +1,7 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-06
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -240,3 +240,7 @@ Neue Klasse平台首款车型iX3市场反响超预期——订单逼近10万辆�
 ## 2026-12-03 更新：二度下调 2026 集团指引——利润率 -0.5%~+0.5%（晨报）
 - **二度下调 2026 集团指引：汽车业务利润率 -0.5%~+0.5%**（归因中国疲软 + 重组成本）——从 11/26 已录的「iX3 利润率指引」（同区间）扩展到集团层面，等于承认全年利润中枢贴近盈亏线
 - 判断：**Neue Klasse 放量是唯一反转变量**；德系豪华在华「以利润换份额」的代价开始进入指引（对照 [[mercedes-benz]] 利润率 2.5% 口径）；与 [[ford]] 科隆停产同日共振，欧洲车企成本结构危机集中显性化（[[eu-industrial-accelerator-act]]）
+
+## 2026-12-06 更新：新世代 iX3 欧洲 3 月放量（晨报）
+- **新世代 iX3 欧洲 3 月起放量**——沈阳投产的中国供应链版（11/24 已录）反向输欧：中国供应链成本（[[china-tech-reverse-export]]）喂欧洲 Neue Klasse 放量（12/3 已录反转变量）
+- 判断：iX3 中国定价（26.99 万起，11/25 已录）+ 欧洲放量的双市场节奏 = 华晨沈阳工厂变身宝马全球纯电出口基地的信号（[[2026-11-china-sales-battle]] 合资语境）

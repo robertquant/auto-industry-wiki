@@ -1,7 +1,7 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-12-05
+updated: 2026-12-06
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md]
@@ -292,3 +292,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 ## 2026-12-02 更新：11月 111,823 连续 5 个月破 10 万（战报）
 - **11月全球交付 111,823（+59%）连续 5 个月破 10 万**；**1-11月出口超 20 万辆提前完成全年目标**；前三季度净利 2.5 亿连续季度盈利（[[2026-11-china-sales-battle]]）
 - 判断：量利双增 + 出口提前达标 = 「销量≠利润」命题下的例外样本（[[new-forces-landscape-2026]]）
+
+## 2026-12-06 更新：B10 萨拉戈萨投产 + 欧洲年底 500 家网点（晨报）
+- **B10 已在西班牙萨拉戈萨工厂投产**（[[stellantis]] 合作产线落地）；**欧洲年底网点目标 500 家**——渠道本地化与产能本地化同步完成（[[eu-hybrid-export-caps-2026]]）
+- 判断：零跑欧洲从「产品进入」转向「体系进入」——B 系三款（B10/B05/B03，12/5 已录）铺开 + 500 网点 = 2027 配额终裁前的欧洲本地化样板（[[eu-industrial-accelerator-act]]）

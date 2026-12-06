@@ -2085,3 +2085,12 @@
 - 导航更新：index.md Last updated 2026-12-05；Total 420→**422**（entities 190→191、concepts 204→205）；新增 geely-galaxy-v900/mistral-crashtral 条目；blurb 更新 26 条
 - 完整性校验：comm 输出为空 ✅（422 注册 = 422 文件，0 缺失）；新增内容 wikilink 无断链；全库抽查发现一批**历史遗留**中文裸链接（如 [[地平线]]/[[城市NOA]]/[[世界模型]] 等，分布在 vla-model/data-loop/adas-self-develop 等未今日触碰页面）——legacy lint 项，非本次引入，待后续 lint 批量清理
 - 未建页（单次提及未达阈值/已覆盖）：迈来芯 MLX81134 LED驱动芯片（技术边缘事件）、中国汽车工业质量大会/周晓莺「平缓增长期」（并入现有叙事）、奔驰在华合资零部件本土化（晨报单行）、欧盟推迟PHEV排放更新（11/29已录[[eu7-regulation]]）、曹操苏杭「绿色智能通行岛」（并入caocao-robotaxi）
+
+## [2026-12-06] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；省市智能网联政策竞赛 + 「三新」准入管理办法）
+- 新建 raw/articles/2026-12-06-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-06-gasgoo-evening.md）
+- 新建概念 2：**sanjin-access-management-2026**（工信部「三新」准入管理办法：通装〔2026〕272号、2027/1/1施行、新技术/工艺/材料附条件准入、有效期≤3年可续3年、季度报送故障/安全事故数据——「验证+准入」双轨监管成型，利好L3系统与新传感器量产前置，政策用制度换数据）、**provincial-nev-policy-race-2026**（省市智能网联产业政策竞赛：广东条例听证12/8〈小马智行/文远知行/小鹏/广汽出席〉、山东2026-2030争取L3/L4省内排产、浙江L3+产业化+Robotaxi、杭州2028云控赋能L3+车3000辆/渗透率45%+——中央定准入、地方抢产业）
+- 更新实体页 16：renault（致函欧盟放宽「欧洲制造」含量规则：2028年起R5/R4/Twingo超30%产量或失补贴+沙托鲁L4接驳车载客运营Mach2+Q3注册-6%量价背离）、volkswagen（2026在华6款新能源车+考虑中国平台反向产欧洲+宝来停产停售）、mercedes-benz（2026年18款新车+国产长轴纯电GLC）、bmw（新世代iX3欧洲3月放量）、byd（400万年度目标提前达成/全年看450万+纯电+36%插混-28%结构切换）、geely（新能源渗透率首破70%）、leapmotor（B10萨拉戈萨投产+欧洲年底500家网点）、li-auto（官宣2027Q1 Li6登陆挪威/荷兰+海外目标翻倍）、nio（三品牌定位定型+Q3净亏损大幅收窄）、momenta（长沙测试号牌累计7城）、hyundai（韩国本土纯电专属工厂建成）、great-wall（魏牌CEO赵永坡疑似离职）、changan（贺刚升执行副总裁+11月五强最弱）、stellantis（欧洲份额21.7%→15.3%最大输家）、byd-hungary-factory（2027节奏细化Q1试产/Q2量产）、youjia-innovation（小竹无人车生态签约）
+- 更新概念页 7 + 对比页 1：eu-industrial-accelerator-act（雷诺致函量化30%产量敞口——平价电动先受伤）、eu-ev-market-2026（Q3纯电71万辆季度级首超油+柴65.55万/占27%+中国份额9.6%+Stellantis份额腰斩）、eu-hybrid-export-caps-2026（欧盟内部讨论关税扩至插混）、l3-mass-production-2026（「三新」准入=量产前置制度补丁）、ai-engineering-2026（阿里云「码上2027」：Qoder QBot/AutoWonder交付-75%、编码环节<1%瓶颈在联调审批合规）、cockpit-chip（欧冶半导体CMS定点高端合资品牌2027量产——国产AI座舱芯片首入高端合资体系）、humanoid-robot-industry（智元数十亿融资）、powertrain-tech-routes-2027（马威铝线电机进客户验证）、2026-11-china-sales-battle（12/6补：批发185万坐实+吉利渗透率70%+理想出海官宣+彭博2026零售1,880万辆-20%+宝来停产停售）
+- 导航更新：index.md Last updated 2026-12-06；Total 422→**424**（concepts 205→207）；新增 2 条目；blurb 更新 25 条
+- 完整性校验：comm 输出为空 ✅（424 注册 = 424 文件，0 缺失）；今日新增/更新页 wikilink 无断链
+- 未建页（单次提及未达阈值/已覆盖）：捷途环游者EV（预售8天收订13,218台，并入 chery 语境未展开）、欧冶半导体实体页（并入 cockpit-chip）、NEV-CACSI满意度80分滞涨/抱怨率12%（口碑分化风险，素材已录）、ZFLIFETEC日照一体织造气囊袋基地（供应链边缘事件）、智元融资细节（并入 humanoid-robot-industry）、星越L PLUS 12/6上市（未来事件，12/5已录）、奔驰在华合资零部件本土化（晨报单行，12/5已录语境）

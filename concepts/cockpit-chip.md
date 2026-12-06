@@ -1,10 +1,10 @@
 ---
 title: 智能座舱芯片格局
 created: 2026-05-17
-updated: 2026-05-17
+updated: 2026-12-06
 type: concept
 tags: [cockpit, qualcomm, chipset]
-sources: [memory/2026-05-17.md]
+sources: [memory/2026-05-17.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 智能座舱芯片格局
@@ -86,3 +86,7 @@ sources: [memory/2026-05-17.md]
 ## 来源
 - 2026-05-17 行业深度洞察（robert对话）
 - 2026-05-17 汽车AI应用每日动态（cron任务）
+
+## 2026-12-06 补充：欧冶半导体 CMS 定点高端合资品牌（晚报）
+- **欧冶半导体 CMS（舱内监测）定点高端合资品牌，2027 量产**——国产 AI 座舱芯片首次进入高端合资体系：座舱国产化从「中低端平替」突破外资豪华合资体系（对照 [[qualcomm-auto]] 8295 垄断语境、[[xinchi-x10]] 国产 SoC 路线）
+- 判断：高通份额（72.1%，Q1 已录）的松动先从「非核心域」开始——CMS/舱内感知芯片是合资体系试国产化的小切口，主座舱 SoC 仍是硬骨头（[[cabin-drive-integration]] 舱驾降本语境）

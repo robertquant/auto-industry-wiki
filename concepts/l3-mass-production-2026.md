@@ -1,10 +1,10 @@
 ---
 title: 2026年L3量产元年
 created: 2026-06-01
-updated: 2026-12-03
+updated: 2026-12-06
 type: concept
 tags: [policy, adas, trend, prediction]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 2026年L3量产元年
@@ -122,3 +122,7 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-pa
 - **比亚迪 12/2 启动 120km/h L3 批量上路实测**：许可速度提升至 120km/h；基于璇玑架构 + 全栈自研芯片（璇玑 A3，[[byd-xuanji-a3]]），覆盖感知/算力/控制/执行**十重冗余**；主力车型腾势 N9 天神之眼方案（[[denza]]）；2023 年全国首张 L3 高快速路牌照、2024 年首批 L3 准入试点背景（[[byd]]）
 - **同批号牌格局**：长安渝 AD0001Z、极狐京 AA0001Z 已挂正式号牌（[[changan]]、[[baic]]）——「正式号牌 + 120km/h 上限 + 批量实测」三件套成型
 - 判断：L3 进入**实测窗口期**（2027.7.1 强制国标前，[[l3-mandatory-standard]]）——先跑完验证里程者得先发；对比韩国停在「扩大测试」（[[korea-physical-ai-strategy-2026]]），中国已到「正式号牌 + 120km/h 实测」——中韩智驾差两个身位
+
+## 2026-12-06 补充：「三新」准入管理办法发布——量产前置的制度补丁（AI日报）
+- **工信部《汽车产品「三新」准入管理办法》（通装〔2026〕272 号，2027/1/1 施行）**：新技术/工艺/材料附条件准入，有效期 ≤3 年可续 3 年、季度报送故障/安全事故数据——L3 系统与新传感器方案量产前置的制度通道 + 数据监测约束（[[sanjin-access-management-2026]]）
+- 省市侧同步放量：广东听证/山东争取 L3 排产/浙江产业化/杭州云控 KPI（[[provincial-nev-policy-race-2026]]）——政策三件套（部门准入 + 强制国标 + 省市场景）补齐，L3 从「抢牌照」进入「基建铺路」阶段

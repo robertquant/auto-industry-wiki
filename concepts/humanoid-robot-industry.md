@@ -1,10 +1,10 @@
 ---
 title: 人形机器人产业 (Humanoid Robot Industry)
 created: 2026-08-09
-updated: 2026-12-01
+updated: 2026-12-06
 type: concept
 tags: [ai, trend, ecosystem]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 人形机器人产业 (Humanoid Robot Industry)
@@ -156,3 +156,7 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 
 ## 2026-12-01 补充：宇树成都基地揭牌——除杭州外最大基地（晚报）
 - **宇树 11/30 成都基地揭牌**（全国合作伙伴生态大会首次移出杭州）：聚焦公共安全、教育科研、文旅服务、工业巡检，联动数据采集中心回流算法数据——头部本体厂「制造+场景+数据」三地布局（[[embodied-data-gap-2026]] 数据缺口语境）
+
+## 2026-12-06 补充：智元机器人数十亿融资（晚报）
+- **智元机器人完成数十亿元新一轮融资**——头部本体厂资本密度继续抬升（对照宇树 IPO 610 亿估值，已录）——具身智能「车企供应链外溢+资本化」双线验证（[[hesai]] 动力模组出货旁证、[[humanoid-talent-flow]]）
+- 判断：融资密度集中在头部（宇树/智元）——赛道资本从「广撒网」转向「头部集中」，2027 量产/商业化兑现是估值验收线（[[embodied-data-gap-2026]]）

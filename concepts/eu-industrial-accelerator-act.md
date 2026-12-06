@@ -1,10 +1,10 @@
 ---
 title: 欧盟《工业加速器法案》
 created: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-06
 type: concept
 tags: [policy, export, strategy, trend]
-sources: [raw/articles/2026-10-28-daily-digest.md]
+sources: [raw/articles/2026-10-28-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 欧盟《工业加速器法案》(Industrial Accelerator Act)
@@ -39,3 +39,7 @@ sources: [raw/articles/2026-10-28-daily-digest.md]
 - [[china-export-leaders-2026]] - 中国出海 5 强格局（受法案直接影响的玩家）
 - [[leapmotor-stellantis]] - 已验证的本地化路线样本
 - [[great-wall]] - 渠道空白出局风险的样本
+
+## 2026-12-06 补充：雷诺「欧洲制造」标签矛盾量化——30% 产量风险敞口（晨报）
+- **雷诺 12/2 致函欧盟，呼吁放宽本地含量规则**：现行规则下自测 2028 年起 R5/R4/Twingo 超 30% 产量或失公共补贴——本地化比例门槛（12/3 修订已录）与平价电动战略的结构性冲突实例化，博弈进入车企量化测算阶段（[[renault]]）
+- 判断：法案「补贴资格」条款（仅限欧/英/瑞/EEA 组装，12/3 已录）最先打击的不是高端品牌而是**平价电动**——低端车本地化成本占车价比更高（[[entry-ev-profit-crisis]]），雷诺是第一批受害者坐标

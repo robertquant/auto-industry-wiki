@@ -1,10 +1,10 @@
 ---
 title: 长安汽车 (Changan)
 created: 2026-08-17
-updated: 2026-12-01
+updated: 2026-12-06
 type: entity
 tags: [oem-cn, ev-tech, vehicle]
-sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 长安汽车 (Changan)
@@ -187,3 +187,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-
 
 ## 2026-12-01 补充：NEVO X 泰国首秀（晨报）
 - **长安海外品牌 NEVO 首款车型 X 今日泰国首秀**——泰国产能（10/17 已录）的产品落地：长安出海从「贸易出口」进入「基地化+本地化产品」阶段（[[chinese-oem-export]]；[[thailand-ev-import-tax-2027]] 关税墙语境下本地化必要性再确认）
+
+## 2026-12-06 补充：贺刚升任执行副总裁 + 11 月战报补（晨报）
+- **12/2 贺刚升任长安汽车执行副总裁**——央企人事调整与 L3 牌照推进（11/29 已录渝 AD0001Z）同期，智能化投入 225 亿+/7500 人（11/29 已录）的组织承接
+- **11 月 24.22 万（-14.4%）居五强最弱**，海外 9.34 万（+68.2%）唯一亮点（[[2026-11-china-sales-battle]]）——国内失速 vs 海外高增，与北汽/比亚迪结构对照（[[chinese-oem-export]]）

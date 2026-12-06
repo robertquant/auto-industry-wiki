@@ -1,10 +1,10 @@
 ---
 title: 欧洲EV市场2026
 created: 2026-07-02
-updated: 2026-11-30
+updated: 2026-12-06
 type: concept
 tags: [sales, trend, policy, prediction]
-sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 欧洲EV市场2026
@@ -137,3 +137,8 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 ## 2026-11-30 补充：ACEA 1-9 月结构——HEV 居首、BEV 首超汽油（晨报）
 - **ACEA 1-9 月欧洲动力结构**：HEV 36.3% 居首、**BEV 22.7% 首次超过汽油**（燃油 -19.1%，10/23 已录）——纯电对燃油的结构性替代在「份额」与「单月绝对量」（10 月 27.98 万辆首超油+柴，11/29 已录）双向确认
 - **比亚迪 28.4 万辆跻身欧洲集团销量前十**（[[china-oem-europe-top10-2026]]）——中国单一品牌进入欧洲前十集团，是「中国军团份额 14.8%」的个体化证据（[[chinese-oem-export]]）
+
+## 2026-12-06 更新：Q3 纯电 71 万辆史上首超油+柴合计 + 中国份额 9.6%（晨报）
+- **欧盟 Q3 纯电注册 71 万辆，首次超过汽油+柴油合计（65.55 万辆），占 27%**——11/29 已录「单月首超」升级为「季度级首超」，结构性拐点坐实
+- **中国品牌欧洲份额 9.6%**（前 8 月 72.5 万辆，Dataforce）；**Stellantis 份额 21.7%→15.3% 最大输家**，**雷诺逆势升至 9.5%**（[[stellantis]]、[[renault]]）——中国军团与欧洲平价本土派双向蚕食 Stellantis 基本盘
+- **欧盟内部开始讨论将反补贴关税扩至插混**（[[eu-hybrid-export-caps-2026]]）——纯电数据拐点反而触发政策收紧，市场窗口与政策窗口错位

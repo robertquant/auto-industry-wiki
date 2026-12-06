@@ -1,7 +1,7 @@
 ---
 title: 比亚迪匈牙利工厂
 created: 2026-06-16
-updated: 2026-12-03
+updated: 2026-12-06
 type: entity
 tags: [byd, europe, strategy, investment]
 sources: [memory/2026-06-16.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md]
@@ -52,3 +52,7 @@ sources: [memory/2026-06-16.md, raw/articles/2026-10-17-daily-digest.md, raw/art
 - **12/2 王传福会见匈牙利总理毛焦尔·彼得**：塞格德工厂时间表落定——**2027 年投产、目标年产能 30 万辆、总投资 40 亿欧、占地 300 公顷**；一期 15 万辆，**首产 Dolphin Surf（海鸥欧洲版）**，配套刀片电池产线；投产时点从 2025 年一路后移至今（[[byd]]）
 - **闪充站配套**：2027 年底前 30 多国建成 3000 座闪充站（匈牙利 50 座，[[ultra-fast-charging]]）
 - 判断：欧盟反补贴税 + 混动配额（[[eu-hybrid-export-caps-2026]]）背景下本地化生产是唯一通路——2027 投产踩在配额终裁（2027.6）与强制国标窗口前；Ti7 禁令（11/23 已录）后产能转向 Dolphin Surf/海鸥系，验证「禁售单一车型不锁产能」判断（[[eu-industrial-accelerator-act]]）
+
+## 2026-12-06 补充：2027 节奏细化——Q1 试产 / Q2 量产（晨报）
+- **匈牙利工厂 2027 年 Q1 试产、Q2 量产**（晨报口径）——与 12/3 已录「塞格德定档 2027 投产（40 亿欧/30 万辆）」细化互证，新能源车穿透欧盟关税/配额的本地化产能按表推进
+- 判断：2027H1 试产-量产衔接 = 欧盟混动配额终裁（2027.6）前的合规窗口竞争——与零跑萨拉戈萨（[[leapmotor]]）构成「2027 中欧产能对撞」全景的一部分

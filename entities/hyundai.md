@@ -1,10 +1,10 @@
 ---
 title: 现代起亚 (Hyundai-Kia)
 created: 2026-06-27
-updated: 2026-11-27
+updated: 2026-12-06
 type: entity
 tags: [hyundai, kia, korea, ev, hybrid]
-sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
+sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 ## 2026-12-04 更新：Motional 拉斯维加斯无安全员商业化（AI日报）
 - **Motional（现代×安波福合资）拉斯维加斯无安全员 Robotaxi 商业化**（12/3）：现代系、**Uber 平台**、**IONIQ 5**；2022 年以来受监督试点累计 **100 万英里**——现代自动驾驶资产从试点进入商业化
@@ -120,3 +120,7 @@ sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/art
 - **北京现代首款换电车型艾尼氪 M（源自同日发布的水星概念车）预计 2027 年上市**；宁德巧克力换电块首批 **75kWh** 版本，后续覆盖 A0-C 级车型矩阵
 - **车电分离模式下电池从资产转为服务**——现代在华合资首次接入宁德换电生态（[[catl]]、[[nev-battery-swap]]），北现以「换电+服务化」切入新能源补能竞争（对照 [[baic]] 贝塔 S3 巧克力换电下探、[[dongfeng]] 奕派 EP7 乾崑+换电轿跑）
 - 判断：宁德巧克力换电网络（2520 座，11/26 已录）的「车企侧」扩容加速——北京现代成为继北汽/东风/广汽后又一合资伙伴；韩系合资在华新能源从「卖车」转向「补能生态绑定」（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-06 补充：韩国本土纯电专属工厂建成（晚报）
+- **现代韩国纯电专属工厂建成**——本土纯电产能锚定北美/欧洲出口（对照 11/27 已录北京现代换电合资：在华走服务化、本土走专属产能双线）
+- 判断：韩国本土 EV 工厂 + 美国本土化率 60%（Q1 已录）= 「双本土化」对冲中美关税墙（[[north-america-ev-trade-barriers-2026]]）；与 [[byd-hungary-factory]] 同周节奏呼应，全球产能竞赛进入建厂兑现期

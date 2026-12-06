@@ -1,10 +1,10 @@
 ---
 title: Momenta (魔门塔)
 created: 2026-09-09
-updated: 2026-11-25
+updated: 2026-12-06
 type: entity
 tags: [tier1, adas, ai, system]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, memory/2026-11-07.md, memory/2026-11-08.md, raw/articles/2026-11-25-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, memory/2026-11-07.md, memory/2026-11-08.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # Momenta (魔门塔)
@@ -129,3 +129,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 
 ## 2026-11-18 R7 世界模型 + 豆包 = 奔驰智混CLA
 奔驰智混CLA 官宣搭载 Momenta R7 世界模型 + 豆包大模型（11/18）——R7 从训练/仿真工具正式成为量产车组件，紧随 [[mercedes-benz]] 纯电GLC 量产交付之后，奔驰×Momenta×字节豆包三角落地。
+
+## 2026-12-06 更新：获长沙测试号牌——累计 7 城（晚报）
+- **Momenta 获长沙智能网联测试号牌**，累计覆盖 **长沙/上海/苏州/无锡/深圳/阿布扎比/慕尼黑 7 城**——测试网络从国内一线延伸至中东与欧洲（客户 [[bmw]]、[[mercedes-benz]] 语境）
+- 判断：测试号牌矩阵 = 出海合规资产——跨国 OEM 合作（[[china-tech-reverse-export]]）需要对应区域的实测背书，Momenta 的「城市清单」成为谈判筹码（[[l3-mass-production-2026]] 实测窗口语境）

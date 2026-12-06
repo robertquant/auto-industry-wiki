@@ -1,10 +1,10 @@
 ---
 title: 佑驾创新 (Youjia Innovation / MINIEYE)
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-06
 type: entity
 tags: [tier1, adas, cockpit]
-sources: [raw/articles/2026-11-11-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 佑驾创新 (Youjia Innovation / MINIEYE)
@@ -24,3 +24,6 @@ sources: [raw/articles/2026-11-11-daily-digest.md]
 - [[momenta]] - 中国头部智驾方案商（对标）
 - [[zhuoyu]] - 极致性价比路线智驾方案商（对标）
 - [[cabin-driving-fusion]] - 舱驾融合趋势
+
+## 2026-12-06 补充：小竹无人车生态签约（晚报）
+- **佑驾创新「小竹」无人车生态签约**——从智驾/座舱双域（11/11 已录定点）延伸至无人配送场景运营——L2 Tier1 抢 L4 场景入口的多线布局样本（对照 [[jiushi-intelligence]] Inside 模式、[[cidi]] L4 商用车）

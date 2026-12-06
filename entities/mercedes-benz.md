@@ -1,7 +1,7 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-03
+updated: 2026-12-06
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -343,3 +343,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **MB.Drive Assist Pro 获德国认证（「双手脱离」级）**：基于英伟达合作方案，**2027 年初部署欧盟**——奔驰用合规认证抢先特斯拉 TAD 节奏（[[tesla-tad-europe-2026]] 意大利首例语境）
 - 承接 11/23 已录「德国首家点对点辅助驾驶监管批准」→今日「脱手级认证」落地——欧洲监管通道被奔驰系统性占位（[[l3-autonomous-driving]]）
 - 判断：德系反击组合拳实证——「合规认证（欧洲监管）+ 美国科技绑定（英伟达/Meta，12/2 已录）」双牌对抗中国智驾叙事；奔驰智驾双轨供应：本土 Momenta R7、海外英伟达（[[momenta]]、[[intelligence-index-2026]]）
+
+## 2026-12-06 更新：2026 年 18 款新车 + 国产长轴纯电 GLC（晨报）
+- **2026 年推出 18 款新车**，含国产长轴距纯电 GLC——MB.EA 平台放量年：VLE MPV（12/1 已录）+ GLC 长轴纯电双线，「由中国定义、为全球输出」（11/12 已录）进入交付清单
+- 判断：18 款新车密度 = 德系豪华在华「以利润换份额」的供给侧冲刺（[[entry-ev-profit-crisis]]）——量先于利，2027 指引是验收线

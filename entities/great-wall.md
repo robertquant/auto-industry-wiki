@@ -1,10 +1,10 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-12-02
+updated: 2026-12-06
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 长城汽车 (Great Wall Motor)
@@ -96,3 +96,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 ## 2026-12-02 更新：11月 136,084 辆——坦克/魏牌失速（战报）
 - **11月 136,084 辆；海外 1-11月 61 万达标**；**坦克 -48.7%、魏牌 -30.9% 双失速** vs 欧拉 +172.7%（低基数）（[[2026-11-china-sales-battle]]）
 - 判断：品牌置换加速样本——高端化品牌在本轮淘汰赛中率先失速，2027 年更多二线品牌将被内部清算（[[new-forces-landscape-2026]]）；魏牌半固态上车（[[wey]]）尚未扭转销量
+
+## 2026-12-06 补充：魏牌 CEO 赵永坡疑似离职（晨报）
+- **魏牌 CEO 赵永坡疑似离职**——11 月魏牌 -30.9%（12/2 已录）失速后的组织震荡：半固态上车（11/30 已录）未能止跌，人事变动是第二落点（[[wey]]）
+- 判断：长城高端化（魏牌/坦克双失速）进入「销量-组织」负反馈——与 [[chery]] 高端线断崖（星途/智界）构成自主高端化困境对照（[[china-ev-warring-states]]）

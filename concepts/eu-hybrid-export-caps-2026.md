@@ -1,7 +1,7 @@
 ---
 title: 中欧混动出口协议（2026-10）
 created: 2026-10-10
-updated: 2026-12-01
+updated: 2026-12-06
 type: concept
 tags: [policy, export, europe, strategy, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, daily-news/2026-10-10-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -121,3 +121,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-10-daily
 - **欧盟拟对华混动设限细则**（晚报口径）：35 万辆/年配额、**增程（EREV）不计入**——与 11/22 研判9（12/1 生效、首年 35 万辆）互证，执行细则首次给出车型口径
 - **策略性反应：中国车企转向增程出海**——增程（EREV，大电池+发动机补能）既规避配额统计口径，又延续「燃油补能+电驱体验」的产品逻辑（对照 [[hybrid-efficiency-principle]]、[[xiaopeng]] X9 超级增程 11/22 已录）
 - 判断：配额细则 = 政策博弈的迭代靶：口径每细化一次，出海产品形态调整一次——增程出海窗口打开，但欧盟对增程的后续政策（碳足迹/税制）将是下一轮变量（[[eu-phev-strategy]]）；「拆口径」方法论升级：纯电/混动/增程三拆暴露度（准则12扩展，11/22 已录）
+
+## 2026-12-06 补充：欧盟内部讨论反补贴关税扩至插混（晨报）
+- **欧盟内部开始讨论将反补贴关税范围扩展至插混**——配额制（12/1 生效已录）之外的关税层收紧信号：欧洲政策双线收紧（本土化含量立法 + 关税扩围），进一步压缩中国混动出海窗口（[[eu-industrial-accelerator-act]]）
+- 判断：「拆口径」方法论继续验证——纯电配额豁免、插混配额、增程不计入（11/23 已录）逐一封堵后，出海只剩本地化产能（[[byd-hungary-factory]]、[[leapmotor]]）与增程两条路

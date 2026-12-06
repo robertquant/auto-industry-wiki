@@ -1,10 +1,10 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-05
+updated: 2026-12-06
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
-sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 蔚来 (NIO)
@@ -276,3 +276,8 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 ## 2026-12-03 更新：Q3 连续四季度盈利 + 吉利体系换电车型披露（晨报）
 - **Q3 财报：经调整净利 8.38 亿，连续四季度盈利**；营收 339.55 亿（+55.8%）、毛利率 17.2%——「17% 毛利率平台 + 持续盈利」在主流新势力中站稳（对照 [[leapmotor]] 连续盈利口径，[[new-forces-landscape-2026]]）
 - **李斌披露：吉利体系将推适配蔚来标准的换电车型**——[[geely-nio-swap-alliance]] 从「资本互持 + 标准共建」走向「车型落地」，换电朋友圈从口头走向实质（[[nev-battery-swap]]）
+
+## 2026-12-06 补充：三品牌定位定型 + Q3 净亏损大幅收窄（晚报）
+- **三品牌矩阵定位**：高端守盘（蔚来）、中端上量（乐道）、入门走量（萤火虫）——萤火虫 11 月首破万台（12/2 已录）验证「入门走量」起量
+- **Q3 净亏损大幅收窄**（盖世口径；12/3 已录经调整净利 8.38 亿盈利）——规模化与三品牌协同的财务兑现（[[new-forces-landscape-2026]]）
+- 12/19 全新 ET5T NIO Day 发布（12/2 已录）为 Q4 收官弹药（[[l3-autonomous-driving]] 智驾叙事延续）

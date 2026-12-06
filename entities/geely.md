@@ -1,10 +1,10 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-05
+updated: 2026-12-06
 type: entity
 tags: [oem-cn, strategy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 吉利汽车 (Geely Auto)
@@ -313,3 +313,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **新设国际研究院**——出海从「卖车 + 建厂」向「研发体系输出」升级（[[chinese-oem-export]]）
 - **李斌披露：吉利体系将推适配蔚来标准的换电车型**（[[nio]] 12/3 晨报口径）——[[geely-nio-swap-alliance]] 首个车型落地信号：换电联盟从「网络互补」进入「产品互通」（[[nev-battery-swap]]）
 - 判断：国际研究院 = 本地化体系输出的组织形态——与奇瑞越南合资工厂（[[chery]]）同周落地，出海竞争从产能布局进入「研发 + 组织本地化」维度
+
+## 2026-12-06 更新：新能源渗透率首破 70%（晚报）
+- **11 月吉利新能源渗透率首破 70%**——转型结构指标新高（[[2026-11-china-sales-battle]]），银河系起量（12/2 已录银河+23%）是主引擎
+- 判断：渗透率 70% + 出口连续 6 个月破 10 万（12/2 已录）同框 = 电动化与出海双轮进入「新常态」档位；体系内领克（-37%）与银河分化仍是内部结构考题（[[zeekr-lynk-co-merger]] 高端整合语境）
