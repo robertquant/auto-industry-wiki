@@ -1,7 +1,7 @@
 ---
 title: 佑驾创新 (Youjia Innovation / MINIEYE)
 created: 2026-11-11
-updated: 2026-12-06
+updated: 2026-12-07
 type: entity
 tags: [tier1, adas, cockpit]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -27,3 +27,8 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-06-daily
 
 ## 2026-12-06 补充：小竹无人车生态签约（晚报）
 - **佑驾创新「小竹」无人车生态签约**——从智驾/座舱双域（11/11 已录定点）延伸至无人配送场景运营——L2 Tier1 抢 L4 场景入口的多线布局样本（对照 [[jiushi-intelligence]] Inside 模式、[[cidi]] L4 商用车）
+
+## 2026-12-07 补充：端到端无图 L4 无人车 T5 Pro + 产业生态签约（晚报）
+- **发布端到端无图 L4 无人车 T5 Pro**：不依赖高精地图、部署周期压缩至**小时级**，适配城乡道路与园区多点高频配送——L4 配送从「地图依赖」转向「端到端泛化」（[[vla-model]] 语境）
+- **12/2 签产业生态合作协议**（海王集团/上海新长宁/富晟生态/链四方智行）：医药供应链、华东区域运营、汽配物流三条线落地——场景绑定代替自建网络
+- 判断：佑驾与 [[xinchi-x10]] 等 Tier1 同走「硬件+场景运营」双轮；端到端无图 = 部署成本打掉高精地图采集环节，「小时级部署」是 L4 配送商业化关键变量（[[autonomous-logistics-vehicle]]）

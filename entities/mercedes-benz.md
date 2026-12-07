@@ -1,13 +1,18 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-06
+updated: 2026-12-07
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 奔驰 (Mercedes-Benz)
+
+## 2026-12-07 补充：纯电 GLC 一口价 + VLE 预售（晚报）
+- **纯电 GLC（MB.EA 国产首车）一口价 26.99 万起**——全国统一价渠道改革落地（[[bba-channel-reform-2026]]），正面咬合宝马 iX3 26.99 万起（[[bmw]]）
+- **纯电 MPV VLE 预售 45-60 万，2027Q1 交付**——MB.EA 平台第二款车，覆盖 MPV 高端细分（对照 [[zunjie]] 百万级 MPV 定位下探）
+- 判断：奔驰纯电定价从「品牌溢价」转向「一口价实打实」——2026 年 18 款新车（12/6 已录）的首轮定价策略验证（[[bba-channel-reform-2026]]、[[auto-price-hike-2026]]）
 
 ## 2026-11-24 更新：「100%在中国为中国」+ 7 款中国专属车型（晨报）
 - **纯电 E 级 2027 国产 + 7 款中国专属车型**、暂停德国新增投资——「为全球输出由中国定义」的产品线落地（对照 11/21 已录「中国采购 + 德国收缩」）

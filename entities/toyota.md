@@ -1,13 +1,17 @@
 ---
 title: 丰田 (Toyota)
 created: 2026-05-10
-updated: 2026-12-03
+updated: 2026-12-07
 type: entity
 tags: [toyota, japan, hybrid, ev, strategy, india, crisis]
 sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-05-10.md, memory/2026-05-27.md, memory/2026-06-26.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 丰田 (Toyota)
+
+## 2026-12-07 补充：纯电汉兰达 2027 上市、首配美国本土电池（晚报）
+- **纯电动汉兰达 2027 年上市，首配美国工厂生产的电池**（北美本地化供应链信号：关税墙内闭环制造，[[north-america-ev-trade-barriers-2026]]）
+- 判断：丰田北美从「整车进口/电池外采」转向「本土电池+本土整车」——对冲关税与供应链安全，但对比中美车企节奏仍慢（[[japanese-automaker-crisis-2026]]）
 
 ## 2026-11-30 更新：10 月全球销量连续 9 个月下滑、中国 -25.4%（晚报）
 - **10 月全球 94.1 万辆（-6.3%），连续 9 个月下滑**；中国单月 -25.4%——在华电动化攻势下承压加剧

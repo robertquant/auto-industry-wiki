@@ -1,7 +1,7 @@
 ---
 title: 广州车展 2026
 created: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-07
 type: concept
 tags: [trend, ecosystem, vehicle, sales]
 sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-evening.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md]
@@ -56,6 +56,10 @@ sources: [raw/articles/2026-11-22-daily-digest.md, daily-news/2026-11-22-gasgoo-
 - 新势力转向体系能力叙事：小米 11 月交付 6 万+（[[xiaomi-auto]]）、零跑 Q3 财报连续盈利（[[leapmotor]]）、小鹏 IRON 商业化时间表（[[xiaopeng]]）
 - 比亚迪第二海豹 07 13.59 万起（云辇-M 下放 13 万级）+ 海鲸锚定 30 万级（[[byd]]、[[byd-hai-jing]]）——「配置下放+旗舰上探」双线挤压
 - 判断：广州车展 2026 的完整叙事 = 传统车企「用中国供应链新车」回归发布主场、新势力「用财报和全球化」离开展台——车展从产品擂台变成供应链公开展（[[2026-paris-auto-show]] 对照）
+
+## 12/6 收官补充：闭幕数据 + 小米 HAD 世界模型（晨报）
+- **闭幕定数（12/6）**：1106 台展车、新能源 707 台（约 64%）、首发 115 台（与 12/1 口径一致）；**小米 HAD 新版「因果链 + 车端世界模型」**（20 秒历史记忆、6 秒预测，[[xiaomi-auto]]）——车展智能化叙事从「参数战」转向「可交付」
+- 判断：收官展验证「合资反攻元年」论（页首 12/1 已录）——BBA 一口价 + 大众 20 款新能源（[[bba-channel-reform-2026]]、[[volkswagen]]）与自主头部高端线（[[wenjie]]/[[nio]]）正面压力测试开年即来
 
 ## 12/1 收官观察：新能源 64% + 推新节奏分化——「合资反攻元年」论（晚报）
 - **新能源 707 台约占 64%**（11/27 已录 63.9% 口径微调）、首发 115 台几乎全部来自传统车企——产品擂台叙事收尾

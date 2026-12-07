@@ -1,13 +1,19 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-12-06
+updated: 2026-12-07
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 大众汽车 (Volkswagen)
+
+## 2026-12-06/07 更新：2026 定为「在华反攻元年」（晨报）
+- **2026 在华超 20 款新能源**：增程 ID. ERA 9X、金标「与众 07/08」（[[zhijie]] 合资体系外的大众自有纯电）、奥迪 A6L e-tron——多品牌多动力（纯电/增程）齐发
+- **与小鹏 / CARIAD 共研 CEA 架构 18 个月量产落地**：开发周期 -30%、成本最高 -50%——中国供应链反哺合资体系（[[xpeng-chip-external-supply]] 大众已采用图灵芯片同语境，[[china-tech-reverse-export]]）
+- **2025 在华 269 万辆（-8%）**；2026 定为反攻元年（对照 12/6 已录「宝来停产停售」——燃油收缩、新能源补位的结构切换）
+- 判断：大众在华策略从「燃油守盘+新能源试水」转向「新能源全谱系反攻」——但 2026 在华 6 款（12/6 已录）与超 20 款口径并存（品牌 vs 集团口径差异），兑现节奏需跟踪；CEA 18 个月 + 图灵芯片 = 大众把中国研发/供应链资产化的最大赌注（[[id-era-5x]]、[[courizon]]）
 
 ## 2026-11-30 更新：重组谈判破裂、罢工最早 2027.1.1（晨报）
 - **10 万人裁员重组谈判破裂**：工会与企业未达成共识，**罢工最早 2027 年 1 月 1 日**（11/24/25 已录冻薪+罢工威胁的摊牌升级）

@@ -1,7 +1,7 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-05
+updated: 2026-12-07
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
@@ -19,6 +19,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 - **智能化协同**：换电站侧结合乾崑智驾**车位到车位**能力 + **云端 AI 调度**——车辆在途时提前预判并规划最优补能点；面向 L3/L4 实现**完全无人化补能**（车辆自主判断补能、自动驶入换电站、归位待命）
 - 2027 年 6000 座换电站/297 城目标重申（11/14 已录）——「网络规模（6000 座）+ 产品规格（100 度电）+ 智驾协同（乾崑）」三要素齐备，换电生态 2027 兑现期进入倒计时（[[nev-battery-swap]]、[[yinwang]]）
 - 判断：华为把「智驾找补能点」做成换电网络的调度大脑——补能竞争从「桩站密度」升级为「智驾×调度」的软实力竞争（对照 [[geely-nio-swap-alliance]] 标准战、[[ultra-fast-charging]] 超充阵营）
+
+## 2026-12-07 补充：BBA「一口价」落地 + 纯电 GLC/VLE 定价（晚报）
+- **纯电 GLC（MB.EA 国产首车）一口价 26.99 万起**、纯电 MPV **VLE 预售 45-60 万（2027Q1 交付）**——奔驰加入宝马/奥迪「全国统一价」渠道改革（送赠品罚 10 万、销售考核改单车提成，[[bba-channel-reform-2026]]）
+- 判断：BBA 三家齐上「一口价」＝豪华品牌承认终端定价权旁落（[[dealer-margin-crisis]]）；26.99 万纯电 GLC 正面咬合宝马 iX3 同价（[[bmw]]）——德系在 27 万级纯电关口开价格战，对 [[wenjie]]/[[nio]]/[[li-auto]] 高端纯电线是直接压力测试
 
 ## 2026-11-24 更新：POSCO 三年锂协议 + eVTOL 航空电池密集落子（晚报）
 - **× POSCO 三年锂供应协议（2026-2028）**——韩系正极/锂源绑定宁德，供应已启动（上游锁料 + 出海合规背书）
@@ -219,6 +223,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 - **×北控合作**：十五五高密度换电网络 + 环卫物流车队场景——换电 B 端场景再扩（[[nev-battery-swap]]）
 - **巧克力换电站 2520 座**（11/26 口径，9 月底 2500+ 座，11/14 已录）——与引望×宁德首个量产落地 EP7（[[dongfeng]]）同框，换电生态进入「网络+车型」双兑现期
 - 判断：宁德以「标准制定权（国标牵头）+ 场景绑定（北控）+ 生态落地（EP7）」三重身份巩固补能话语权（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-07 补充：×五菱全面换电战略合作（晚报）
+- **上汽通用五菱 × 宁德/时代电服全面换电合作**（12/1 签约，[[wuling]]）：五菱扬光L换电版 2027 年初上市、99 秒换电、百万辆级换电生态——巧克力换电标准在 A0/A 级国民车市场的首次规模化落地（[[nev-battery-swap]]）
+- 判断：宁德换电网络「2520 座（11/26）+网约/物流（北控）+国民车（五菱）」场景矩阵闭环——换电成为宁德第二个平台级业务（[[battery-swap-vs-ultra-fast-charging]]）
 
 ## 2026-12-02 更新：30# 巧克力电池 100kWh 版 + 10月装车 99.4GWh（晚报）
 - **30# 巧克力电池 100kWh 版首发**（11/26 乾崑生态大会预告、12/2 细节披露）：**700km+ 续航 / 99 秒极速换电 / 峰值 6C 超充 / 600kW 峰值放电（3秒级零百）**、明年推多电量版本；**华为乾崑智驾 × 巧克力换电生态打通**——云端 AI 调度「一键到站、即换即走」，为 L3/L4 无感补能铺路；「电池管家」7×24 监测 + 在网电池终身质保（[[nev-battery-swap]]、[[battery-swap-vs-ultra-fast-charging]]）

@@ -1,7 +1,7 @@
 ---
 title: 小米汽车 (Xiaomi Auto)
 created: 2026-08-19
-updated: 2026-12-05
+updated: 2026-12-07
 type: entity
 tags: [oem-cn, vehicle, sales, export]
 sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
@@ -146,6 +146,10 @@ sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily
 ## 2026-11-29 更新：11 月交付 6 万+、累计 88.4 万冲年底百万（晨报）
 - **11 月预计交付 6 万+**（爬坡目标兑现）、累计 88.4 万——年底百万辆仅剩约 11.6 万缺口（12 月需 11.6 万+，挑战仍大）
 - 判断：双车（SU7+YU7）+ 澎程增程线（[[xiaomi-pengcheng]]）形成「纯电+增程」双供给，冲百万的关键变量是澎程交付爬坡（对照 11/28 已录澎程累计破 6 万，[[2026-guangzhou-auto-show]]）；与 2027 出海欧洲节奏（11/3 已录）构成「先量后洋」路径（[[china-oem-europe-top10-2026]]）
+
+## 2026-12-07 补充：HAD 新版——因果链 + 车端世界模型（广州车展收官）
+- **HAD 新版引入「因果链 + 车端世界模型」**：20 秒历史记忆、6 秒未来预测（[[world-model]] 语境）——小米智驾从「感知反应」升级为「因果推理」
+- 判断：与 [[li-auto]]（VLA 2.5）、[[xiaopeng]]（第二代 VLA）同期推出世界模型增强——头部新势力 2026 年底集体完成「世界模型上车」叙事（[[vla-world-model]] 12/5 研判同框）；小米以「因果链」差异化切入，规避纯生成式炫技
 
 ## 2026-12-01 更新：11 月交付破 5 万确认 + YU7 GT 涨价 2 万（晚报）
 - **11 月交付超 5 万台、连续第二个月破 5 万**（对照 11/29 晨报「预计 6 万+」口径——最终口径 5 万+，两口径并存，总量站稳 5 万台阶）

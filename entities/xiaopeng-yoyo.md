@@ -1,7 +1,7 @@
 ---
 title: 小鹏悠游（XPENG YOYO）
 created: 2026-10-08
-updated: 2026-11-25
+updated: 2026-12-07
 type: entity
 tags: [adas, ai, strategy]
 sources: [raw/articles/2026-10-08-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -54,3 +54,8 @@ sources: [raw/articles/2026-10-08-daily-digest.md, raw/articles/2026-11-01-daily
 - **获 L4 示范运营资质、开启主驾无人载客**——8 个月无安全员测试、11 个月获资质；广州 2000+ 内测订单之后进入**主驾无安全员载客**运营验证
 - 路线图不变：**2027 广州无安全员运营**；「输出全球」延续（10/15 欧洲出行平台洽谈已录）
 - 判断：Robotaxi 竞争从「资质卡位」进入「主驾无人载客实绩」竞赛（[[l4-global-race-2027]]、[[native-robotaxi-2026]]）——小鹏以「前装量产+软硬一体」把无人化载客节点提前到中国第一梯队
+
+## 2026-12-05 更新：「悠游」发布 + 对社会开放（晚报）
+- **12/5 正式发布小鹏悠游**：12 月对社会开放；已获**广州全域 L4 示范运营资质**；年底部分区域**主驾无人示范运营**
+- 关键节奏：发布→L4资质仅 **11 个月**（2025.12 立项起）——Robotaxi 进入运营竞赛阶段（[[l4-global-race-2027]]）
+- 判断：小鹏把「量产智驾降维」路径（主驾有人→无人 8 个月）完整跑通，2027 广州无安全员运营时间表（页首）可信度提升；「智能驾驶+Robotaxi+芯片外供」三线资产变现叙事成型（[[xpeng-chip-external-supply]]）

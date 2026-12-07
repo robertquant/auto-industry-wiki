@@ -1,7 +1,7 @@
 ---
 title: 北汽集团 (BAIC)
 created: 2026-10-23
-updated: 2026-12-03
+updated: 2026-12-07
 type: entity
 tags: [oem-cn, sales, strategy, policy]
 sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entities/baic-xingtan-5x.md, concepts/l3-mass-production-2026.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
@@ -45,6 +45,10 @@ sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entitie
 - **北汽新能源董事长刘观桥**：**2027 年极狐全系推换电版**
 - 联动：宁德巧克力换电站已建 **2500+ 座（9 月底）**，**2027 规划 6000 座 / 297 城**（[[nev-battery-swap]]）
 - 判断：北汽把「换电」做成极狐差异化标签——5 万级购入门槛 + 城区 NOA 标配化 = 用「车电分离」打 10 万内智驾平权（对照 [[hongqi-tiangong-07]] 17 万级激光雷达锚点）；但换电站密度（巧克力网络）与月租经济性是走量前提（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-07 补充：×地平线合资成立「北京智驭科技」（晚报）
+- **北汽研究总院 × 地平线合资（注册资本 300 万、北汽 65%）**：经营范围覆盖 AI 应用软件开发、智能车载设备制造（[[horizon-robotics]]）——北汽智能化从「外采」转「合资共研」
+- 判断：国资车企×国产芯片建合资小体量研发载体（对照大众×地平线酷睿程 [[courizon]]）——金额小、信号大：智能驾驶软件资产合资化是 2027 前主流路径（[[china-tech-reverse-export]] 国内版）
 
 ## 2026-12-03 更新：11 月新能源首破 4.6 万辆——双品牌同创新高（晚报）
 - **北汽新能源 11 月销售 46,512 辆（+44.9%、环比 +44.5%）创单月新高**；1-11 月累计 24.4 万（+39.9%）

@@ -1,7 +1,7 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-03
+updated: 2026-12-07
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
 
@@ -298,3 +298,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-12-03 补充：IRON 定价超 30 万、利润率或 50%（晚报）
 - **何小鹏给 IRON 定价：超 30 万元（约 4.5 万美元），利润率可能 50%**——车企机器人业务首次给出明确「高价高利」定价锚点（11/29 已录商业化时间表补价格维度）
 - 判断：50% 利润率锚点 = 人形机器人被定价为「智驾级毛利」产品（[[humanoid-robot-industry]]）——对比汽车行业 3.2% 利润率（[[auto-industry-profit-2026]]），机器人叙事自带估值溢价；兑现前提仍是 2027.1 硬件量产（11/29 已录）
+
+## 2026-12-07 补充：欧洲市场攻势 + 出海进度（晚报）
+- **P7 登陆欧洲市场**（广州车展官宣），**MONA L05 本月（12月）率先登陆泰国**、2027 年 1 月布鲁塞尔车展正式亮相欧洲（[[mona-l05]] 出海节奏）
+- **前三季度欧洲 4 万欧以上纯电销量居中国品牌首位**；海外网点覆盖 **83 国超 1300 家**
+- 判断：小鹏出海从「G9L 单点」（[[xpeng-g9l]] 巴黎车展）转向「P7+L05 双线覆盖」——中端走量车型出海，与 [[leapmotor]]/[[byd]] 欧洲策略形成差异化分层（[[chinese-oem-export]]）

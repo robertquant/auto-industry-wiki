@@ -1,7 +1,7 @@
 ---
 title: 换电模式 (NEV Battery Swap)
 created: 2026-08-09
-updated: 2026-12-05
+updated: 2026-12-07
 type: concept
 tags: [ev-tech, battery-tech, trend, ecosystem]
 sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md]
@@ -162,3 +162,7 @@ sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily
 - **华为乾崑智驾 × 巧克力换电生态打通**：云端 AI 调度实现「一键到站、即换即走」——补能从「人找站」升级为「车找站」；为 L3/L4 无感补能铺路（[[catl]]、[[yinwang]]）
 - **「电池管家」7×24 监测 + 在网电池终身质保**：电池安全从出厂检测转向全生命周期管理——成为换电扩张的关键基础设施（[[l3-autonomous-driving]] 语境）
 - 30# 巧克力 100kWh 版参数：700km+ / 99 秒换电 / 峰值 6C / 600kW 放电（[[catl]]）
+
+## 2026-12-07 补充：五菱入局——「百万辆级全民换电生态」（晚报 12/1 签约）
+- **上汽通用五菱 × 宁德时代/时代电服全面换电战略合作**（[[wuling]]）：换电车型开发+网络建设+用户服务保障；**五菱扬光L换电版 2027 年初上市、99 秒换电**，共建百万辆级换电生态
+- 判断：宁德换电生态从「高端（ES8 系）+商用车（福田/公交）」向「入门国民车」补量——五菱 = 全球最大微型电车放量平台，换电下探 A0/A 级是把「车电分离」做进主流价格带的关键一步（[[battery-swap-vs-ultra-fast-charging]]）；巧克力网络 2520 座（11/26 已录）配套国民车 = 利用率逻辑自洽

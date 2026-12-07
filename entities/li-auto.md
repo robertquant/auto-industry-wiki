@@ -1,13 +1,18 @@
 ---
 title: 理想汽车 (Li Auto)
 created: 2026-08-10
-updated: 2026-12-06
+updated: 2026-12-07
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 
 # 理想汽车 (Li Auto)
+
+## 2026-12-07 补充：i6/i8 订单破 10 万 + 产能翻倍计划（晨报）
+- **i6/i8 订单破 10 万**（[[li-auto-i6]] 纯电 i 系列持续验证，衔接 12/5 i6 首月破 2 万）
+- **明年初产能拟翻倍至月产 2 万**——纯电产能扩张，为 [[li-auto-i6]]/i8 放量备产能
+- 判断：纯电 i 系列从「验证」进入「上量」；产能翻倍 + 两年一迭代（11/30 已录）＝理想把 2027 赌注压在纯电+AI 双叙事（[[li-auto-m100]]、[[vla-model]]）
 
 ## 2026-12-05 更新：i6 首月破 2 万 + 「去宁德化」配置表落地（晨报/晚报）
 - **11 月交付 45,250（+36.4%，12/2 已录）补充：i6 首个完整月破 2 万**——纯电 i 系列放量验证（[[li-auto-i6]] 自研芯片+连山电池双叙事）
