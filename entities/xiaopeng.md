@@ -1,11 +1,16 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-07
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
+updated: 2026-12-08
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 小鹏汽车
+
+## 2026-12-08 更新：马来西亚本地生产——出海第三层布局（晚报）
+- **与马来西亚 EPMB 洽谈本地量产**（2026 年启动，辐射东盟右舵市场）——继印尼 X9 组装（7 月）、奥地利麦格纳代工（9 月）后，**「组装 + 代工 + 本地生产」三层出海布局成型**（[[chinese-oem-export]]）
+- 同框：11 月交付 60,041 首破 6 万、海外交付 39,773 接近翻倍（[[2026-11-china-sales-battle]]）
+- 判断：小鹏出海是「技术/产能双输出」——东盟本地化对冲关税与右舵市场卡位（[[thailand-ev-import-tax-2027]] 语境）
 
 ## 2026-11-25 更新：「Origin原点」科技日——图灵AI共驾落地（晚报）
 - **行业首创「图灵AI共驾」正式发布（11/25 广州科技日）**：人驾时智驾全程在线（可辅助加速/制动/转向）——智驾能力首次系统性延伸至人驾场景，「人驾/智驾边界消融」标志事件（[[ai-co-driving]]）

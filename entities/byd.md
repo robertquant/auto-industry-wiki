@@ -1,13 +1,19 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
+
+## 2026-12-08 更新：漠河极寒闪充实测 + 11 月双口径战报（晨报 + 晚报）
+- **漠河闪充站投运（中国最北）**：-30℃ 实测 4 款二代刀片车型 **20%→97% 约 12 分钟**——极寒环境闪充可信度背书，年底 2 万座闪充站目标推进（[[ultra-fast-charging]]、[[fangchengbao-ti9]] 语境）
+- **投资者关系记录**：11 月破 50 万、海外超 17 万、1-11 月累计超 412 万；**12/2 获批 120km/h L3 批量路测**（全栈自研芯片 + 璇玑架构十重冗余）——L3 量产前验证竞速（[[l3-mass-production-2026]]）
+- 晚报口径：11 月 500,170 辆**时隔 23 个月重回 50 万门槛**（纯电 +35.8%/出口 +31.0% 拉动、国内 -6.0%）；**12 月需 48 万才能追平 2025 全年**、年初 500 万目标基本够不着——「重回 50 万」含金量依赖出口与纯电结构（[[2026-11-china-sales-battle]]）
+- 判断：闪充 = 补能基建端「晒数据」，L3 = 政策端抢跑；两条叙事线同时给 2027 定价权蓄水
 
 ## 2026-12-05 更新：欧洲双线定档——汉巴赫 1 月落槌 + L3 商业化指向 2028（晨报）
 - **收购英力士法国汉巴赫工厂（前 Smart 工厂）明年 1 月落槌，主打混动**——12/1 谈判线推进为定档；与塞格德（[[byd-hungary-factory]] 2027 投产/30 万辆）构成欧洲双据点，混动产能对冲欧盟配额（[[eu-hybrid-export-caps-2026]]）

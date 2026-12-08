@@ -1,15 +1,20 @@
 ---
 title: 法拉第未来 (Faraday Future / FF)
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 type: entity
 tags: [oem-us, controversy]
-sources: [raw/articles/2026-12-07-daily-digest.md, daily-news/2026-12-07-gasgoo-evening.md]
+sources: [raw/articles/2026-12-07-daily-digest.md, daily-news/2026-12-07-gasgoo-evening.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 法拉第未来 (Faraday Future / FF)
 
 贾跃亭创办的美国上市电动车初创公司（NASDAQ: FFIE），一度是中国新造车出海叙事与美国资本市场宠儿，长期陷于资金与交付困境。
+
+## 2026-12-08 更新：FX Super One 佛罗里达 2000 台付费预订单（晚报）
+- **FX 与佛罗里达 Golden Hill Investment 签约 2000 台 FX Super One 付费预订单**（不可退定金已收）；首阶段八大州已拓展六个、首批预量产车加州汉福德投产、**12/21 首车下线仪式**
+- 同框：12/4 纳斯达克退市通知 + 听证申请——「订单叙事」与退市压力并存
+- 判断：付费订单 ≠ 交付收入——FF 的「纸面里程碑」周期延续，真实变量是听证结果与资金到账
 
 ## 2026-12-04 关键动态：收到纳斯达克退市通知
 

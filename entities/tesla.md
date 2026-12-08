@@ -1,11 +1,15 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-08
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+## 2026-12-08 更新：上海工厂第 500 万辆下线（AI日报）
+- **上海工厂第 500 万辆下线**（12/7 央视）：本土化率 **98%**、占全球交付近半——承接 12/5「上海冲刺 500 万」口径兑现
+- 判断：上海 = 全球交付半壁江山 + 出口基地（11/24 已录）双角色；本土化率 98% 是关税时代「中国造、全球卖」的最硬账本（[[chinese-oem-export]] 语境）
+
 ## 2026-12-05 更新：弗里蒙特第 400 万辆下线 + 上海冲刺 500 万辆（晚报）
 - **弗里蒙特工厂下线第 400 万辆整车**（12/2 官宣，约占品牌历史总产量 40%）；**上海工厂即将迎来第 500 万辆**下线里程碑——双工厂格局支撑规模基盘
 - 同框：FSD 正式入华 OTA 推送（12/4，详见 [[tesla-fsd-china]]）、上海 11 月交付 85,729 转负（-1.1%，12/3 已录）——中国区从「出口引擎」转向「FSD 订阅+权益平移」锁定存量（[[tesla-fsd-china]]）

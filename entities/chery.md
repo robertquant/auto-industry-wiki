@@ -1,11 +1,16 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-08
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+## 2026-12-08 更新：前 11 月 277.9 万——完成率 86.8% 自主第一（晨报）
+- **前 11 月 277.9 万辆**、年度目标完成率 **86.8%**（自主头部最高，[[2026-11-china-sales-battle]]）；11 月出口 18.36 万居中国品牌第一（[[china-export-leaders-2026]]）
+- 对照：长城 65.4%（12 月缺口 62 万达标无望，[[great-wall]]）——出口引擎 vs 国内守盘的年终分化
+- 判断：86.8% ≠ 结构健康——总量达标掩盖高端阵型问题（星途/智界断崖 12/5 已录），iCAR 人事布局（12/4）继续是高端回补关键
+
 ## 2026-12-04 更新：赵长江转任奇瑞 iCAR 执行副总（晚报）
 - **人事变动**：原智界执行董事赵长江出任奇瑞市场与营销副主任兼 **iCAR 执行副总**（12/4）——华为智选车「界」品牌高管回流奇瑞体系
 - 判断：iCAR 品牌战略权重提升信号（奇瑞国内年轻化/新势力化布局），亦折射智界品牌组织调整（[[zhijie]]）；出口王之外补国内高端与新能源矩阵（[[chinese-oem-export]]）

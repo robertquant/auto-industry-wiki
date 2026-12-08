@@ -1,13 +1,17 @@
 ---
 title: 小蓝灯国标与L2强制标准（2026-11）
 created: 2026-11-04
-updated: 2026-11-16
+updated: 2026-12-08
 type: concept
 tags: [policy, adas, trend]
-sources: [raw/articles/2026-11-04-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md]
+sources: [raw/articles/2026-11-04-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 小蓝灯国标与L2强制标准
+
+## 2026-12-08 更新：GB 47955-2026 生效路径确认——2027/1 起新车型认证（AI日报）
+- **L2 强制标准落地路径**：GB 47955-2026《组合驾驶辅助系统安全要求》**2027/1 起对新车型认证适用**（OICA 12/7 口径，承接 11/16 强制执行倒计时）；赛目数实融合测试系统已按此部署——检测机构侧提前对齐
+- 判断：L2 合规从「倡议」变「门槛」——营销话术（L2.5/L2.9）封堵进入执行期（[[l3-autonomous-driving]]、[[l3-mass-production-2026]]）
 
 ## 定义
 2026年11月工信部把智驾"标识灯+宣传分级"纳入国标体系，智驾宣传从"自说自话"进入"国标对齐"阶段。

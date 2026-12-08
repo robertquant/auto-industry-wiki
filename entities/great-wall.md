@@ -1,13 +1,17 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 长城汽车 (Great Wall Motor)
+
+## 2026-12-08 更新：前 11 月 117.7 万——完成率 65.4% 达标无望（晨报）
+- **前 11 月 117.7 万辆**、完成率仅 **65.4%**（自主头部垫底）：**12 月缺口约 62 万**、单月需翻倍冲量才可达标——年度目标宣告落空（对照奇瑞 86.8%，[[chery]]、[[2026-11-china-sales-battle]]）
+- 判断：与 12/6 魏牌 CEO 离职同框——「弃冲量保利润」口径走到尽头；2027 目标体系大概率下调（[[wey]]）
 
 ## 2026-11-30 更新：魏牌半固态上车 + 年销进度 57.8%（晨报）
 - **魏牌 V8X/V9X EV 全球首发**（广州车展）：量产搭载蜂巢「龙鳞甲」混合固液超充电池（900V+6C、5 分钟 260km）——半固态实质上车，详见 [[wey]]

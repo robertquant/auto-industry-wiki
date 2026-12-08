@@ -1,13 +1,17 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 宝马 (BMW)
+
+## 2026-12-08 更新：新世代交付加速——iX3 交付 + i3 上市（晚报）
+- **新世代 iX3 开启客户交付、新世代 i3 正式上市**（广州车展后）——「新世代」系列在华进入加速落地期，补齐豪华品牌纯电智能产品缺口（承接 iX3 11/25 上市、统一定价 12/5 口径）
+- 判断：新世代双车交付斜率 = 宝马「中国智驾 + 欧洲底盘」公式的终端验证窗口（[[momenta]]、[[bba-channel-reform-2026]]）
 
 ## 2026-12-05 更新：新世代 iX 带头全国统一定价——豪华品牌销售模式重构（晚报）
 - **宝马新世代 iX 等最新电动车型带头全国统一定价**，改变传统经销议价模式、省去经销商议价环节——一线豪华借电动车攻势重塑销售模式（承接 iX3 11/25 全国统一价 26.99-33.99 万，[[bmw-i3-50]] 语境）

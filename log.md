@@ -2104,3 +2104,12 @@
 - 导航更新：index.md Last updated 2026-12-07；Total 424→**428**（entities 191→194、concepts 207→208）；新增 wuling/faraday-future/jetour-huanyouzhe-ev/bba-channel-reform-2026 条目；blurb 更新 15 条
 - 完整性校验：comm 输出为空 ✅（428 注册 = 428 文件，0 缺失）；新增/更新页 wikilink 全部可解析，无断链
 - 未建页（单次提及未达阈值/已覆盖）：高工智能汽车年会12/8-9上海（未来事件）、ZFLIFETEC日照OPW气囊袋基地（供应链边缘事件）、迈来芯MLX811系列LED驱动芯片（技术边缘事件）、欧冶CMS定点（12/6已录cockpit-chip）、Momenta长沙号牌（12/6已录）、蔚来Q3（12/3已录）、比亚迪匈牙利（12/6已录）、美国对华车禁令法案（12/3已录north-america-ev-trade-barriers-2026）、2026海外目标数据（并入2026-12-07晨报语境/chinese-oem-export未展开）
+
+## [2026-12-08] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；漠河闪充实测 + 奥迪L3路测 + 雷诺「Made in Europe」草案冲击）
+- 新建 raw/articles/2026-12-08-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-08-gasgoo-evening.md）
+- 新建页面 0（今日主题均落入已有页面，未达新页阈值）
+- 更新实体页 15：byd（漠河闪充站投运-30℃实测12分钟20%→97%、时隔23月重回50万（纯电+35.8%/出口+31%/国内-6%）、12月需48万追平2025、12/2获批120km/h L3批量路测）、geely（停研燃油车转i-HEV+星越L PLUS上市——动力总成路线收敛）、chery（前11月277.9万/完成率86.8%自主第一、11月出口18.36万第一）、great-wall（前11月117.7万/65.4%垫底、12月缺口62万达标无望）、mercedes-benz（保工厂协议：保留全部德国工厂+70亿欧投入、周工时35→37.5h无薪、津贴2027削减、条款至2031）、audi（E7X获批L3路测牌照——Momenta L3全球首发/奥迪首款L3路测车+美国工厂获监事会支持）、volkswagen（要求德国让步工会酝酿罢工）、porsche（销售负责人离职）、stellantis（米拉菲奥里终止临时工）、leapmotor（B05明年上半年萨拉戈萨投产）、japanese-sales-china-2026（日系在华产量降至峰值四成/本田降90%/2030再降47%预测）、honda-china（较峰值降约90%口径）、renault（「Made in Europe」草案：2028年起R4/R5/Twingo超30%产量失补贴+要求过渡期、R5 Douai产量破10万、文远知行Mach2沙托鲁）、tesla（上海工厂第500万辆下线——本土化率98%占全球交付近半）、momenta（E7X L3路测=「L3全球首发」升维至L3技术方）、xiaopeng（马来西亚EPMB本地生产——三层出海成型）、bmw（新世代iX3交付+i3上市）、lantu-taishan（12/8上市43.99万起CLTC 705km+CAS 5.0）、faraday-future（FX Super One佛罗里达2000台订单）
+- 更新概念页 6 + 对比页 1：ultra-fast-charging（漠河极寒实测低温背书）、l3-mass-production-2026（奥迪E7X外资入场——L3竞速从中国品牌单打进入外资下场）、ads-light-standard-2026（GB 47955-2026 2027/1新车型认证生效路径落定）、lidar-penetration（图达通超千线级L3平台多个定点——L3架构预埋阶段）、eu-industrial-accelerator-act（草案细则首伤欧洲本土：雷诺平价EV超30%产量失补贴——保护主义自伤）、2026-11-china-sales-battle（完成率终局86.8% vs 65.4%、比亚迪时隔23月重回50万、岚图泰山上市）
+- 导航更新：index.md Last updated 2026-12-08；Total **428**（修正12/7 header未落地遗留：424→428，entities 194/concepts 208/comparisons 15/auto-industry 10/european-automakers 1）；blurb 更新 26 条
+- 完整性校验：comm 输出为空 ✅（428 注册 = 428 文件，0 缺失）；今日新增/更新页 wikilink 无断链
+- 未建页（单次提及未达阈值/已覆盖）：工信部合格证国标 GB 21085—2026（2027/7实施，行政监管常规项）、迈来芯MLX811 LED驱动芯片（技术边缘事件，12/7已录语境）、欧冶CMS定点（12/6已录cockpit-chip）、Momenta长沙号牌（12/6已录）、宝马新世代i3上市（并入bmw）、赛目数实融合测试系统（并入ads-light-standard-2026）、高工智能汽车十周年年会12/8-9（未来事件）、智己AI Coding入底盘研发（11/18披露线索，非增量硬料）

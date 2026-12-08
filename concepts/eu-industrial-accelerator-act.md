@@ -1,13 +1,18 @@
 ---
 title: 欧盟《工业加速器法案》
 created: 2026-10-28
-updated: 2026-12-06
+updated: 2026-12-08
 type: concept
 tags: [policy, export, strategy, trend]
-sources: [raw/articles/2026-10-28-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-10-28-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 欧盟《工业加速器法案》(Industrial Accelerator Act)
+
+## 2026-12-08 更新：草案细则冲击雷诺——「欧洲造」也难达标（晨报）
+- **草案细则**：2028 年起 **R4/R5/Twingo 三款小型 EV 超 30% 产量将失去补贴资格**——雷诺三款车均在欧洲生产仍难满足本地含量门槛，公开要求过渡期（[[renault]]）
+- 意义：法案「本地化含量」门槛的首次公开受害者是欧洲本土车企——平价小型 EV 供应链（电池/零部件）本地含量不足的暴露（[[eu-ev-market-2026]]）
+- 判断：法案从「针对中国」滑向「自伤欧洲」——德法立场（10/28 已录）与本国车企利益出现第一次公开撕裂
 
 ## 定义
 

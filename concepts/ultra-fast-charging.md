@@ -1,11 +1,16 @@
 ---
 title: 超快充技术军备竞赛
 created: 2026-05-03
-updated: 2026-12-01
+updated: 2026-12-08
 type: concept
 tags: [battery, charging, 800v, catl, byd, technology]
-sources: [memory/2026-05-03.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [memory/2026-05-03.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+
+## 2026-12-08 更新：漠河极寒实测——闪充可信度的「低温背书」（晨报）
+- **比亚迪漠河闪充站投运（中国最北）**：-30℃ 下 4 款二代刀片车型实测 **20%→97% 约 12 分钟**（[[byd]]）——低温析锂/功率受限痛点有了量产实测样本
+- 年底 2 万座闪充站目标推进（[[fangchengbao-ti9]] 官宣口径，12/1 已录)——「闪充中国」基建网从南向北铺开
+- 判断：低温实测数据比发布会参数更有说服力——超快充竞争进入「实地验证」阶段（对照宁德 6 分 27 秒发布会口径）
 
 ## 概述
 

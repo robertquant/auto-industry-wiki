@@ -1,13 +1,17 @@
 ---
 title: 保时捷 (Porsche)
 created: 2026-10-12
-updated: 2026-10-17
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, vehicle, sales, strategy, export]
 sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, concepts/china-carbon-credit-export.md, raw/articles/2026-10-17-daily-digest.md]
 ---
 
 # 保时捷 (Porsche)
+
+## 2026-12-08 更新：销售负责人离职——转型失速再添人事动荡（晨报）
+- **保时捷销售负责人离职**（12/7）——中国 -33% 最大跌幅市场（1-9 月已录）的问责信号，大众集团高层动荡延伸至最盈利板块
+- 判断：豪华品牌电动化困局的「人事买单」持续化（对照 [[mercedes-benz]] 工会让步、[[audi]] 换帅）——德系三强集体进入组织重整期（[[bba-ev-ranking-2026]]）
 
 ## 概述
 德国豪华跑车品牌，大众集团旗下最盈利板块。2026 年进入「转型失速」阶段：全球交付连续下滑、电动化车型承压，宣布裁员 9,000 人并回归燃油主线。同时是 [[xiaopeng]] 等中国车企碳积分销售的最大买方之一（[[china-carbon-credit-export]]）。

@@ -1,11 +1,17 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+## 2026-12-08 更新：「Made in Europe」草案冲击 + R5 产量破 10 万（晨报）
+- **欧盟工业法案草案细则冲击**：2028 年起 **R4/R5/Twingo 三款小型 EV 超 30% 产量将失去补贴资格**——尽管均在欧洲生产，本地含量标准仍难达标；要求过渡期（[[eu-industrial-accelerator-act]]）——保护主义首次正面砸到欧洲本地工厂
+- **R5 E-Tech Douai 工厂产量破 10 万**（承接 11/30 欧洲交付破 10 万口径，产能侧确认）
+- **文远知行 Mach2 接驳车落地沙托鲁**（5km 线路接入 Horizon 公交）——L4 接驳车欧洲运营样本（[[weRide]]、[[l4-global-race-2027]]）
+- 判断：雷诺「欧洲造 + 中国智驾」组合被自家监管环境反向狙击——转型成本 vs 政策成本的错位
+
 ## 2026-12-05 更新：雷诺 2026 指引——营业利润率 ~5.5%、FCF ~€10 亿（晨报）
 - **2026 年指引**：营业利润率约 **5.5%**、自由现金流约 **10 亿欧元**——欧洲主流车企中偏保守的盈利承诺（对照 [[stellantis]] 北美修复、[[volkswagen]] 利润危机，[[q3-2026-earnings-season]]）
 - 同框：Twingo 定价落地（12/3 已录）+ R5 欧洲交付破 10 万（11/30 已录）——指引含金量直接挂钩欧洲小型车放量（[[dacia]] 结构性拖累未解）

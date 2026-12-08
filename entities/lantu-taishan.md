@@ -1,11 +1,16 @@
 ---
 title: 岚图泰山
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-08
 type: entity
 tags: [vehicle, oem-cn, adas, battery, pricing]
-sources: [daily-news/2026-11-27-gasgoo-evening.md]
+sources: [daily-news/2026-11-27-gasgoo-evening.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+
+## 2026-12-08 更新：正式上市——43.99 万起开启交付（晚报）
+- **12/8 正式上市并开启交付**：预售价 43.99 万落定，CLTC 续航 **705km**、三腔空气悬架 + 双向后轮转向 + **CAS 5.0 全维防碰撞**——与理想/问界正面竞争（[[li-auto]]、[[wenjie]]）
+- 规格兑现 11/27 预售口径（乾崑 ADS 5 四激光 + HarmonySpace 6 + 宁德 120kWh + 全域 800V，[[huawei-ads]]、[[catl]]、[[800v-platform]]）
+- 判断：岚图首款 40 万+ 旗舰进入交付验证——央企高端「资质+旗舰」双线冲高的终端试炼（[[lantu]]）
 
 # 岚图泰山
 

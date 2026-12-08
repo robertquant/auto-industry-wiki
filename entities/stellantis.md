@@ -1,13 +1,18 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, strategy, ecosystem]
-sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
+
+## 2026-12-08 更新：米拉菲奥里终止临时工聘用（晨报）
+- **意大利米拉菲奥里工厂终止临时工聘用**——欧洲产能收缩继续（承接欧洲份额 21.7%→15.3% 语境，[[eu-ev-market-2026]]）
+- 零跑协同：B10 萨拉戈萨量产后 **B05 明年上半年投产**（[[leapmotor]]）——Stellantis 降本靠关/裁、增量靠中国车
+- 判断：「欧洲关停 + 引入中国车型」双轨 = Stellantis 欧洲残局管理样本
 
 ## 2026-12-05 更新：零跑 B03 欧洲预售——B 系第三款（晨报）
 - **零跑 B03 开启欧洲预售**（晨报口径）：39.8/53kWh、WLTP 300-390km、2.5C——承接 B10（萨拉戈萨投产）与 B05（同厂追加）的 B 系第三款（[[leapmotor]]）

@@ -1,13 +1,18 @@
 ---
 title: 2026年L3量产元年
 created: 2026-06-01
-updated: 2026-12-06
+updated: 2026-12-08
 type: concept
 tags: [policy, adas, trend, prediction]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 2026年L3量产元年
+
+## 2026-12-08 更新：奥迪 E7X 获 L3 路测牌照——外资品牌入场（AI日报）
+- **奥迪 E7X 获批 L3 路试牌照**（12/7）：上海新版实施办法首批申报、**Momenta L3 全球首发**、奥迪品牌首款 L3 路测车（[[audi]]、[[momenta]]）——继自主/合资（长安/北汽准入、比亚迪 12/2 批量路测）之后外资豪华品牌入场
+- **GB 47955-2026 L2 强制标准 2027/1 起新车型认证**（[[ads-light-standard-2026]]）——L2 合规门槛落地、L3 准入与路测通道并行
+- 判断：L3 量产竞速从「中国品牌单打」进入「外资下场」阶段——2027-2028 窗口的验证车流密度骤增（[[l3-architecture-preemption-2026]]）
 
 ## 概述
 2026年被定义为L3自动驾驶量产元年，长安深蓝、北汽极狐获首批L3准入许可。

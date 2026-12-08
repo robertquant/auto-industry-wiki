@@ -1,13 +1,18 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [oem-cn, strategy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 吉利汽车 (Geely Auto)
+
+## 2026-12-08 更新：停研燃油车转 i-HEV——动力总成路线收敛（晨报）
+- **全面转 i-HEV 混动、停研传统燃油动力**（承接概述口径）：**星越 L PLUS 上市**（12/6 未来事件兑现）——燃油存量市场的技术承接全面转向混动（[[powertrain-tech-routes-2027]]）
+- 11 月出口 10.7 万（+155%）、1-11 月出口破百万（+166%）——出口极（12/2 已录）战略主线确认（[[chinese-oem-export]]）
+- 判断：i-HEV = 燃油存量市场混动化收割的技术底座；与增程（银河 V900 超级 AI 增程）构成吉利双混动路线（[[range-extender-trend]]）
 
 ## 2026-12-05 更新：超级 AI 增程技术发布 + 银河 V900 首发 + 年度目标完成率 82.8%（晚报）
 - **全新一代「超级 AI 增程」技术发布**（12/5）：李传海（副总裁/研究院院长）——调研十几套方案后增程被判为最优解；**40 万级 AI 全场景家庭旗舰 MPV 银河 V900 首发搭载**（[[geely-galaxy-v900]]）——增程从续航工具向 AI 智能化载体升级（[[range-extender-trend]]）

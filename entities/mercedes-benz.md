@@ -1,13 +1,17 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-07
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
 ---
 
 # 奔驰 (Mercedes-Benz)
+
+## 2026-12-08 更新：保工厂协议——保留全部德国工厂 + 成本转嫁员工（晨报）
+- **工会罕见让步达成协议**：保留德国全部工厂 + 投入超 70 亿欧元；**员工周工时 35→37.5h 且无薪**、津贴自 2027 削减，条款至 2031 年底——「保就业」换「无薪加班」，成本转嫁员工侧（[[volkswagen]] 劳资同框）
+- 判断：短期止血（避免关厂震荡）、长期透支员工信任——德系「保就业 vs 竞争力」矛盾的奔驰解：让员工先买单（对照宝马/奥迪，[[bba-ev-ranking-2026]]、[[dealer-margin-crisis]]）
 
 ## 2026-12-07 补充：纯电 GLC 一口价 + VLE 预售（晚报）
 - **纯电 GLC（MB.EA 国产首车）一口价 26.99 万起**——全国统一价渠道改革落地（[[bba-channel-reform-2026]]），正面咬合宝马 iX3 26.99 万起（[[bmw]]）

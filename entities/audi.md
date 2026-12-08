@@ -1,13 +1,18 @@
 ---
 title: 奥迪 (Audi)
 created: 2026-10-23
-updated: 2026-11-29
+updated: 2026-12-08
 type: entity
 tags: [oem-eu, strategy, sales]
 sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md]
 ---
 
 # 奥迪 (Audi)
+
+## 2026-12-08 更新：E7X 获批 L3 路测牌照 + 美国工厂获监事会支持（晨报 + AI日报）
+- **奥迪 E7X 获批 L3 路试牌照**（12/7）：上海新版实施办法首批申报、**Momenta L3 全球首发**、**奥迪品牌首款 L3 路测车**（[[momenta]]、[[l3-mass-production-2026]]）——德系豪华在华 L3 落地第一棒（承接 11/20 E7X OTA Momenta R7 口径）
+- **美国工厂获监事会一致支持**、待集团批准——北美产能补位（[[volkswagen]] 反攻语境）
+- 判断：奥迪把智驾（Momenta）与产能（美国）两条增量线同时推进——「中国市场智能化 + 北美市场产能」双杠铃布局
 
 ## 2026-11-20 更新：E7X 下月 OTA 推送 Momenta R7 世界模型智驾
 

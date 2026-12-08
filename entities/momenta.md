@@ -1,13 +1,17 @@
 ---
 title: Momenta (魔门塔)
 created: 2026-09-09
-updated: 2026-12-06
+updated: 2026-12-08
 type: entity
 tags: [tier1, adas, ai, system]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, memory/2026-11-07.md, memory/2026-11-08.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, memory/2026-11-07.md, memory/2026-11-08.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # Momenta (魔门塔)
+
+## 2026-12-08 更新：奥迪 E7X L3 路测——「L3 全球首发」落地（AI日报）
+- **奥迪 E7X 获批 L3 路试牌照**（12/7，上海新版实施办法首批）：**Momenta L3 全球首发**、奥迪品牌首款 L3 路测车（[[audi]]、[[l3-mass-production-2026]]）——Momenta 从「L2 供应商」（BMW/奔驰/神龙）升维到「L3 全球首发」技术方
+- 判断：第三方方案商的 L3 商业化以「外资豪华品牌首发」兑现——中国智驾反向输出的又一里程碑（承接 10/23 神龙「共定义」语境）
 
 ## 2026-11-25 更新：×Uber 慕尼黑 Robotaxi 试运营（晚报）
 - **Momenta×Uber 慕尼黑启动 Robotaxi 试运营**——**Uber 首次在德国提供自动驾驶出行服务**；初期免费、配备安全员；Momenta 已获 **德国全境 L4 测试许可**

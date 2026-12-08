@@ -1,13 +1,19 @@
 ---
 title: 2026年11月中国车企销量战报
 created: 2026-12-02
-updated: 2026-12-07
+updated: 2026-12-08
 type: comparison
 tags: [comparison, sales, oem-cn, trend]
-sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md, daily-news/2026-12-06-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md, daily-news/2026-12-06-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, daily-news/2026-12-08-gasgoo-evening.md]
 ---
 
 # 2026年11月中国车企销量战报
+
+## 2026-12-08 补：完成率终局口径 + 比亚迪时隔 23 个月重回 50 万（晨报 + 晚报）
+- **完成率分化定档**：奇瑞 **86.8%**（前 11 月 277.9 万，自主第一）vs 长城 **65.4%**（117.7 万、12 月缺口约 62 万达标无望）——出口引擎 vs 国内守盘的收官分化（[[chery]]、[[great-wall]]）
+- **比亚迪 11 月 500,170 辆时隔 23 个月重回 50 万门槛**：纯电 +35.8%/出口 +31.0% 拉动、国内 -6.0%；12 月需 48 万追平 2025（[[byd]]）
+- **岚图泰山 12/8 上市 43.99 万起**（[[lantu-taishan]]）；图达通超千线级 L3 平台获多个定点（[[lidar-penetration]]）
+- 判断：年终达标线全看出口与纯电结构——国内存量市场已无增量空间
 
 ## 2026-12-05 补：年度目标完成率 + 高端结构分化（晨报）
 - **年度目标完成率**：长城 **65.4% 垫底**、长安 **65.7%**、吉利 **82.8%**（285.8 万/345 万目标最高档）——自主头部收官分化（[[great-wall]]、[[changan]]、[[geely]]）；魏牌 CEO 赵永坡去向成疑（[[wey]]）
