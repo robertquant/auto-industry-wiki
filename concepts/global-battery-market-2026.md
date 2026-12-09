@@ -1,7 +1,7 @@
 ---
 title: 全球动力电池格局 (2026)
 created: 2026-08-06
-updated: 2026-11-20
+updated: 2026-12-09
 type: concept
 tags: [battery, supply-chain, trend, oem-cn, oem-kr]
 sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md]
@@ -158,3 +158,7 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, daily-news/2026-08-06-ga
 
 ## 2026-11-22 补充：中创新航实验室过大众电池测试中心认证（晚报）
 - **中创新航实验室通过大众集团电池测试中心认证**——二线电池厂获得德系巨头验证背书（对照 [[lg-energy-solution]]、[[svolt]]）；大众在华电池体系（[[id-era-5x]] CEA 语境）供应商圈再扩容
+
+## 2026-12-09 补充：SNE 海外口径——中国 6 企份额升至 57.2%（晚报）
+- **1-10 月海外（不含中国）动力电池装车 488.3GWh（+28.4%）**；宁德/比亚迪/国轩/蜂巢/中创新航/亿纬 6 家中企合计 279GWh、份额从 44.3% 升至 **57.2%**；亿纬 +222.2% 居增速首位；非中国 LFP 占比 16.6%→29.6%；SK On -16.8%、三星 SDI -32.3%
+- 判断：海外份额扩张 vs 建厂遇阻（[[overseas-battery-plant-headwinds-2026]]）同框——中国电池「份额在涨、产能落地在难」，韩系失守份额的同时，特朗普关税墙内 LG 北美产能是唯一反制筹码（[[lg-energy-solution]]、[[north-america-ev-trade-barriers-2026]]）

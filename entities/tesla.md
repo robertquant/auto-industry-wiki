@@ -1,7 +1,7 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-09
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -204,3 +204,7 @@ Cybercab投运后，MPCI（平均关键安全介入里程）成为行业关注�
 - **传放弃 AI4.5 芯片**（《信息报》）：内存带宽问题（原用于下一代 FSD）；**AI5/AI6 转由整车团队主导**（原主要面向 Optimus 设计）；三星已拿 165 亿美元得州泰勒厂 A16 合同——FSD 算力路线再生变数（⚠️传闻口径，12/4 凌晨股东大会为验证窗口，11/23 已录）
 - **上海工厂 11 月交付 85,729 辆（同比 -1.1%）**：终结连续 12 个月同比增长——产品周期与竞争压力开始体现在数据上（对照 [[byd]] 11 月重回 50 万）
 - 判断：AI4.5 弃用 = 芯片迭代「9 个月周期」（11/23 已录）的路径修正——内存带宽瓶颈把重心推向 AI5/AI6（[[auto-chip-self-develop]]）；上海转负是「出口基地」模式（11/24 已录）下的内需收缩信号（[[chinese-oem-export]] 语境）
+
+## 2026-12-09 更新：上海第 500 万辆细节坐实 + 前 11 月交付近 90 万（晚报）
+- 12/7 上海临港工厂第 500 万辆下线：本土化率 98%、平均 30 多秒下线一台、**400 万→500 万仅用一年**；全球累计 1000 万辆中近半产自上海；乘联口径前 11 月上海交付近 90 万辆（+18.83%）
+- 判断：「上海出口基地」模式量化坐实（11/24 已录出口首超内销）——中国产能贡献全球半壁，与 FSD 入华实测（[[tesla-fsd-china]]）构成「产能红利 vs 体验缺口」双面（[[eu-cn-l3-divergence-2026]]）

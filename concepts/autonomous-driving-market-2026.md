@@ -1,7 +1,7 @@
 ---
 title: 自动驾驶市场规模与商业化（2026）
 created: 2026-11-02
-updated: 2026-11-21
+updated: 2026-12-09
 type: concept
 tags: [trend, adas, market, policy]
 sources: [raw/articles/2026-11-02-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md]
@@ -36,3 +36,6 @@ sources: [raw/articles/2026-11-02-daily-digest.md, daily-news/2026-11-20-ai-dail
 
 ## 相关
 - [[wnevc-2026]] · [[l3-mass-production-2026]] · [[city-noa-penetration]] · [[data-loop]] · [[auto-ai-cloud-market]]
+
+## 2026-12-09 补充：高工年度报告渗透率口径（AI日报）
+- **2026H1 智能网联乘用车渗透率 66.14%**；工信部口径 L2 70.5%、NOA 34.2%（WNEVC 已录口径再确认）；智驾域控 37%、座舱域控 52%、舱驾融合 12.5%→2030 年 35%——NOA 跨过 1/3 临界点，「中国市场率先完成智能化 2.0 升级」定调（[[cabin-drive-integration]]、[[city-noa-penetration]]）

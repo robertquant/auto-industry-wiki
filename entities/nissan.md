@@ -1,7 +1,7 @@
 ---
 title: 日产汽车 (Nissan)
 created: 2026-08-09
-updated: 2026-11-28
+updated: 2026-12-09
 type: entity
 tags: [oem-jp, ev-tech, strategy]
 sources: [daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-22-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md]
@@ -114,3 +114,7 @@ sources: [daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-22-daily
 - **成本拆解**：禾赛 ATX/速腾 MX 级半固态雷达单车 2000-3000 元；8650 域控 3000-5000 元；整套（雷达+域控+8295P+AR-HUD）Max→Ultra 差价仅 1 万——打包价被压极低（[[snapdragon-8650]]）
 - **数据点**：预售订单超八成选最贵 Ultra 激光雷达版——合资顶配从「展示品」变「主销」；13.99 万城市 NOA 价格锚点获市场认可
 - 判断：智驾成本下探 = 8650 中阶芯片 + 雷达白菜价 + Momenta 按量分成三件事同时发生；东风日产 = 宁德电池+Momenta 智驾+高通芯片+讯飞语音，「合资底盘×中国智能化」组合拳（对照 [[gac-toyota]]、[[audi]] 同路径）
+
+## 2026-12-09 更新：Re:Nissan 降本收尾，2027 年 2 月发布增长战略（晨报）
+- **Re:Nissan 3650 亿日元降本计划收尾**；集团将于 **2027 年 2 月发布增长战略**——降本兑现后进入「增长叙事」阶段
+- 语境：Q2 净亏 434.7 亿日元（11/13 已录）+ 研发周期压缩 40%（已录）——日产是日系激进出海的样本（[[japanese-automaker-crisis-2026]]），增长战略能否摆脱「靠中国方案续命」是验收点（[[china-tech-reverse-export]] 接收方语境）

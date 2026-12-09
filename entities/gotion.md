@@ -1,7 +1,7 @@
 ---
 title: 国轩高科 (Gotion)
 created: 2026-10-01
-updated: 2026-11-10
+updated: 2026-12-09
 type: entity
 tags: [battery, tier1, export]
 sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
@@ -35,3 +35,7 @@ sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-29-daily
 - **ABAA-17 国际锂电池大会**：展示从基础材料到终端电芯的**全链条固态电池成果**；面向 **2030 年近 5TWh** 市场需求规划产能；**磷酸锰铁锂路线同步推进**
 - 语境：10/1 已录大众 PowerCo 瓦伦西亚 49% 入股（欧洲 LFP 中心）——国轩「欧洲 LFP + 国内固态」双线；全固态竞赛（[[solid-state-battery]]）中大众系订单确定性是差异化筹码（对照 [[guangwan-jiyan]] 吉瓦时级产线量产、[[langu-xinnengyuan]] 电解质卡位）
 - 判断：5TWh 规划 = 面向 2030 的「TWh 俱乐部」产能叙事（[[battery-fifteen-five-plan]] 十五五语境），但固态量产时间表仍是行业共性问题——先看中试线良率再谈 TWh
+
+## 2026-12-09 更新：密歇根项目正式终止和解（晚报）
+- **密歇根材料工厂项目（2022 公布、总投资 23.64 亿美元）正式终止**：密歇根州放弃追讨约 2400 万美元补贴、国轩移交约 270 英亩土地达成和解——北美建厂从「补贴诱惑」转向「政治成本」清算（[[overseas-battery-plant-headwinds-2026]]）
+- 判断：大众系「欧洲 LFP 中心」（瓦伦西亚已录）成为国轩出海唯一确定性资产；北美路线转向「技术授权 + 本地制造」轻模式（[[china-tech-reverse-export]]）

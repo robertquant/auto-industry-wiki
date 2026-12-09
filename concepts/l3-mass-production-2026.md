@@ -1,7 +1,7 @@
 ---
 title: 2026年L3量产元年
 created: 2026-06-01
-updated: 2026-12-08
+updated: 2026-12-09
 type: concept
 tags: [policy, adas, trend, prediction]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -131,3 +131,7 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-pa
 ## 2026-12-06 补充：「三新」准入管理办法发布——量产前置的制度补丁（AI日报）
 - **工信部《汽车产品「三新」准入管理办法》（通装〔2026〕272 号，2027/1/1 施行）**：新技术/工艺/材料附条件准入，有效期 ≤3 年可续 3 年、季度报送故障/安全事故数据——L3 系统与新传感器方案量产前置的制度通道 + 数据监测约束（[[sanjin-access-management-2026]]）
 - 省市侧同步放量：广东听证/山东争取 L3 排产/浙江产业化/杭州云控 KPI（[[provincial-nev-policy-race-2026]]）——政策三件套（部门准入 + 强制国标 + 省市场景）补齐，L3 从「抢牌照」进入「基建铺路」阶段
+
+## 2026-12-09 补充：外资退、中国进——L3 竞速的路线分化定局（AI日报）
+- **奔驰收缩**：美版 S 级砍 Drive Pilot L3、CTO 认错、跳过 L3 转 L4（[[mercedes-benz]]）——L3 量产先行者自我否定，外资 L3 商业化短期退场
+- 中国侧本周继续加注：奥迪 E7X 上海 L3 路测牌照（12/7 已录）+ GB 47955 生效路径落定（12/8 已录）+ 高工口径 NOA 渗透率 34.2%——「外资退中国进」从叙事变格局（[[eu-cn-l3-divergence-2026]]）

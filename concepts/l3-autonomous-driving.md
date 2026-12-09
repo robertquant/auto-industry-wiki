@@ -1,7 +1,7 @@
 ---
 title: L3自动驾驶
 created: 2026-05-03
-updated: 2026-11-10
+updated: 2026-12-09
 type: concept
 tags: [adas, l3, huawei-ads, bosch, autonomous, technology]
 sources: [memory/2026-05-03.md, memory/2026-05-05.md, memory/2026-05-07.md, memory/2026-05-09.md, memory/2026-05-11.md, memory/2026-05-21.md, raw/articles/2026-05-26-ai-panorama.md, raw/articles/2026-05-30-ai-panorama.md, memory/2026-06-01.md, raw/articles/2026-11-10-daily-digest.md]
@@ -184,3 +184,7 @@ L3自动驾驶是有条件自动驾驶，驾驶员在特定场景下可以"脱�
 - 共同转向：**退回 L2++/L4 双线**——L2++ 走量（体验刚需）、L4 押 Robotaxi/特定场景（商业闭环），跳过「L3 用户付费」环节
 - 判断：欧洲豪华品牌用脚投票否决 L3 商业化：**责任归属 + 冗余成本 + 使用频率**叠加使 L3 选装成为负毛利产品——「技术可行 ≠ 商业可行」的德系实证；给国内「L3 预埋」叙事（[[wenjie-m8]] 全系 L3 架构、[[ads-light-standard-2026]]）立起参照系：中国赌 2027 强制国标（[[l3-mandatory-standard]]）驱动的规模摊薄，欧洲缺的正是政策底座
 - 对照：小鹏宣称 2027 成首个欧洲上线智驾的中国品牌（[[xiaopeng]]）——欧洲 L3 撤退让出的智驾心智空位 = 中国方案商的进攻窗口
+
+## 2026-12-09 补充：奔驰收缩实锤——美版 S 级砍 Drive Pilot，CTO 认错（AI日报）
+- 新款美版 S 级不再配备 Drive Pilot L3；CTO 布尔策承认「抢先推出新技术不代表满足消费者实际需求」；跳过 L3 迭代，重心转向 L4 + 主推 L2++（[[mercedes-benz]]）——欧洲路线「退回 L2++/L4 双线」判断的官方背书
+- 对照中国：GB 47955 强制标准生效路径（[[ads-light-standard-2026]]）+ 上海牌照批量 + 奥迪 E7X L3 路测（12/7 已录）——中欧撕裂成定局（[[eu-cn-l3-divergence-2026]]）

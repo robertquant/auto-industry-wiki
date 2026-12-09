@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-06
+updated: 2026-12-09
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -281,3 +281,6 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **三品牌矩阵定位**：高端守盘（蔚来）、中端上量（乐道）、入门走量（萤火虫）——萤火虫 11 月首破万台（12/2 已录）验证「入门走量」起量
 - **Q3 净亏损大幅收窄**（盖世口径；12/3 已录经调整净利 8.38 亿盈利）——规模化与三品牌协同的财务兑现（[[new-forces-landscape-2026]]）
 - 12/19 全新 ET5T NIO Day 发布（12/2 已录）为 Q4 收官弹药（[[l3-autonomous-driving]] 智驾叙事延续）
+
+## 2026-12-09 更新：×湖北交投高速换电 42 座（晚报）
+- 蔚来能源 × 湖北交通投资集团共建高速换电站达 **42 座**（武昌鱼服务区上线，新增 7 座）——央企高速路网 × 车企补能体系绑定深化（[[nev-battery-swap]]、[[wuling]] 入局语境：换电生态从车企联盟扩向路网资产）

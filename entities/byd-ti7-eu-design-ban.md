@@ -1,7 +1,7 @@
 ---
 title: 比亚迪钛7欧盟外观设计禁售案（2026-11）
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-09
 type: entity
 tags: [export, policy, controversy, prediction]
 sources: [raw/articles/2026-11-23-daily-digest.md, daily-news/2026-11-23-gasgoo-evening.md]
@@ -33,3 +33,6 @@ sources: [raw/articles/2026-11-23-daily-digest.md, daily-news/2026-11-23-gasgoo-
 - 正式诉讼进展（6 个月窗口，预计 2027 年中前）
 - 比亚迪上诉结果与 Ti7 欧洲改款/改设计可能性
 - 是否引发欧洲权利人对其他中国车型的连锁诉讼（零跑、小鹏、名爵等欧洲走量车型）
+
+## 2026-12-09 补充：指控升级——开庭前扣押文件（晨报）
+- **荷兰法院开庭前扣押文件**，指控升级；比亚迪正扩大 Ti7 该 PHEV 的欧洲销售——禁令执行与销售扩张同速，法律手段成为低价竞品渗透的常规阻力（[[byd]]、[[eu-ev-market-2026]]）

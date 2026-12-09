@@ -2113,3 +2113,15 @@
 - 导航更新：index.md Last updated 2026-12-08；Total **428**（修正12/7 header未落地遗留：424→428，entities 194/concepts 208/comparisons 15/auto-industry 10/european-automakers 1）；blurb 更新 26 条
 - 完整性校验：comm 输出为空 ✅（428 注册 = 428 文件，0 缺失）；今日新增/更新页 wikilink 无断链
 - 未建页（单次提及未达阈值/已覆盖）：工信部合格证国标 GB 21085—2026（2027/7实施，行政监管常规项）、迈来芯MLX811 LED驱动芯片（技术边缘事件，12/7已录语境）、欧冶CMS定点（12/6已录cockpit-chip）、Momenta长沙号牌（12/6已录）、宝马新世代i3上市（并入bmw）、赛目数实融合测试系统（并入ads-light-standard-2026）、高工智能汽车十周年年会12/8-9（未来事件）、智己AI Coding入底盘研发（11/18披露线索，非增量硬料）
+
+## [2026-12-09] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；中欧L3路线撕裂 + 欧盟碳目标软化 + 电池出海遇阻）
+- 新建 raw/articles/2026-12-09-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-09-gasgoo-evening.md）
+- 新建实体 1：**zhiji-ls9**（智己LS9 12/10亮相：全线控灵蜥底盘全系标配——线控转向+大角度四轮转向+三档可调转向比、IM SynVector 20ms、Momenta世界模型+三激光雷达——上汽L3执行域与智驾硬件双预埋）
+- 新建概念 2：**eu-carbon-target-softening-2026**（欧盟碳目标软化：议会委员会支持2035年CO₂减排87.5%（原95%）——PHEV/增程合规窗口拉长、间接利好中国插混出口，2026欧洲碳政策最大变量）、**overseas-battery-plant-headwinds-2026**（电池出海建厂遇阻：国轩密歇根23.64亿美元项目终止和解+宁德匈牙利延期2028满产 vs SNE海外中企份额57.2%——「份额在涨、产能落地在难」）
+- 新建对比 1：**eu-cn-l3-divergence-2026**（中欧L3路线撕裂：奔驰退——美版S级砍Drive Pilot/CTO布尔策认错「抢先推出≠满足需求」、跳过L3转L4+L2++ vs 中国进——GB 47955强制标准+上海牌照批量+奥迪E7X/比亚迪抢跑；结论：为技术先行 vs 为场景立法，L3价值看落地场景密度）
+- 更新实体页 9：mercedes-benz（L3收缩：CTO认错+美版S级砍Drive Pilot+转L4/L2++）、volkswagen（12/8「2030未来计划」遣散1.5万人/计提35亿欧/营收指引3100亿欧/利润率约1%）、nissan（Re:Nissan 3650亿日元降本收尾+2027/2增长战略）、bmw（LG新能源+三星SDI入第六代电池网络——电池双源降对华依赖）、tesla（上海500万辆细节：30多秒/台、400→500万一年、前11月近90万+18.83%）、nio（×湖北交投高速换电站42座）、catl（匈牙利德布勒森延期2028满产）、gotion（密歇根项目终止和解）、byd-ti7-eu-design-ban（荷兰法院开庭前扣押文件——指控升级）
+- 更新概念页 5 + 对比页 0：global-battery-market-2026（SNE海外口径：中企6家279GWh/57.2%、亿纬+222.2%、LFP 29.6%、SK On -16.8%/三星SDI -32.3%）、l3-autonomous-driving（奔驰收缩=「退回L2++/L4双线」判断官方背书）、l3-mass-production-2026（外资退中国进——L3竞速地缘分化定局）、cabin-drive-integration（高工口径舱驾融合12.5%→2030年35%——翻倍赛道）、autonomous-driving-market-2026（2026H1智能网联渗透率66.14%+域控渗透率口径）
+- 导航更新：index.md Last updated 2026-12-09；Total 428→**432**（entities 194→195、concepts 208→210、comparisons 15→16）；新增 4 条目；blurb 更新 8 条（mercedes-benz/volkswagen/bmw/tesla/nio/nissan/catl/gotion）+ 新页条目已含摘要
+- 完整性校验：comm 输出为空 ✅（432 注册 = 432 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链
+- 遗留项（非今日引入）：nissan.md:98 `[['aryl''']]` 畸形链接、bmw.md:57 `[[chinese-oem-export#反向技术输出]]`（Obsidian锚点链接实际可解析）——归入历史遗留 lint 清单（12/5 已录语境），待批量清理
+- 未建页（单次提及未达阈值/已覆盖）：乘联11月批发185万+比亚迪49.31万（12/6已录2026-11-china-sales-battle）、马威铝线电机（12/4-6已录powertrain-tech-routes-2027）、珞石机器人重启A股IPO（跨界资本单次事件）、纳芯微NSM3219传感器（供应链单次事件）、12V钠电池车队实测（钠电已录sodium-ion-battery语境）、欧洲电池供应商原产地规则呼吁（并入battery-passport-2026/eu-industrial-accelerator-act语境）

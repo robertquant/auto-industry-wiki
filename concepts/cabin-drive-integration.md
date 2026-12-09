@@ -1,7 +1,7 @@
 ---
 title: 舱驾融合 (Cabin-Drive Integration)
 created: 2026-09-09
-updated: 2026-11-07
+updated: 2026-12-09
 type: concept
 tags: [chip, adas, cockpit, trend, supply-chain]
 sources: [memory/2026-09-09.md, memory/2026-11-07.md]
@@ -62,3 +62,6 @@ sources: [memory/2026-09-09.md, memory/2026-11-07.md]
 - 星空6实际量产进度与首批车型
 - SA8797在20万以下车型的下沉速度
 - 舱驾融合后座舱/智驾软件解耦方案成熟度
+
+## 2026-12-09 补充：高工口径渗透率——12.5% 是下一个翻倍赛道（AI日报）
+- 高工十周年报告（12/8）：**舱驾融合渗透率 12.5% → 2030 年目标 35%**；智驾域控 37%、座舱域控 52%——舱驾一体从「技术选项」进入「渗透率曲线」披露阶段，与 2027-2030 目标对照即翻倍赛道（[[autonomous-driving-market-2026]]、[[cabin-driving-fusion]]）

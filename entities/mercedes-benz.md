@@ -1,7 +1,7 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-09
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -356,3 +356,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 ## 2026-12-06 更新：2026 年 18 款新车 + 国产长轴纯电 GLC（晨报）
 - **2026 年推出 18 款新车**，含国产长轴距纯电 GLC——MB.EA 平台放量年：VLE MPV（12/1 已录）+ GLC 长轴纯电双线，「由中国定义、为全球输出」（11/12 已录）进入交付清单
 - 判断：18 款新车密度 = 德系豪华在华「以利润换份额」的供给侧冲刺（[[entry-ev-profit-crisis]]）——量先于利，2027 指引是验收线
+
+## 2026-12-09 更新：L3 战略收缩——CTO 认错，跳过 L3 直冲 L4（AI日报头条）
+- **新款美版 S 级不再配备 Drive Pilot L3**；CTO 布尔策承认「抢先推出新技术不代表满足消费者实际需求」；计划**跳过 L3 迭代，研发重心转向 L4**，主推 Drive Pilot Assist L2++
+- 信号：全球 L3 量产先行者自我否定——与中国本周节奏（奥迪 E7X 上海 L3 牌照、GB 47955 强制标准）鲜明对照（[[eu-cn-l3-divergence-2026]]）
+- 判断：欧洲 L3 在责任成本与法规压力下成为「负毛利产品」，奔驰选择 L2++ 走量 + L4 押远期（[[l3-autonomous-driving]]）——「技术可行 ≠ 商业可行」的德系实证再添一例；Q3 在华 -8%（晨报口径）下，中国专属车型 + Momenta（已录）是销量止血主线
