@@ -1,7 +1,7 @@
 ---
 title: 小鹏G9L (XPeng G9L)
 created: 2026-10-14
-updated: 2026-11-08
+updated: 2026-12-10
 type: entity
 tags: [vehicle, oem-cn, adas, export]
 sources: [raw/articles/2026-10-14-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, memory/2026-11-08.md]
@@ -45,6 +45,10 @@ sources: [raw/articles/2026-10-14-daily-digest.md, raw/articles/2026-10-19-daily
 - 欧洲订单转化与 NGP 2027 交付兑现
 - 64 国渠道铺设与售后体系
 - 与特斯拉 FSD 欧洲实测的长期口碑对比
+## 2026-12-10 补充：超级增程冬季极限远征测试（晚报）
+- **G9L 超级增程开启冬季极限远征测试**：围绕低温续航、充电性能展开极寒验证——为冬季用车体验背书（[[range-extender-trend]]、[[ultra-fast-charging]] 低温语境）
+- 判断：增程版 G9L（国内 23.18 万起已录）用极寒实测补「增程低温衰减」短板叙事——小鹏从纯电（5C）到增程（超级增程）的补能全场景验证（对照 [[byd]] 漠河闪充 12/8 已录同款晒数据打法）
+
 ## 2026-11-08 更新：中国预售 23.18 万起——800V+5C「9 分钟 450km」
 - **G9L 中国预售 23.18 万起**（11/8 晨报口径）：**800V + 5C 超充，9 分钟补能 450km**——国内档位拉满的补能数据，5C 军备竞赛（[[ultra-fast-charging]]）落到「分钟级可感知里程」
 - 定价结构：欧洲 74,990 欧起（约 58 万人民币）vs 国内 23.18 万起——约 2.5 倍价差再次验证「中国价格锚定 + 欧洲溢价」出海模型（[[xpeng]]）

@@ -1,7 +1,7 @@
 ---
 title: L3自动驾驶
 created: 2026-05-03
-updated: 2026-12-09
+updated: 2026-12-10
 type: concept
 tags: [adas, l3, huawei-ads, bosch, autonomous, technology]
 sources: [memory/2026-05-03.md, memory/2026-05-05.md, memory/2026-05-07.md, memory/2026-05-09.md, memory/2026-05-11.md, memory/2026-05-21.md, raw/articles/2026-05-26-ai-panorama.md, raw/articles/2026-05-30-ai-panorama.md, memory/2026-06-01.md, raw/articles/2026-11-10-daily-digest.md]
@@ -188,3 +188,6 @@ L3自动驾驶是有条件自动驾驶，驾驶员在特定场景下可以"脱�
 ## 2026-12-09 补充：奔驰收缩实锤——美版 S 级砍 Drive Pilot，CTO 认错（AI日报）
 - 新款美版 S 级不再配备 Drive Pilot L3；CTO 布尔策承认「抢先推出新技术不代表满足消费者实际需求」；跳过 L3 迭代，重心转向 L4 + 主推 L2++（[[mercedes-benz]]）——欧洲路线「退回 L2++/L4 双线」判断的官方背书
 - 对照中国：GB 47955 强制标准生效路径（[[ads-light-standard-2026]]）+ 上海牌照批量 + 奥迪 E7X L3 路测（12/7 已录）——中欧撕裂成定局（[[eu-cn-l3-divergence-2026]]）
+
+## 2026-12-10 补充：高工年会——C 端 L3 最早 2028 年前后落地（AI日报）
+- **高工年会（12/10）预判：2030 年 L2+ 渗透率 95%，C 端 L3 最早 2028 年前后落地**——与 2027 量产元年口径（[[l3-mass-production-2026]]）衔接：2027 是架构/牌照年、2028 才是 C 端付费年（[[l3-mandatory-standard]]）

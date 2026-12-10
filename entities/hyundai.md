@@ -1,7 +1,7 @@
 ---
 title: 现代起亚 (Hyundai-Kia)
 created: 2026-06-27
-updated: 2026-12-06
+updated: 2026-12-10
 type: entity
 tags: [hyundai, kia, korea, ev, hybrid]
 sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
@@ -114,6 +114,10 @@ sources: [memory/2026-06-27.md, raw/articles/2026-10-10-daily-digest.md, raw/art
 - **三星电子×现代汽车战略伙伴关系（盖世 11/10）**：合作从既有车载电子、音响、电池扩展至**半导体、全固态电池、机器人、能源**等未来产业——整车集团×存储/消费电子巨头深度绑定（[[samsung]]）
 - **Kakao Mobility×英伟达 L4（Korea Herald 11/9）**：基于英伟达平台开发 L4，落地起亚 **PBV**（Platform Beyond Vehicle）——韩系出行平台×美系算力组合，以商用 PBV 而非乘用车作为 L4 优先落地场景（[[nvidia]]、[[l4-global-race-2027]]）
 - 判断：现代起亚「双线结盟」（三星管供应链纵深/固态，英伟达管智驾算力）= 韩系集团军作战模式的延续（[[korea-japan-automaker-divergence]]）；全固态电池竞赛（[[solid-state-battery]]）中「三星电芯×现代整车」绑定的量产节点值得跟踪
+
+## 2026-12-10 补充：蔚山 EV 工厂竣工——细节定档（晚报）
+- **现代韩国蔚山（Ulsan）全新电动专属制造基地落成**（12/6 已录「韩国本土纯电专属工厂建成」的细节版）：总投资约 **2.6 万亿韩元**、规划**最大年产能 20 万辆**、**10 月已启动捷尼赛思 GV90 量产**；定位现代全球电动车**「母工厂」与核心出口基地**（光伏电站/视觉质检/柔性共线生产，向全球生产基地输出制造技术）
+- 判断：蔚山明确为「母工厂」= 现代把韩国本土产能做成全球 EV 体系的技术与工艺输出源（[[china-tech-reverse-export]] 反向参照：韩系也在做技术输出，但输出的是制造工艺而非智能技术）；GV90 量产锚定北美/欧洲出口，与美国本土化率 60%（Q1 已录）形成「韩产出口 + 美产本土」双供给（[[north-america-ev-trade-barriers-2026]]）
 
 ## 2026-11-27 更新：北京现代×宁德时代换电战略签约（广州车展，晚报）
 - **北京现代与宁德时代签署换电战略合作协议**（车展现场签约），**电池全生命周期运营纳入合作范围**

@@ -1,7 +1,7 @@
 ---
 title: 中国技术反向输出
 created: 2026-04-30
-updated: 2026-12-02
+updated: 2026-12-10
 type: concept
 tags: [strategy, china, europe, partnership]
 sources: [raw/articles/2026-04-30-renault-daily.md, memory/2026-06-19.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md]
@@ -110,3 +110,7 @@ sources: [raw/articles/2026-04-30-renault-daily.md, memory/2026-06-19.md, daily-
 ## 2026-12-02 更新：从智驾方案输出延伸到自研芯片——大众采用小鹏图灵（AI日报）
 - **大众已采用小鹏自研图灵芯片**（联研 ID.UNYX 08 于 3 月合肥量产），小鹏计划整包外供（[[xpeng-chip-external-supply]]）——反向输出从方案级（[[momenta]]/[[huawei-ads]]）延伸到芯片级，模式对标华为引望（[[yinwang]]）
 - 判断：外资车企成为中国智驾技术栈确定性买家；「技术换市场」的交换物从平台/方案升级为芯片 + AI 模型（对照 [[china-oem-europe-top10-2026]] 出口配额化语境）
+
+## 2026-12-10 更新：CEA 架构上燃油车——反向输出扩展到燃油基盘（晚报）
+- **大众第 9 代燃油版高尔夫大范围引入与小鹏联合开发的 CEA 电子电气架构**（减少约 30% ECU、支持 OTA 与多动力形式）+ 国内开发的脱手辅助驾驶；纯电 ID.高尔夫引入**中国电机/电池/车机/脱手智驾**，2027 年投产（[[volkswagen]]、[[xiaopeng]]）
+- 判断：「中国供应链」首次进入大众燃油基盘——反向输出从新能源车（ID. 系列 [[id-era-5x]]）扩展到燃油主线，从零部件/芯片（图灵 12/2 已录）扩展到 EEA 架构与智驾整包；交换物层级再次升级（[[courizon]]、[[xpeng-chip-external-supply]]）

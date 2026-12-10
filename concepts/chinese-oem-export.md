@@ -1,7 +1,7 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-10
 type: concept
 tags: [export, strategy, trend, oem-cn]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
@@ -131,3 +131,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 ## 2026-11-28 更新：1-9 月出口 820.5 万辆 +65.8%（晨报口径）
 - 全年出口破千万辆无悬念——10 月单月 92.8 万（+68.5%，11/24 已录）后继续高增；奇瑞单月 19.47 万（+61.5%）领跑（[[chery]]）
 - 判断：出口从「增量叙事」进入「千万辆规模叙事」——对应的合规风险（欧盟配额 [[eu-hybrid-export-caps-2026]]、北美禁令 [[north-america-ev-trade-barriers-2026]]）同步放大，本地化产能验证节奏（[[export-tax-rebate-cut-2026]]）
+
+## 2026-12-10 更新：英国市场——2027 份额有望达四分之一（晚报）
+- **Cox Automotive 报告：中国品牌在英国渗透远超预期**——2026 年前 10 个月份额 **18.71%**、9 月单月突破 **23%**；**2027 年份额有望达 25%（四分之一）**；中国品牌在英国纯电品类占比已达**三分之一**（1-11 月英国纯电注册超 55 万辆 +31%）
+- 判断：英国成为中国品牌欧洲渗透率最高的单一市场（无欧盟配额约束 [[eu-hybrid-export-caps-2026]] 语境）——「量份额 18.7% + 纯电品类 1/3」双指标验证中国品牌在欧洲高端市场（而非仅低价市场）的侵蚀力（[[china-oem-europe-top10-2026]]、[[eu-ev-market-2026]]）

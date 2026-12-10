@@ -1,7 +1,7 @@
 ---
 title: 捷豹路虎 (Jaguar Land Rover)
 created: 2026-05-02
-updated: 2026-12-02
+updated: 2026-12-10
 type: entity
 tags: [jaguar, landrover, jlr, europe, tata]
 sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
@@ -133,6 +133,10 @@ sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, euro
 ## 2026-11-28 更新：× Stellantis 敲定美国产卫士——避 15% 关税（晨报）
 - 与 [[stellantis]] 敲定美国本地生产卫士（Defender），规避美国关税（15% 档）——「欧洲豪华品牌 × 欧洲多品牌集团」产能互换样本（[[north-america-ev-trade-barriers-2026]]）
 - 对照 11/23 已录海牙临时禁令（Ti7 外观设计权，[[byd-ti7-eu-design-ban]]）：JLR 在欧用法律武器防守、在美用产能落地防守——双线防御姿态
+
+## 2026-12-10 补充：EMA 平台新电 SUV 推进（晨报）
+- **JLR 基于 EMA（Electric Modular Architecture）平台的新电 SUV 推进**（晨报口径）——全新纯电架构首波车型：电动揽胜/电动卫士之外第三落点；与 Type 01（捷豹超豪华 GT，10 月已录）构成「大车纯电 + 超豪华 GT」双线
+- 判断：EMA = JLR 电动化的唯一主线平台（与 Range Rover Electric 跳票历史对照）——「欧用法律、美用产能、中用奇瑞」（12/2 已录）之外，本土 EMA 平台是时间表最不确定的一环（[[eu-ev-market-2026]] 欧洲豪华纯电战局语境）
 
 ## 2026-12-02 更新：「神行者」启动 100 家销交服中心招标（晚报）
 - **神行者（Shenxingzhe）启动 100 家销交服中心招标**：基于奇瑞纯电平台（[[shenxingzhe-8]]）、**常熟工厂生产、先在中国销售**——判断：JLR 中国战略只剩「借奇瑞下场」（[[chery]]）

@@ -1,7 +1,7 @@
 ---
 title: 北汽集团 (BAIC)
 created: 2026-10-23
-updated: 2026-12-07
+updated: 2026-12-10
 type: entity
 tags: [oem-cn, sales, strategy, policy]
 sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entities/baic-xingtan-5x.md, concepts/l3-mass-production-2026.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
@@ -45,6 +45,11 @@ sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entitie
 - **北汽新能源董事长刘观桥**：**2027 年极狐全系推换电版**
 - 联动：宁德巧克力换电站已建 **2500+ 座（9 月底）**，**2027 规划 6000 座 / 297 城**（[[nev-battery-swap]]）
 - 判断：北汽把「换电」做成极狐差异化标签——5 万级购入门槛 + 城区 NOA 标配化 = 用「车电分离」打 10 万内智驾平权（对照 [[hongqi-tiangong-07]] 17 万级激光雷达锚点）；但换电站密度（巧克力网络）与月租经济性是走量前提（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-10 更新：×卓驭合资智驾公司——双智驾合资布局（晚报）
+- **北汽研究院 × 卓驭科技拟合资设立智驾公司**：北汽研究院持股 **60%**、卓驭 **40%**，聚焦新能源乘用车 ADAS 研发——继 12/7 ×地平线合资（北京智驭科技）后第二家智驾合资载体（[[zhuoyu]]、[[horizon-robotics]]）
+- 背景：卓驭单一最大股东为**一汽**；福田（北汽系商用车）10 月已与卓驭签约商用车智驾（[[foton]]）——卓驭成北汽集团「乘用车+商用车」双线智驾伙伴
+- 判断：国资车企「一年两家智驾合资」——北汽把智能化外采转合资绑定（[[courizon]] 模式）的同时多点下注（地平线/卓驭双方案）；与「北京智驭 65%」持股对照，北汽在智驾合资中均保持控股（[[adas-self-develop]] 语境）
 
 ## 2026-12-07 补充：×地平线合资成立「北京智驭科技」（晚报）
 - **北汽研究总院 × 地平线合资（注册资本 300 万、北汽 65%）**：经营范围覆盖 AI 应用软件开发、智能车载设备制造（[[horizon-robotics]]）——北汽智能化从「外采」转「合资共研」

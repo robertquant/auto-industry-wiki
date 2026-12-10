@@ -1,13 +1,18 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-08
+updated: 2026-12-10
 type: entity
 tags: [oem-cn, strategy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 吉利汽车 (Geely Auto)
+
+## 2026-12-10 更新：银河 M8 激光雷达版上市 + 领克 900L 定档（晨报/晚报）
+- **银河 M8 激光雷达版上市（19.98 万起）**——千里浩瀚 H5 + 激光雷达组合下探 20 万内（12/2 已录 M8 家族 19.98-23.58 万，激光版补齐智驾高配档）
+- **领克 900L 12/12 上市**（30 万级大七座 SUV）：全系 EM-P900V 超级电混（2.0T 热效率 48.41% + 双电机四驱 730kW）、6C 超充 9 分钟 20%-80%、综合续航最高 1505km、标配后轮转向 + 13 气囊（[[lynk-900l]]）——「超级电混」从银河 V900（[[geely-galaxy-v900]]）向领克旗舰扩散
+- 判断：银河 + 领克双旗舰同月落地 = 吉利 EM-P 900V 电混矩阵成型（[[zeekr-lynk-co-merger]] 高端化语境）——30-40 万级家用车补能体验全面对标纯电闪充（[[ultra-fast-charging]]）
 
 ## 2026-12-08 更新：停研燃油车转 i-HEV——动力总成路线收敛（晨报）
 - **全面转 i-HEV 混动、停研传统燃油动力**（承接概述口径）：**星越 L PLUS 上市**（12/6 未来事件兑现）——燃油存量市场的技术承接全面转向混动（[[powertrain-tech-routes-2027]]）

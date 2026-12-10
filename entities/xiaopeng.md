@@ -1,11 +1,16 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-08
+updated: 2026-12-10
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 小鹏汽车
+
+## 2026-12-10 更新：9代高尔夫采用小鹏 CEA 架构——从芯片到架构（晚报）
+- **大众启动第 9 代燃油版高尔夫开发，大范围引入与小鹏联合开发的 CEA 电子电气架构**（减少约 30% ECU，支持 OTA 与多动力形式）+ 国内开发的脱手辅助驾驶功能（[[volkswagen]]）——CEA 从新能源车（ID. 系列）延伸到燃油基盘
+- 纯电 ID.高尔夫同步引入**中国电机/电池/车机/脱手智驾**，2027 年投产
+- 判断：小鹏的技术出口从「图灵芯片」（12/2 已录 [[xpeng-chip-external-supply]]）扩展到 EEA 架构+智驾整包——「芯片+AI模型+智驾系统」外供模式再下一城，大众成为最深绑定样本（[[china-tech-reverse-export]]）；与 P7/L05 出海（12/7 已录）构成「技术出海 + 整车出海」双轨（[[chinese-oem-export]]）
 
 ## 2026-12-08 更新：马来西亚本地生产——出海第三层布局（晚报）
 - **与马来西亚 EPMB 洽谈本地量产**（2026 年启动，辐射东盟右舵市场）——继印尼 X9 组装（7 月）、奥地利麦格纳代工（9 月）后，**「组装 + 代工 + 本地生产」三层出海布局成型**（[[chinese-oem-export]]）

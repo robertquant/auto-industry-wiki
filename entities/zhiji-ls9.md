@@ -1,7 +1,7 @@
 ---
 title: 智己LS9
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 type: entity
 tags: [vehicle, adas, platform, ev-tech]
 sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily-digest.md]
@@ -16,6 +16,13 @@ sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily
 - **全线控底盘**：线控转向 + 大角度智慧四轮转向，支持**三档可调转向比**；IM SynVector 全域矢量扭矩协同控制**响应 20ms**
 - **智驾**：Momenta 世界模型 + **三激光雷达**方案，IM AD ZETA 随上市落地（[[momenta]]）
 - **底盘背书**：上汽研发 8 年、累计超 1 万项测试验证，已在 20 万元级车型全系标配（[[im-ls6]]）——线控底盘成本曲线下探的官方口径
+
+## 2026-12-10 亮相+预售启动（晚报/日报）
+
+- **今日正式亮相并开启预售**：上汽旗舰2.0车型，全球首款 Momenta 世界模型三激光旗舰；全系标配三激光（**速腾聚创** [[speedtron]]）+ **骁龙8797**（[[snapdragon-8797]]）+ **千问大模型 IM Claw 智能体**（[[di-di-xia]] 同类座舱Agent路线）
+- **增程动力配宁德时代骁遥电池**：CLTC 纯电最高 **402km**、综合续航 **1508km**（[[range-extender-trend]]）
+- **IM AD ZETA 随车上市**（[[im-ad]]）——智驾系统与车型同节奏交付而非名词先行
+- **背景量化「不能输的补课」**：10 月 LS9 零售仅 **566 辆**（占品牌约 8%）——旗舰级产品承担智己销量/技术双救赎；亮相≠上市，价格未公布
 
 ## 信号
 

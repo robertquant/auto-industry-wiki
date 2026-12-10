@@ -1,7 +1,7 @@
 ---
 title: 理想汽车 (Li Auto)
 created: 2026-08-10
-updated: 2026-12-07
+updated: 2026-12-10
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md]
@@ -264,6 +264,10 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/
 - **官方澄清「动力电池召回通知（4000 元赔偿）」为虚假信息**——与 [[nio]] 法务报案（财务抹黑）同日：新势力头部进入「谣言战」明线战场（对照 [[byd]] 11/13 悬赏 500 万打击黑公关，11/14 已录）
 - 同日落地 **i6 2026 款**：连山 5C + 马赫 M100 + 骁龙 8797 + 博世 ESP10 改款全貌（11/17 已录 [[li-auto-i6]]）——谣言与改款同屏，说明电池自研既是卖点也是攻击面
 - 判断：电池「自燃赔新车」（10 月已录）+ 自研叙事抬高社会预期后，舆情攻击 Natural 指向电池安全——理想法务响应速度（当日辟谣）本身是品牌防御体系的成熟度信号
+
+## 2026-12-10 更新：开启右舵市场——首款右舵车型定档（晚报）
+- **理想开启右舵市场布局：首款右舵车型为旗下纯电旗舰 MPV**（晚报口径）——纯电 i 系列（[[li-auto-i6]]）之外，MPV（MEGA 连续 3 个月 50 万+销冠，12/2 已录）成为右舵出海首发车型
+- 判断：与 12/6 官宣 2027Q1 Li6 登陆挪威/荷兰（欧洲左舵）并行——右舵（东南亚/英国/澳新）与左舵（欧洲）双线出海；MPV 右舵首发 = 用「无竞品品类」切入右舵市场的差异化打法（[[chinese-oem-export]]）
 
 ## 2026-11-19 理想×宁德时代「分手」内幕（21汽车深度）
 - 2025Q4 i6 电池独家供应协议 **8000 包仅交付 4000 包**；积压约 4 万订单年内只交 2.9 万台（i6 延期近万台量级）

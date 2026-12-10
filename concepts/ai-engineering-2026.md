@@ -1,7 +1,7 @@
 ---
 title: 2026年汽车行业AI工程化
 created: 2026-09-19
-updated: 2026-12-06
+updated: 2026-12-10
 type: concept
 tags: [ai, trend, oem-cn, sw, strategy]
 sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -95,3 +95,7 @@ AI在汽车行业正经历类似于2020-2021年「电动化从概念到量产」
 ## 2026-12-06 更新：阿里云「码上 2027」——AI Coding 进入交付提效叙事（AI日报）
 - **阿里云发布 Qoder QBot（7×24 自主 AI 团队）+ AgentCore/AutoWonder**：交付耗时 -75%；阿里部分团队 **90%+ 代码由 AI 生成，但 21 天交付周期中编码环节 <1%**——瓶颈已从「写代码」移到联调/审批/合规（[[ai-productivity-verification-gap]] 验证门禁结论互证）
 - 判断：AI Coding 叙事从「生成率」转向「交付周期占比」——编码耗时压缩到极限后，工程瓶颈显性化在组织流程（[[organization-friction]]），联调审批合规成为提效天花板（[[agentic-coding-capability-2026]]）
+
+## 2026-12-10 补充：智己 AI Coding 进底盘研发——验证环节前置（AI日报）
+- **智己把 AI Coding 应用到底盘研发**（12/8 车家号线索）：信号设计/状态机/标定多源数据处理/多工况仿真——AI 生成代码进入「安全关键域」（底盘），**验证环节前置**是落地前提（[[ai-in-automotive-rd]]、[[vectorcast-ai-testing]]）
+- 判断：AI Coding 从座舱/中控等「非安全域」（11/1 浅水区警示已录）向底盘等安全关键域渗透——验证前置（而非生成率）决定能否跨越 ISO 26262 门槛（[[iso-26262]]）

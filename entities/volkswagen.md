@@ -1,7 +1,7 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-12-09
+updated: 2026-12-10
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -391,6 +391,7 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **考虑用中国平台反向生产欧洲车型**——「中国供应链+大众品牌」路线从在华救火升级为全球产能选项，[[china-tech-reverse-export]] 买方样本再扩容
 - **宝来停产停售**——合资燃油基本盘塌方实证：燃油时代核心车型退场，与 ID 系列电动补位同框（[[global-ice-below-50-2026]]、[[2026-11-market-weak-start]]）
 
-## 2026-12-09 更新：加速重组——新一轮遣散 1.5 万人，营收指引下调（晚报）
-- 12/8 晚宣布加速「**2030 未来计划**」：启动新一轮协商离职 + 扩大提前退休，岗位调整共涉及**约 1.5 万人**（短期裁撤约 7500，德国境内大众与奥迪），计提 **35 亿欧**裁员成本；2026 营收指引下调至约 **3100 亿欧**，营业利润率降至约 **1%**（前三季营业利润仅 0.71 亿欧已录）
-- 判断：裁员规模从 11 月口径（CARIAD 再裁 1000 + 基尔研究所「卖给中国人」论）升级为集团级——德收缩（遣散/罢工酝酿 12/8 已录）/中反攻（6 款新能源 + 上汽合研平台）剪刀差持续扩大（[[2026-11-china-sales-battle]]、[[china-tech-reverse-export]]）
+## 2026-12-10 更新：9代高尔夫采用小鹏CEA架构 + 9工厂罢工升级（晨报/晚报）
+- **启动第9代燃油版高尔夫开发**：大范围引入**与小鹏联合开发的 CEA 电子电气架构**（减少约 30% ECU，支持 OTA 与多动力形式），搭载**国内开发的脱手辅助驾驶功能**——「中国供应链」首次进入大众燃油基盘（[[xiaopeng]]、[[courizon]]）；纯电 ID.高尔夫同步引入**中国电机/电池/车机系统/脱手智驾**，**2027 年投产**（[[chinese-oem-export]] 技术反输出语境）
+- **德国 9 工厂罢工升级**（12/9-10）——12/8 已录「工会酝酿罢工」落地，与 12/9 遣散 1.5 万人（计提 35 亿欧）同框：德国内部重组冲突从谈判进入行动阶段（[[eu-cn-l3-divergence-2026]] 对照奔驰保工厂协议）
+- 判断：CEA 上燃油车 + ID.Golf 中国三电/智驾 = 大众「在华反攻元年」（12/7 已录）的最硬核落地——燃油基本盘也开始吸收中国技术栈，[[china-tech-reverse-export]] 买方样本从新能源扩展到燃油主线

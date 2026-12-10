@@ -1,7 +1,7 @@
 ---
 title: 2026年11月中国车企销量战报
 created: 2026-12-02
-updated: 2026-12-08
+updated: 2026-12-10
 type: comparison
 tags: [comparison, sales, oem-cn, trend]
 sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md, daily-news/2026-12-06-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, daily-news/2026-12-08-gasgoo-evening.md]
@@ -71,3 +71,7 @@ sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-
 - **吉利新能源渗透率首破 70%**（[[geely]]）；**蔚来 Q3 净亏损大幅收窄**（[[nio]]）
 - **理想官宣 2027Q1 以 Li6 登陆挪威/荷兰**（[[li-auto]]）——新势力出海从「试水」进入「品牌级落地」（[[chinese-oem-export]]）
 - **彭博预计 2026 国内零售约 1,880 万辆（-20%，2014 年以来最低）**——总量收缩定性（[[2026-11-market-weak-start]]）；**宝来停产停售**——合资燃油基本盘塌方实证（[[volkswagen]]）
+
+## 12/10 补充：全球 226 万创年内新高 + 国内渗透率 72.6%（晚报）
+- **11 月全球电动车销量 226 万辆创年内新高**（Benchmark Mineral Intelligence）；**国内新能源零售渗透率 72.6% 再创历史新高**（乘联会）——全球单月量级与中国渗透率同步刷新，但国内零售下滑、出口大涨（12/2 剪刀差延续，[[2026-11-market-weak-start]]）
+- 配套：国内首个智能网联新能源车险上线（覆盖 L2-L4 车型）——智驾责任保险从「个案」进入「产品线」阶段（[[adas-liability-guarantee]]）

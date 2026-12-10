@@ -1,7 +1,7 @@
 ---
 title: 舱驾融合 (Cabin-Drive Integration)
 created: 2026-09-09
-updated: 2026-12-09
+updated: 2026-12-10
 type: concept
 tags: [chip, adas, cockpit, trend, supply-chain]
 sources: [memory/2026-09-09.md, memory/2026-11-07.md]
@@ -57,6 +57,9 @@ sources: [memory/2026-09-09.md, memory/2026-11-07.md]
 - [[l3-mandatory-standard]] - L3法规推动力
 - [[cockpit-llm]] - 座舱AI大模型（算力需求侧）
 - [[byd]] - 利润率下行压力下的降本代表
+
+## 2026-12-10 补充：高工年会——舱驾一体进入高速增长周期（AI日报）
+- **高工年会（12/10）**：舱驾一体进入高速增长周期——与 12/9 渗透率曲线（12.5%→2030 年 35%）互证，行业从「技术论证」进入「增长叙事」（[[cabin-driving-fusion]]、[[snapdragon-8797]]）
 
 ## 待观察
 - 星空6实际量产进度与首批车型

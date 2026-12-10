@@ -1,7 +1,7 @@
 ---
 title: 奥迪 (Audi)
 created: 2026-10-23
-updated: 2026-12-08
+updated: 2026-12-10
 type: entity
 tags: [oem-eu, strategy, sales]
 sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md]
@@ -68,6 +68,11 @@ sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-
 - **AUDI 三年三款新车只在中国销售、不出口欧洲**——「纯电中国特供」路线坐实，与四环品牌资产切割
 - AI 日报线索（11/11）：上汽奥迪提出 L3 目标（细节待补）
 - 关联：[[volkswagen]]（母集团）、[[saic]]（上汽合资盘）
+
+## 2026-12-10 更新：E7X 推送 AUDI OS 2.2.1——车位到车位落地（晚报）
+- **E7X 大版本 OTA（AUDI OS 2.2.1）**：依托 Momenta R7 世界模型（[[momenta]]），新增**车位到车位全链路导航辅助**、记忆泊车覆盖地面/多层停车楼、低速紧急制动辅助——智驾/安全/座舱三大板块焕新（[[world-model]]）
+- 该车已获 L3 路测牌照（12/7 已录）——OTA 节奏与 L3 验证同频：奥迪在华「世界智驾」叙事（11/13 AUDI DAY 已录）从发布会进入交付兑现期（[[l3-mass-production-2026]]）
+- 判断：E7X 用 OTA 把「车位到车位」做成豪华品牌标配体验——外资豪华首次以中国智驾栈（Momenta）完成旗舰功能落地（[[foreign-automakers-chinese-ad]]）
 
 ## 2026-11-13 更新：AUDI DAY 2026——「世界智驾」+ 中国原生叙事
 
