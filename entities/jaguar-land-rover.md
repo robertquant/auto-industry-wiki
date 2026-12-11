@@ -1,10 +1,10 @@
 ---
 title: 捷豹路虎 (Jaguar Land Rover)
 created: 2026-05-02
-updated: 2026-12-10
+updated: 2026-12-11
 type: entity
 tags: [jaguar, landrover, jlr, europe, tata]
-sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, european-automakers/2026-06-movement.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
 ---
 
 ## 2026-11-30 补充：塔塔母子宫斗升级 + 纯电揽胜 GT 订单近 5000 份（晨报）
@@ -141,3 +141,8 @@ sources: [memory/2026-05-14.md, memory/2026-05-18.md, memory/2026-06-19.md, euro
 ## 2026-12-02 更新：「神行者」启动 100 家销交服中心招标（晚报）
 - **神行者（Shenxingzhe）启动 100 家销交服中心招标**：基于奇瑞纯电平台（[[shenxingzhe-8]]）、**常熟工厂生产、先在中国销售**——判断：JLR 中国战略只剩「借奇瑞下场」（[[chery]]）
 - 对照 11/28 已录美国产卫士（产能防守）：JLR 全球「欧用法律、美用产能、中用奇瑞」三线防御布局成形
+
+## 2026-12-11 补充：收缩入门线——星脉/极光停产 + 国产转纯进口（晨报）
+- **入门线收缩**：星脉（Velar）/极光（Evoque）2027 年中停产、发现运动版（Discovery Sport）本月停产；国产车型转纯进口
+- **财务背景**：EBIT 仅 2.8%，两年裁员省 17 亿英镑——「砍低毛利入门线、收缩到高价值区间」的止损逻辑（对照 [[shenxingzhe-8]] 借奇瑞下沉的另一条路径）
+- 判断：JLR 双线——本土砍入门（保毛利）vs 中国借奇瑞平台下探（[[chery]]）——收缩与借力同步，品牌层级重新定义（[[japanese-sales-china-2026]] 语境下豪华品牌中国份额承压）

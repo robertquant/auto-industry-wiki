@@ -1,10 +1,10 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-11
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
 ---
 ## 2026-12-08 更新：「Made in Europe」草案冲击 + R5 产量破 10 万（晨报）
 - **欧盟工业法案草案细则冲击**：2028 年起 **R4/R5/Twingo 三款小型 EV 超 30% 产量将失去补贴资格**——尽管均在欧洲生产，本地含量标准仍难达标；要求过渡期（[[eu-industrial-accelerator-act]]）——保护主义首次正面砸到欧洲本地工厂
@@ -500,3 +500,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **12/2 致函欧盟要求放宽「Made in Europe」本地含量规则**：雷诺自测 2028 年起 R5/R4/Twingo 超 30% 产量或失去公共补贴资格——平价电车战略与本地化立法（[[eu-industrial-accelerator-act]]、[[entry-ev-profit-crisis]]）直接冲突，「雷诺主要风险不是市场是政策」判断坐实
 - **12/3 沙托鲁 L4 电动接驳车载客运营（Mach2 项目）**：进公共交通网——面向公共出行运营的第二曲线试验（对照 [[weRide]] 轻资产出海样本）
 - **Q3 营收 116 亿欧（+1.5%）但注册 -6%**：量价背离——电动车放量（前 9 月 +75%、Q3 欧洲纯电 +84.7%、R5 蝉联 B 级纯电销冠）未完全对冲总量收缩；法国裁 1,000 白领同步增 EV 岗（11/21 已录口径延续）
+
+## 2026-12-11 更新：法国 11 月登顶但主品牌失速 + 杜埃起火（雷诺周报）
+- **法国 11 月集团登顶但主品牌失速**（AutoDataInsights）：市场 +13%、EV 渗透 47%；雷诺集团 33,230（-6.1%）反超 Stellantis 登顶但份额 -4.5pts；雷诺品牌 22,981（-9.8%，份额 19.2%→15.3%），达契亚 +1.7%、Alpine +51.4%；1-11 月 382,420 仍落后 Stellantis 396,779（[[stellantis]] 对照）
+- **杜埃电池车间起火**（12/2 夜班）：生产停摆数小时无伤亡，12/3 晚复产+周六补班，工会 CSE 会议要求；杜埃 = ElectriCity 核心（R5/Mégane/Scénic/日产 Micra）——供应链韧性事件（[[eu-ev-market-2026]]）
+- **「Made in Europe」补贴警报**（Reuters 12/2-3）：欧盟 2028 原产地规则草案将使 >30% 的 R4/R5/Twingo 失去标签+补贴（按**部件原产地**而非组装地判定）；雷诺称「脱离工业现实」，消息日股价 -1.5%（12/8 已录草案细则，[[eu-industrial-accelerator-act]]）
+- 追踪：Alpine CEO Krief 12/4 离职（11/30 公布）、Lorenzi 临时接管；荷兰 11 月 R5 587 辆、雷诺品牌 -20%
+- **本周判断**：雷诺进入「政策风险暴露期」——中国供应链成本叙事（[[renault-acdc-model]]/CATL/LFP）与欧盟原产地规则正面碰撞，2028 补贴资格 = 最大变量；法国本土份额流失黄灯（[[entry-ev-profit-crisis]]）

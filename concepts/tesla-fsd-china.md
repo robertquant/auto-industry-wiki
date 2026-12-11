@@ -1,10 +1,10 @@
 ---
 title: 特斯拉 FSD 中国落地
 created: 2026-05-30
-updated: 2026-12-07
+updated: 2026-12-11
 type: concept
 tags: [adas, tesla, china, policy]
-sources: [raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-12-05-daily-digest.md]
+sources: [raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-12-05-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
 ---
 
 # 特斯拉 FSD 中国落地
@@ -40,6 +40,11 @@ sources: [raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-12-05-daily-
 1. **数据合规**：中国数据不出境，训练数据本土化
 2. **场景理解**：中国道路场景的复杂性远超欧美
 3. **本土生态**：与高德/百度地图、充电网络、政务系统的整合
+
+## 2026-12-11 补充：AI4 平台推送 + 崔东树「鲶鱼效应」（AI日报）
+- **12/4 推送 AI4 平台车型**、EAP 官网消失，L2 定位分批推送——与 12/5 已录 V14 监督版推送同批动作（[[tesla]]）
+- **崔东树「鲶鱼效应」表态**：FSD 入华对本土智驾是压力测试而非降维打击——官方口径将 FSD 定位为 L2 辅助驾驶，监管胜利而非技术突袭（与 12/5 判断一致）
+- 判断：三条线同一件事——智驾商业化进入「算账阶段」：保险算风险账（[[ads-insurance-2026]]）、收费算现金流账（[[adas-pricing-models-2026]]）、FSD 入场算体验账；决胜点在 2028 L3 法规落地时谁的数据闭环最快（[[data-loop]]、[[l3-autonomous-driving]]）
 
 ## 行业判断
 - 特斯拉 FSD 入华不是"降维打击"，而是"压力测试"

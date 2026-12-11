@@ -1,10 +1,10 @@
 ---
 title: LG新能源 (LG Energy Solution)
 created: 2026-11-04
-updated: 2026-11-15
+updated: 2026-12-11
 type: entity
 tags: [battery, battery-tech]
-sources: [daily-news/2026-11-04-gasgoo-evening.md, entities/mercedes-benz.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md]
+sources: [daily-news/2026-11-04-gasgoo-evening.md, entities/mercedes-benz.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
 ---
 
 # LG新能源 (LG Energy Solution)
@@ -30,3 +30,10 @@ sources: [daily-news/2026-11-04-gasgoo-evening.md, entities/mercedes-benz.md, da
 ## 2026-11-15 更新：母公司 LG 化学 26 亿美元正极材料大单（今日起供货）
 - **LG 化学（LG Chem）26 亿美元级正极材料供货大单，11/15 起开始供货**（盖世晚报口径）——⚠️ **主体区分**：正极材料属 LG 化学（母公司化学事业部），区别于本页主体 LG 新能源（电芯制造）；合同客户方与年限待核
 - 判断：韩系电池军团「上游材料长单锁量 + 北美/欧洲本地化产能」双线卡位（对照 [[catl]] 正极一体化与 [[ronbay]] 高镍龙头长协模式）——材料端长协是 2027-28 全球化竞争的供应链底牌（[[global-battery-market-2026]]）
+
+## 2026-12-11 更新：遭网络攻击全球停产（盖世晚报素材，多源核实）
+- **12/6 凌晨发现外部网络攻击（初步判断勒索软件），切断全球网络系统，全球所有生产设施停产**（韩国梧仓一/二厂、美国、中国、波兰、加拿大等），复产时间待定；12/7 公告，股价一度 -5.5%
+- 波及 LG 集团：IT 服务商 LG CNS 云电脑系统疑似入侵、LG 电子切换本地计算环境
+- **影响测算**（三星证券）：仅储能电池（ESS）业务每天损失约 440 亿韩元（约 2.2 亿元）营收——汽车电池有库存缓冲，ESS 库存低受冲击更直接
+- 背景：2025 年 11 月美国工厂曾遭国际勒索软件攻击（当时总部未受影响）；11/27 又发生内部系统未经授权访问泄露员工个人信息（关联未证实）
+- 判断：**供应链网络安全 = 新能源供应链新风险维度**——对特斯拉/通用/现代等客户的供给冲击有限但暴露单点停产风险；韩系电池（[[samsung]] 三星 SDI 对照）与中系（[[catl]]）的产能可靠性叙事中，「数字化韧性」成为新参数（[[global-battery-market-2026]]）

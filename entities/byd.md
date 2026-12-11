@@ -1,10 +1,10 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-10
+updated: 2026-12-11
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
@@ -392,3 +392,8 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 ## 2026-12-06 补充：400 万年度目标提前达成 + 结构切换加速（晨报）
 - **400 万年度目标提前达成**（1-11 月累计 412.2 万），全年展望 **450 万**；11 月纯电 +36% / 插混 -28%——结构切换加速（10 月战报「插混红利见顶」判断验证，[[ternary-vs-lfp-2026]] 动力结构语境）
 - 判断：出口（占 34.6%，12/2 已录）是双保险——总量目标达成后，2027 的考题是欧洲本地化产能（[[byd-hungary-factory]]）与高端化（[[yangwang]]、[[denza]]）
+
+## 2026-12-11 补充：巴西再投 20 亿美元电池产业链 + L3 商用口径 2028（晨报）
+- **巴西再投 20 亿美元建电池产业链**：米纳斯吉拉斯州，锂矿→电池全链条，明年 1 月初签意向协议；巴西工厂员工破万人、累计下线 16 万辆；叠加匈牙利 2027 投产（目标 30 万辆）与拟收购法国 Hambach（12/5 已录，转产混动）——出海从整车进入「全产业链本地化」（[[chinese-oem-export]]）
+- **120km/h L3 路测为国内最高速 L3 牌照**（12/3 已录启动）：璇玑架构+全栈自研+十重冗余，腾势 N9 批量上路，**商用口径 2028**（[[l3-autonomous-driving]] 语境）
+- 判断：电池产业链前置 = 对冲欧盟原产地规则（[[eu-industrial-accelerator-act]]）与关税墙的深层本地化；L3 商用口径 2028 与行业共识（高工年会 C 端 L3 最早 2028）对齐，验证里程积累期约两年
