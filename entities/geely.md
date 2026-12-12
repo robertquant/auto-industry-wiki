@@ -1,7 +1,7 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-10
+updated: 2026-12-12
 type: entity
 tags: [oem-cn, strategy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -327,3 +327,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-12-06 更新：新能源渗透率首破 70%（晚报）
 - **11 月吉利新能源渗透率首破 70%**——转型结构指标新高（[[2026-11-china-sales-battle]]），银河系起量（12/2 已录银河+23%）是主引擎
 - 判断：渗透率 70% + 出口连续 6 个月破 10 万（12/2 已录）同框 = 电动化与出海双轮进入「新常态」档位；体系内领克（-37%）与银河分化仍是内部结构考题（[[zeekr-lynk-co-merger]] 高端整合语境）
+
+## 2026-12-12 更新：加拿大市场首款车型 + 借雷诺渠道新增三国分销（晨报/晚报）
+
+- **吉利发布加拿大市场首款车型**——北美渗透路径从墨西哥向加拿大延伸（[[chinese-oem-export]]）
+- **借雷诺渠道新增三国分销协议**（12/12 盖世）——南美渠道复制（[[renault]] 巴西合资 26.4%）继续扩容，海外渠道网络进一步拓展
+- 判断：北美（加拿大）+南美（雷诺渠道）双线——出口首破百万（12/2 已录 1,012,118）之后，出海竞争从「量」进入「渠道体系」维度；领克900L 同日上市（[[lynk-900l]]）为国内高端化另一脚

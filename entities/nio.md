@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-09
+updated: 2026-12-12
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -284,3 +284,9 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 ## 2026-12-09 更新：×湖北交投高速换电 42 座（晚报）
 - 蔚来能源 × 湖北交通投资集团共建高速换电站达 **42 座**（武昌鱼服务区上线，新增 7 座）——央企高速路网 × 车企补能体系绑定深化（[[nev-battery-swap]]、[[wuling]] 入局语境：换电生态从车企联盟扩向路网资产）
+
+## 2026-12-12 更新：订阅渗透率近 20% + 李斌「订阅最公平」表态（晚报）
+
+- **截至 Q2 蔚来订阅渗透率接近 20%**；李斌称订阅是最公平的定价方式——订阅派（[[adas-pricing-models-2026]]）量化数据点落地
+- **港股涨超 8% 押注全新 ET5T**（12/19 NIO Day 发布）——主品牌不靠 ET5T/新 ES6 拉动则「乐道扛销量」结构性问题延续（11 月 34,323 垫底新势力，[[new-forces-landscape-2026]]）
+- 判断：订阅渗透率 20% = 智驾订阅商业模式在中国跑通的首个量化证据——与小鹏官宣 2027 Q2 订阅（[[xiaopeng]]）同框，「算账阶段」三线（保险/收费/FSD，[[tesla-fsd-china]]）共振

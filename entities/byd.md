@@ -1,7 +1,7 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-11
+updated: 2026-12-12
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
@@ -397,3 +397,8 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 - **巴西再投 20 亿美元建电池产业链**：米纳斯吉拉斯州，锂矿→电池全链条，明年 1 月初签意向协议；巴西工厂员工破万人、累计下线 16 万辆；叠加匈牙利 2027 投产（目标 30 万辆）与拟收购法国 Hambach（12/5 已录，转产混动）——出海从整车进入「全产业链本地化」（[[chinese-oem-export]]）
 - **120km/h L3 路测为国内最高速 L3 牌照**（12/3 已录启动）：璇玑架构+全栈自研+十重冗余，腾势 N9 批量上路，**商用口径 2028**（[[l3-autonomous-driving]] 语境）
 - 判断：电池产业链前置 = 对冲欧盟原产地规则（[[eu-industrial-accelerator-act]]）与关税墙的深层本地化；L3 商用口径 2028 与行业共识（高工年会 C 端 L3 最早 2028）对齐，验证里程积累期约两年
+
+## 2026-12-12 补充：第三代秦PLUS EV 定档 12/16（晨报）
+
+- **第三代秦PLUS EV 定档 12/16 上市**——秦PLUS 插混（11 月已换代，[[byd-qin-plus-dmi]]）+纯电双线换代收官；年底冲量 + 换代双节点
+- 判断：与领克900L（12/12）、问界新车（12/15）同窗口——年底新车扎堆定调 2027 价格体系，秦PLUS EV 是 10 万级纯电价格锚（[[2026-11-china-sales-battle]]）

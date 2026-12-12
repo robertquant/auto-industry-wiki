@@ -1,7 +1,7 @@
 ---
 title: 保时捷 (Porsche)
 created: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-12
 type: entity
 tags: [oem-eu, vehicle, sales, strategy, export]
 sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, concepts/china-carbon-credit-export.md, raw/articles/2026-10-17-daily-digest.md]
@@ -52,3 +52,8 @@ sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-
 - **2035 战略定调「主动收缩」**：盈亏平衡点压至**年销 20 万辆以下**、**再裁 9,000 人**、**出售 Rimac 股权**（收缩非核心投资）
 - 解读：从「增长叙事」切换到「生存叙事」——与大众 2030 计划（[[volkswagen]]）、[[bmw]] 8,000 人裁员同构；巴黎车展 Mission S 概念车（10/16 已录 [[2026-paris-auto-show]]）是收缩期的产品宣言：「驾驶者体验」差异化守豪华溢价
 - 关系：碳积分买方角色（[[china-carbon-credit-export]]）不受收缩影响——合规现金支出反而成为收缩期的稳定项
+
+## 2026-12-12 更新：Barclays 下调至减持（晨报）
+
+- **Barclays 下调保时捷至减持**——与宝马同批下调（宝马 2026 EBIT 65 亿欧/利润率 5.2% vs 共识 7%，[[bmw]]）；投行集体认欧洲豪华的中国利润结构性下滑
+- 判断：与 12/8 销售负责人离职（转型失速人事动荡）同框——收缩期（2035 战略，10/17 已录）的资本市场定价正式开始；Barclays 同口径看好法拉利、大众（[[volkswagen]]）

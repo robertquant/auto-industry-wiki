@@ -1,13 +1,20 @@
 ---
 title: Waymo
 created: 2026-10-09
-updated: 2026-12-03
+updated: 2026-12-12
 type: entity
 tags: [oem-us, adas, trend, export]
 sources: [raw/articles/2026-10-09-daily-digest.md, comparisons/waymo-vs-tesla-robotaxi-2026.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md]
 ---
 
 # Waymo
+
+## 2026-12-12 更新：圣安东尼奥无安全员 + 全年安全数据披露（AI日报）
+
+- **12/9 官宣圣安东尼奥无安全员运营**——与马斯克「奥斯汀三周内撤安全员」（[[tesla]]）同日亮相，Robotaxi 竞争进入「无安全员城市数」贴身肉搏（[[waymo-vs-tesla-robotaxi-2026]]）
+- **2025 全年数据披露（安全叙事武器库）**：全年服务超 **1400 万次**（+3 倍）、月超 **100 万次**、累计无安全员里程 **9600 万英里**、**严重伤害事故率低于人驾 10 倍以上**
+- **2026 扩张**：进入 **20+ 新城市**，含东京、伦敦——欧洲/日本第二战场（10/8 债务融资语境）兑现
+- 判断：Waymo 用「规模+事故率」锁安全叙事，口径=「里程/事故率」披露体系；对中国 Robotaxi 的启示是安全数据披露比开城数量更值得抄（[[autonomous-driving-market-2026]]）
 
 ## 概述
 Alphabet 旗下 L4 自动驾驶公司，全球 Robotaxi 运营实绩的绝对领先者：~4,000 台车队、~50 万单/周、15 城运营。2026 年从股权融资转向债务融资，并启动欧洲、日本扩张——Robotaxi 竞争从「融资竞赛」进入「市场扩张竞赛」。

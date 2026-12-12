@@ -1,7 +1,7 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-10
+updated: 2026-12-12
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
@@ -313,3 +313,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **P7 登陆欧洲市场**（广州车展官宣），**MONA L05 本月（12月）率先登陆泰国**、2027 年 1 月布鲁塞尔车展正式亮相欧洲（[[mona-l05]] 出海节奏）
 - **前三季度欧洲 4 万欧以上纯电销量居中国品牌首位**；海外网点覆盖 **83 国超 1300 家**
 - 判断：小鹏出海从「G9L 单点」（[[xpeng-g9l]] 巴黎车展）转向「P7+L05 双线覆盖」——中端走量车型出海，与 [[leapmotor]]/[[byd]] 欧洲策略形成差异化分层（[[chinese-oem-export]]）
+
+## 2026-12-12 更新：官宣 2027 Q2 图灵 AI 智驾订阅收费（晚报）
+
+- **小鹏官宣 2027 年 Q2 开启图灵 AI 智驾订阅收费**（特斯拉/蔚来/宝马/华为引望之后）——订阅派阵营再添一员（[[adas-pricing-models-2026]]）
+- 同步：**图灵 AI 共驾首个功能本月 OTA**（VLA 自适应减速，12 月起 G9L/MONA L05 首发推送，拥堵制动介入 -95%/续航 +12.4%，[[ai-co-driving]]）——订阅收费前先用体验建立付费心智
+- 判断：订阅收费官宣 = 智驾从配置竞争转向商业模式竞争（与 [[nio]] 渗透率近 20%、[[byd]] 免费派对照）——11 月 60,041 量盘 + 图灵芯片外供（12/2 已录）后第三条变现线

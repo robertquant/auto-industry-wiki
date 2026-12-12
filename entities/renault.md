@@ -1,7 +1,7 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-11
+updated: 2026-12-12
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md]
@@ -507,3 +507,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **「Made in Europe」补贴警报**（Reuters 12/2-3）：欧盟 2028 原产地规则草案将使 >30% 的 R4/R5/Twingo 失去标签+补贴（按**部件原产地**而非组装地判定）；雷诺称「脱离工业现实」，消息日股价 -1.5%（12/8 已录草案细则，[[eu-industrial-accelerator-act]]）
 - 追踪：Alpine CEO Krief 12/4 离职（11/30 公布）、Lorenzi 临时接管；荷兰 11 月 R5 587 辆、雷诺品牌 -20%
 - **本周判断**：雷诺进入「政策风险暴露期」——中国供应链成本叙事（[[renault-acdc-model]]/CATL/LFP）与欧盟原产地规则正面碰撞，2028 补贴资格 = 最大变量；法国本土份额流失黄灯（[[entry-ev-profit-crisis]]）
+
+## 2026-12-12 更新：Douai 复产 + LFP 量产推进（晨报）
+
+- **Douai 电池车间火灾后补班复产**（12/2 起火口径延续）：周六补班恢复产能——供应链韧性事件收尾（杜埃 = ElectriCity 核心）
+- **LFP 推进**：**Megane 改款 67kWh LFP / 500km WLTP 开售**、**Twingo E-Tech 开始交付**——LFP 从预案进入量产交付（[[twingo-e-tech]]、[[entry-ev-profit-crisis]]）
+- **隐患量化**：模拟测算 R4/R5/Twingo **超 30% 产量 2028 年起或失法国补贴资格**——「政策风险暴露期」判断（12/11 已录）再添数据点（[[eu-industrial-accelerator-act]]）
+- 判断：LFP 降本路线推进 vs 原产地规则收紧同框——雷诺的夹缝生存进入「量产动作+政策博弈」双线期

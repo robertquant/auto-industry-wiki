@@ -1,11 +1,18 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-09
+updated: 2026-12-12
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+## 2026-12-12 更新：Robotaxi 撤安全员冲刺 + AI5 量产节奏 + FSD 新版本（AI日报）
+
+- **Robotaxi 冲刺「去安全员」**：马斯克 12/9 xAI 黑客马拉松称奥斯汀**三周内（约 12/31）撤安全员**——对照 Waymo 同日官宣圣安东尼奥无安全员（[[waymo]]），无安全员城市数成为 2027 美国 L4 竞赛的记账单位（[[waymo-vs-tesla-robotaxi-2026]]）
+- **FSD 新版本 2026 年 1-2 月部署**：规模提升一个数量级、加入大量推理与强化学习；v14.2.1 已推送「自动驾驶发短信」（实测 7 分钟无干预）
+- **AI 5 芯片**：三星 + 台积电共产，较 AI4 提升约 **50 倍**（速度 40 倍/算力 8 倍/内存 9 倍/能效 3 倍）；**2026 少量上车、2027 大规模量产**（与 12/4 股东大会「AI5 延期至 2027Q2」口径对齐）；**AI6 排 2028 年中**；马斯克暗示自建晶圆厂（年产能几百 GW 级）
+- 判断：特斯拉 AI5 是 2027 年的事——**2026 国产端到端必须把数据闭环优势兑现成体验差**，否则明年 1-2 月 FSD 新版本就是结算时刻（[[tesla-fsd-china]]）
+
 ## 2026-12-08 更新：上海工厂第 500 万辆下线（AI日报）
 - **上海工厂第 500 万辆下线**（12/7 央视）：本土化率 **98%**、占全球交付近半——承接 12/5「上海冲刺 500 万」口径兑现
 - 判断：上海 = 全球交付半壁江山 + 出口基地（11/24 已录）双角色；本土化率 98% 是关税时代「中国造、全球卖」的最硬账本（[[chinese-oem-export]] 语境）

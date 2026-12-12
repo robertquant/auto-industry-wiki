@@ -1,13 +1,19 @@
 ---
 title: 华为汽车生态 (Huawei Auto)
 created: 2026-09-09
-updated: 2026-12-05
+updated: 2026-12-12
 type: entity
 tags: [tier1, adas, cockpit, ai, ecosystem, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 华为汽车生态 (Huawei Auto)
+
+## 2026-12-12 更新：玛莎拉蒂四方合作——承接欧洲豪华品牌智能化内核（AI日报/晚报）
+
+- **玛莎拉蒂 × 江淮 × 鸿蒙智行 × 引望四方签约**（12/10 品牌日）：鸿蒙智行输出软件/智驾/零售、[[yinwang]] 供智能部件、江淮整车开发制造、玛莎拉蒂主导设计调校；中国市场车型挂 [[zunjie]] 品牌（[[maserati]]）
+- 意义：华为智能生态从「零部件/智选车模式」首次升级为**承接欧洲豪华品牌智能化全部内核**——「反向定义」欧洲豪华品牌，[[china-tech-reverse-export]] 的量级跃迁
+- 判断：华为对外承接的记分牌变成「品牌承接数」（对照美国 Robotaxi 的「无安全员城市数」、中国车企的「预售价+标配清单」）；风险是尊界品牌稀释与豪华定价权归属（[[zunjie-brake-pedal-controversy]] 质量叙事语境）
 
 ## 2026-12-05 更新：HIMA 电池双供扩容——新增中创新航+国轩（晚报）
 - **华为 HIMA（鸿蒙智行）新增中创新航与国轩高科为电池供应商**——「去宁德化」三线策略的华为侧样本（对照 [[li-auto]]、[[xiaomi-auto]]）；高端核心车型宁德仍为首选（晚报口径通用判断）

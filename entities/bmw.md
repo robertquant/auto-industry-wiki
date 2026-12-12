@@ -1,7 +1,7 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-12-09
+updated: 2026-12-12
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -252,3 +252,10 @@ Neue Klasse平台首款车型iX3市场反响超预期——订单逼近10万辆�
 ## 2026-12-09 更新：第六代电池网络双源确认——LG + 三星 SDI 入网（晨报）
 - **LG 新能源 + 三星 SDI 纳入第六代电池网络**，降低对华电池依赖（11/29 电池新增三星/LG 口径坐实，[[lg-energy-solution]]）；利润率指引下调至 -0.5%~+0.5%（5 个月内第二次，12/3 已录）；Q3 在华 8.68 万辆 -31%
 - 判断：「电池双源（韩）+ 智驾单源（Momenta）+ 座舱外购（DeepSeek/阿里）」= 宝马供应链政治化最优解——电动化买韩系、智能化买中国（[[china-tech-reverse-export]]、[[eu-cn-l3-divergence-2026]] 欧洲 语境）
+
+## 2026-12-12 更新：iX3 交付爬坡慢于预期 + Barclays 下调减持（晨报）
+
+- **iX3 国产版中高配交付排至春节后**——爬坡慢于预期（11/25 上市口径），需求热度与产能爬坡的节奏错位（[[bmw-i3-50]] 家族语境）
+- **11 月豪华榜**：特斯拉 57,062 > 小米 51,590 > 理想 44,050 > 宝马 32,775——豪华品牌榜单被新势力/特斯拉挤压（[[2026-11-china-sales-battle]]）
+- **Barclays 下调宝马至减持**：2026 EBIT 65 亿欧、利润率 5.2% vs 共识 7%——投行集体认「中国利润结构性下滑」（12/3 二度下调指引语境延续）；Barclays 同口径看好大众（[[volkswagen]]）、法拉利
+- 判断：Neue Klasse 放量（12/3 已录唯一反转变量）+ 交付爬坡慢 = 中国供给端兑现节奏决定 2026 利润中枢

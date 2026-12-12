@@ -1,13 +1,20 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-12
 type: entity
 tags: [oem-eu, strategy, ecosystem]
 sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
+
+## 2026-12-12 更新：增长战略——产能换技术、渠道换车型（晨报）
+
+- **玛莎拉蒂 × 鸿蒙智行/江淮/引望四方合作**（12/10 品牌日官宣）：中国市场车型挂尊界品牌（[[maserati]]、[[zunjie]]）——从「引进中国车」升级到「把品牌智能化内核外包给中国生态」（[[china-tech-reverse-export]]）
+- **欧宝 Eisenach 工厂向中国车企开放**（广汽四次考察）——产能层开放共享（12/10 已录语境坐实，[[gac]] 潜在受益方）
+- **萨拉戈萨零跑共线** + **2028 东风进雷恩**——产能网络与中国车企深度绑定
+- 判断：基本盘转向「产能换技术、渠道换车型」的资产重组阶段；与大众裁员（[[volkswagen]]）、奔驰保厂（[[mercedes-benz]]）为欧洲豪强三种路径
 
 ## 2026-12-08 更新：米拉菲奥里终止临时工聘用（晨报）
 - **意大利米拉菲奥里工厂终止临时工聘用**——欧洲产能收缩继续（承接欧洲份额 21.7%→15.3% 语境，[[eu-ev-market-2026]]）

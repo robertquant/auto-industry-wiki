@@ -2143,3 +2143,12 @@
 - 导航更新：index.md Last updated 2026-12-11；Total 433→**435**（concepts 210→212）；新增 2 条目；blurb 更新 5 条（byd/renault/jaguar-land-rover/lg-energy-solution/tesla-fsd-china）
 - 完整性校验：comm 输出为空 ✅（435 注册 = 435 文件，0 缺失）；今日新增/更新页 wikilink 无断链
 - 遗留：20:00 盖世晚报中断——未成稿未产出 daily-news/2026-12-11-gasgoo-evening.md，LG 素材已核实入库；明日 cron 重跑或手动补晚报
+
+## [2026-12-12] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；玛莎拉蒂×尊界四方合作 + Robotaxi无安全员竞赛 + 智驾收费官宣）
+- 新建 raw/articles/2026-12-12-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-12-gasgoo-evening.md）
+- 新建实体 2：**maserati**（玛莎拉蒂×江淮×鸿蒙智行×引望四方合作 12/10 品牌日官宣：挂尊界品牌、2028 首批、投资需求减 50%/成本降 20%、2028 新 Levante/2030 Quattroporte——华为智能生态首次「反向定义」欧洲豪华品牌）、**zhongchuangxin-hang**（中创新航 CALB：12/11 全球首家 310Wh/kg 航空级电池规模化量产（顶流圆柱/360Wh/kg/25C，配套小鹏汇天 X3-F/沃兰特 VE25-100）；理想连山代工+HIMA 双供+小米四供）
+- 更新实体页 15：waymo（圣安东尼奥无安全员+2025 全年 1400 万次（+3 倍）/月超 100 万/事故率低于人驾 10 倍+/9600 万英里/2026 进 20+ 新城市含东京伦敦）、tesla（奥斯汀约 12/31 撤安全员+FSD 新版本 2026 年 1-2 月部署（推理+RL）+v14.2.1 自动驾驶发短信+AI5 三星/台积电共产较 AI4 约 50 倍（2026 少量/2027 大规模/AI6 2028 年中）+暗示自建晶圆厂）、stellantis（增长战略定型：玛莎拉蒂四方+欧宝 Eisenach 开放（广汽四次考察）+萨拉戈萨零跑共线+2028 东风进雷恩）、zunjie（玛莎拉蒂合作车型挂尊界+尊界第三款车 2027）、zhiji-ls9（预售 33.98 万起/12/17 上市/L3 量产系统支持）、lynk-900l（12/12 正式上市：预售 30.98 万起对标理想 L9）、byd（第三代秦PLUS EV 12/16 定档）、chery（艾瑞泽7 月底 8.39 万起燃油/插混双线+QQ3 宁德版 6.09-8.29 万）、geely（加拿大首款车型+借雷诺渠道三国分销）、renault（Douai 补班复产+Megane 改款 67kWh LFP 开售/Twingo E-Tech 交付+R4/R5/Twingo 2028 起或失法国补贴）、bmw（iX3 交付排至春节后+Barclays 下调减持：EBIT 65 亿欧/利润率 5.2% vs 共识 7%）、porsche（Barclays 下调减持）、nio（订阅渗透率近 20%+ET5T 押注）、xiaopeng（官宣 2027Q2 图灵智驾订阅收费）、huawei-auto（四方合作=承接品牌智能化内核）
+- 更新概念页 4 + 对比页 2：adas-pricing-models-2026（小鹏官宣+蔚来渗透率 20%——收费潮官宣确认）、ads-insurance-2026（首批 8 家车企名单+北汽 L3/亦庄 L4 纳入+初期面向北京新购）、new-forces-landscape-2026（恒大汽车 12/14 取消上市地位——尾部出清）、china-tech-reverse-export（反向输出升级为承接品牌智能化内核）、waymo-vs-tesla-robotaxi-2026（无安全员竞赛：Waymo 数据武器 vs 特斯拉执行力赌注）、2026-11-china-sales-battle（11 月豪华榜：特斯拉 57,062>小米 51,590>理想 44,050>宝马 32,775+年底新车窗口）
+- 导航更新：index.md Last updated 2026-12-12；Total 435→**437**（entities 196→198、concepts 212/comparisons 16 不变）；新增 2 条目（maserati/zhongchuangxin-hang）；blurb 更新 21 条
+- 完整性校验：comm 输出为空 ✅（437 注册 = 437 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链（仅历史遗留锚点/别名链接 4 项：chinese-oem-export#反向技术输出、geely#银河、stepfun#与吉利深度绑定、zeekr-lynk-co-merger|领克，Obsidian 可解析）
+- 未建页（单次提及未达阈值/已覆盖）：恒大汽车退市（并入 new-forces-landscape-2026）、本田换帅四灶真人（日系管理层人事单次事件）、国轩合肥增资 62.81 亿（并入 gotion 语境待下轮）、西井科技上海港 42 台（港口自动驾驶单次事件）、奔驰世界模型智驾量产（并入 mercedes-benz 待下轮核实）、小鹏图灵 AI 共驾 OTA（12/12 ai-co-driving 已录语境）

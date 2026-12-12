@@ -1,13 +1,19 @@
 ---
 title: 领克900L
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-12
 type: entity
 tags: [vehicle, platform, ev-tech]
 sources: [daily-news/2026-12-10-gasgoo-evening.md, raw/articles/2026-12-10-daily-digest.md]
 ---
 
 # 领克900L
+
+## 2026-12-12 更新：正式上市（晚报）
+
+- **12/12 正式上市**（预售 30.98 万起）：大型插混 SUV、2.0T 插混 + 三排大空间、**对标理想 L9**（[[li-auto]]）——领克品牌向上重点投放
+- 顶配激光雷达 + 千里浩瀚 H5（[[qianli-tech]]）、综合续航 1505km——「超级电混+大七座」旗舰矩阵落地（[[geely]]）
+- 判断：与 12/15 问界新车、12/16 秦PLUS EV 同窗口上市——年底新车扎堆是 2027 价格体系第一轮锚定（[[2026-11-china-sales-battle]]）
 
 吉利领克旗舰大七座SUV，**2026-12-12 上市**，定位 30 万级——极氪×领克合并（[[zeekr-lynk-co-merger]]）后领克高端化的关键落点。
 
