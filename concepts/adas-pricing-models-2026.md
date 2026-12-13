@@ -1,10 +1,10 @@
 ---
 title: 智驾收费模式分歧（免费 vs 订阅 vs 买断）
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 type: concept
 tags: [adas, pricing, strategy, trend]
-sources: [raw/articles/2026-12-11-daily-digest.md]
+sources: [raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 智驾收费模式分歧（免费 vs 订阅 vs 买断）
@@ -48,3 +48,9 @@ sources: [raw/articles/2026-12-11-daily-digest.md]
 - [[tesla-fsd-china]] - FSD 入华定价（6.4 万买断）
 - [[data-loop]] - 数据飞轮
 - [[lidar-penetration]] - 激光雷达成本下降使硬件选装可行
+
+## 2026-12-13 更新：比亚迪官宣全系软件永久免费（晨报）
+
+- **天神之眼全系软件永久免费官宣**（回应收费传闻）：**419 万车主受益**、激光版选装 +1.2 万买断——免费派从表态（12/9 杜国忠）到政策落地（[[byd]]）
+- 对照：订阅派量化（蔚来渗透率近 20%、小鹏官宣 2027Q2，12/12 已录）vs 免费派存量（419 万+）——免费派用存量装机量直接封死订阅派的增量市场
+- 判断：免费政策的真正武器是存量数据飞轮（[[data-loop]]）：419 万账号 × 免费 OTA = 订阅派的潜在付费用户池被提前清零——收费模式在中国主流价格带的空间被显著压缩

@@ -1,8 +1,10 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-05-11
-updated: 2026-12-12
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+type: entity
+tags: [oem-cn, adas, vehicle]
+updated: 2026-12-13
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 小鹏汽车
@@ -319,3 +321,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **小鹏官宣 2027 年 Q2 开启图灵 AI 智驾订阅收费**（特斯拉/蔚来/宝马/华为引望之后）——订阅派阵营再添一员（[[adas-pricing-models-2026]]）
 - 同步：**图灵 AI 共驾首个功能本月 OTA**（VLA 自适应减速，12 月起 G9L/MONA L05 首发推送，拥堵制动介入 -95%/续航 +12.4%，[[ai-co-driving]]）——订阅收费前先用体验建立付费心智
 - 判断：订阅收费官宣 = 智驾从配置竞争转向商业模式竞争（与 [[nio]] 渗透率近 20%、[[byd]] 免费派对照）——11 月 60,041 量盘 + 图灵芯片外供（12/2 已录）后第三条变现线
+
+## 2026-12-13 补充：G7 上市——全系图灵 AI 智驾 + 800V/5C（晨报）
+
+- **G7 上市**：全系图灵 AI 智驾 + 800V/5C 超充——智驾 + 超充硬件的标配下沉（G 系走量补充，对照 G9L 2026-11 已录 [[xpeng-g9l]]）
+- 判断：G7 上市 + 本月 VLA 自适应减速 OTA（[[ai-co-driving]] 12/13 已录落地）同窗口 = 图灵智驾「标配化 + 功能落地」双推进——订阅收费（2027Q2 已录）前用标配扩大付费基数

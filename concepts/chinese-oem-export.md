@@ -1,13 +1,22 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-12-10
+updated: 2026-12-13
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
-# 中国车企出海 (Chinese OEM Export)
+# 
+
+## 2026-12-13 更新：出口首破千万辆——新能源占比首次过半（晚报里程碑）
+
+- **1-11 月出口 1030.3 万辆（+62.4%）首破千万辆**；**新能源出口 517.4 万辆、占比 50.2% 首次过半（+123%）**；11 月单月 103.2 万辆连续 6 个月破百万；全年预计超 1100 万辆（日经 12/5 预测 [[chinese-oem-export]] 语境兑现）
+- **出口结构从燃油切换至新能源坐实**——与「过去 12 个月纯电销量首超燃油」（[[ev-overtakes-ice-rolling-12m-2026]]）同框：中国制造侧「电主导增量」确认
+- **雷诺 × 吉利渠道协议**（12/10-11，待反垄断审批）细则：巴西分销领克/极氪、韩国分销吉利、阿根廷分销吉利新能源——「渠道复用 + 平台共享」成为中国车企出海第三路径（不做重资产建厂、租欧洲/南美存量渠道，比建厂更快兑现销量），比亚迪/奇瑞值得观察（[[renault]]、[[geely]]）
+- 判断：千万辆之后出口叙事进入「结构（新能源过半）+ 渠道（租网络）双升级」——本地化产能（[[export-tax-rebate-cut-2026]]、[[eu-hybrid-export-caps-2026]]）仍是合规主线
+
+中国车企出海 (Chinese OEM Export)
 
 ## 2026-12-05 补充：日经预测 2026 出口超 1100 万辆（晚报）
 - **日经援引分析：2026 年中国汽车出口预计突破 1100 万辆**（较 2025 年 +50% 以上）；**2027 年前后完善当地生产体系应对出口目的地监管加严**（[[eu-industrial-accelerator-act]]、[[north-america-ev-trade-barriers-2026]] 语境）

@@ -2152,3 +2152,14 @@
 - 导航更新：index.md Last updated 2026-12-12；Total 435→**437**（entities 196→198、concepts 212/comparisons 16 不变）；新增 2 条目（maserati/zhongchuangxin-hang）；blurb 更新 21 条
 - 完整性校验：comm 输出为空 ✅（437 注册 = 437 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链（仅历史遗留锚点/别名链接 4 项：chinese-oem-export#反向技术输出、geely#银河、stepfun#与吉利深度绑定、zeekr-lynk-co-merger|领克，Obsidian 可解析）
 - 未建页（单次提及未达阈值/已覆盖）：恒大汽车退市（并入 new-forces-landscape-2026）、本田换帅四灶真人（日系管理层人事单次事件）、国轩合肥增资 62.81 亿（并入 gotion 语境待下轮）、西井科技上海港 42 台（港口自动驾驶单次事件）、奔驰世界模型智驾量产（并入 mercedes-benz 待下轮核实）、小鹏图灵 AI 共驾 OTA（12/12 ai-co-driving 已录语境）
+
+## [2026-12-13] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；出口首破千万辆 + BBA智驾中国化交付期 + 长安×宁德换电集团级合作）
+- 新建 raw/articles/2026-12-13-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-13-gasgoo-evening.md）
+- 新建概念 1：**ev-overtakes-ice-rolling-12m-2026**（滚动12个月纯电销量首次超越燃油——行业里程碑，口径待核实[晨报行业信号]；与出口新能源占比首次过半同框=「电主导增量」双确认）
+- 更新实体页 16：byd（天神之眼全系软件永久免费官宣：419万车主/激光版+1.2万——免费派政策落地；钠电港口AGV青岛港投运）、nio（漠河闪充实测争议道歉——冬季补能舆论主战场；ET5T 12/19首发细节：加长/预计900V/NT3.0）、renault（×吉利新一轮协议细则：巴西分销领克极氪/韩国吉利/阿根廷吉利新能源待反垄断审批、巴西模式约3.5万辆跑通；CEO与法国政府「欧洲制造」公开交锋）、geely（雷诺渠道三国分销细则+银河E5登陆加拿大）、volkswagen（迈特威上市守盘+裁员约1.9万）、bmw（新世代iX3/i3沿用Momenta沈阳投产+裁员8000）、porsche（裁员3900口径）、mercedes-benz（CLA首搭Momenta车位到车位+年内9款新车）、audi（A6L e-tron乾崑智驾+TT电动复活~650km/2027投产）、volvo（9-11月-17%/纯电占比37%）、great-wall（超40亿海外税收补贴）、xiaopeng（G7上市全系图灵AI智驾+800V/5C）、li-auto（i6全国交付+MEGA右舵香港104.88万港币——纯电三连击）、changan（×宁德百万辆换电合作：启源Q05大单品/集团层面十年）、catl（×长安集团级换电）、huawei-auto（ADS5 OTA岚图系+年度OTA近200万台存量车+ADS累计183亿公里）、lantu（换帅：卢放辞任/蒋焘接任——规模利润平衡）、maserati（在华年销仅1374辆——超豪华沦为代工）
+- 更新概念页 5 + 对比页 1：chinese-oem-export（1-11月出口1030.3万辆首破千万/新能源占比50.2%首次过半/11月连续6个月破百万；雷诺×吉利渠道复用=出海第三路径）、adas-pricing-models-2026（比亚迪免费官宣——存量封死订阅派增量）、ai-co-driving（VLA自适应减速12月首批推送+出险率-13.93%）、sodium-ion-battery（港口AGV双场景）、nev-battery-swap（长安央企级绑定）、foreign-automakers-chinese-ad（BBA智驾中国化交付期——2027产品周期验收）、2026-11-china-sales-battle（12月首周渗透率74.6%——同比承压环比企稳、翘尾缺席预警）
+- 导航更新：index.md Last updated 2026-12-13；Total 437→**438**（concepts 212→213）；新增 1 条目；blurb 更新 25 条
+- 完整性校验：comm 输出为空 ✅（438 注册 = 438 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链
+- 顺带修复：xiaopeng frontmatter 补 type/tags（历史遗留缺失，12/13 顺手补齐）
+- 未建页（单次提及未达阈值/已覆盖）：采埃孚AI道路感知首搭神行者8（并入shenxingzhe-8语境待下轮核实）、中创新航航空电池（12/12已录）、一汽旗翼×宁德+竹蜻蜓低空供应链（央企单次供应链事件）、问界M6首月交付破2万（wenjie已录累计口径）、亚太股份摩洛哥工厂（供应链单次事件）、天机智能融资（资本单次事件）、碳酸锂企稳~86,000元/吨（12/11口径，研判#6素材未入库，下周重跑tracker）
+- 遗留：研判验证周回顾中断（memory_search 403），研判#9/#2/#4/#6 待写入 forecast-tracker，下周重跑

@@ -1,10 +1,10 @@
 ---
 title: 宝马 (BMW)
 created: 2026-09-09
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 宝马 (BMW)
@@ -259,3 +259,9 @@ Neue Klasse平台首款车型iX3市场反响超预期——订单逼近10万辆�
 - **11 月豪华榜**：特斯拉 57,062 > 小米 51,590 > 理想 44,050 > 宝马 32,775——豪华品牌榜单被新势力/特斯拉挤压（[[2026-11-china-sales-battle]]）
 - **Barclays 下调宝马至减持**：2026 EBIT 65 亿欧、利润率 5.2% vs 共识 7%——投行集体认「中国利润结构性下滑」（12/3 二度下调指引语境延续）；Barclays 同口径看好大众（[[volkswagen]]）、法拉利
 - 判断：Neue Klasse 放量（12/3 已录唯一反转变量）+ 交付爬坡慢 = 中国供给端兑现节奏决定 2026 利润中枢
+
+## 2026-12-13 补充：新世代 iX3/i3 沿用 Momenta 沈阳投产 + 裁员口径（晨报）
+
+- **新世代 iX3/i3 沿用 Momenta 方案、沈阳投产**——智驾中国化从「适配」进入「量产交付」（对照 12/12 已录 iX3 交付爬坡；[[momenta]]）
+- **2026 累计裁员约 8000 人**（德系三巨头约 5.8 万口径，[[volkswagen]]/[[porsche]] 对照）——成本收缩与中国利润下滑（12/12 Barclays 已录）同轨
+- 判断：BBA 智驾中国化进入交付期——2027 产品周期（Neue Klasse iX3/i3）验证本土化成败（[[foreign-automakers-chinese-ad]]）

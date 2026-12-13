@@ -1,10 +1,10 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-13
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 长城汽车 (Great Wall Motor)
@@ -104,3 +104,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 ## 2026-12-06 补充：魏牌 CEO 赵永坡疑似离职（晨报）
 - **魏牌 CEO 赵永坡疑似离职**——11 月魏牌 -30.9%（12/2 已录）失速后的组织震荡：半固态上车（11/30 已录）未能止跌，人事变动是第二落点（[[wey]]）
 - 判断：长城高端化（魏牌/坦克双失速）进入「销量-组织」负反馈——与 [[chery]] 高端线断崖（星途/智界）构成自主高端化困境对照（[[china-ev-warring-states]]）
+
+## 2026-12-13 补充：获超 40 亿元海外税收补贴（晨报）
+
+- **长城获超 40 亿元海外税收补贴**——为 60 万辆出海目标垫资（海外 1-11 月 61 万已达标、12/2 已录；补贴进入出口扩张资金池）（[[chinese-oem-export]]）
+- 判断：出海补贴入账 = 「出口换现金流」策略的政策侧确认——海外利润输血国内高端化（魏牌/坦克 12/2 已录失速）成为 2027 关键财务逻辑（[[new-forces-landscape-2026]]）

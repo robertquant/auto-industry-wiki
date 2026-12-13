@@ -1,10 +1,10 @@
 ---
 title: 钠离子电池 (Sodium-Ion Battery)
 created: 2026-06-30
-updated: 2026-06-30
+updated: 2026-12-13
 type: concept
 tags: [battery, sodium-ion, catl, byd, energy-storage, commercialization]
-sources: [memory/2026-06-30.md]
+sources: [memory/2026-06-30.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
 ## 概述
@@ -198,3 +198,8 @@ sources: [memory/2026-06-30.md]
 - 硬碳负极产能释放进度
 - 储能场景大规模验证结果
 - 欧美市场对钠电的态度
+
+## 2026-12-13 补充：港口 AGV 全球首台投运——「车辆 + 储能」双场景（晚报）
+
+- **比亚迪钠电全球首台港口 AGV 青岛港投运**（[[byd]]）：低温容量保持 + 高倍率间隙快充 + 长循环；**同款电池配套轨道吊储能**——钠电商业化场景从乘用车（长安启源 A06 已录）扩展到「港口车辆 + 储能」双场景
+- 判断：港口 AGV = 钠电「低温 + 高频间隙补能」场景最优解——把成本竞争力（2026-2027 与 LFP 持平，已录判断）用在循环/低温价值更高的专用车场景，避开乘用车价格正面战（[[global-battery-market-2026]]）

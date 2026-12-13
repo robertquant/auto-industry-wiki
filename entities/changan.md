@@ -1,10 +1,10 @@
 ---
 title: 长安汽车 (Changan)
 created: 2026-08-17
-updated: 2026-12-06
+updated: 2026-12-13
 type: entity
 tags: [oem-cn, ev-tech, vehicle]
-sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
 # 长安汽车 (Changan)
@@ -191,3 +191,8 @@ sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-
 ## 2026-12-06 补充：贺刚升任执行副总裁 + 11 月战报补（晨报）
 - **12/2 贺刚升任长安汽车执行副总裁**——央企人事调整与 L3 牌照推进（11/29 已录渝 AD0001Z）同期，智能化投入 225 亿+/7500 人（11/29 已录）的组织承接
 - **11 月 24.22 万（-14.4%）居五强最弱**，海外 9.34 万（+68.2%）唯一亮点（[[2026-11-china-sales-battle]]）——国内失速 vs 海外高增，与北汽/比亚迪结构对照（[[chinese-oem-export]]）
+
+## 2026-12-13 更新：×宁德时代百万辆换电战略合作——集团层面定调（晚报）
+
+- **长安 × 宁德时代百万辆换电战略合作**：聚焦**启源 Q05** 打造换电大单品、巧克力换电统一接口、覆盖整车开发 → 电池银行全链条、**升级至集团层面（合作十年）**——从车型合作升级为集团战略（对照 12/7 五菱合作 [[wuling]]、北控场景 [[catl]]：宁德换电朋友圈再扩容）
+- 判断：长安成为宁德换电「央企第一单」——与引望 × 宁德 99 秒换电（[[yinwang]]）同标准体系，换电从「网络 + 车型」进入「集团级战略绑定」阶段（[[nev-battery-swap]]）

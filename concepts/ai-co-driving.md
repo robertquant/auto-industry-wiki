@@ -1,10 +1,10 @@
 ---
 title: 图灵AI共驾（人驾智驾共驾模式）
 created: 2026-11-25
-updated: 2026-11-28
+updated: 2026-12-13
 type: concept
 tags: [adas, ai, trend, prediction]
-sources: [raw/articles/2026-11-25-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-11-28-daily-digest.md]
+sources: [raw/articles/2026-11-25-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-11-28-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 图灵AI共驾（人驾智驾共驾模式）
@@ -48,3 +48,9 @@ sources: [raw/articles/2026-11-25-daily-digest.md, daily-news/2026-11-25-gasgoo-
 - [[vla-mass-production]] - VLA 量产路线
 - [[world-model]] - 预测性动能回收的世界模型底座
 - [[xiaopeng-adas-roadmap]] - 小鹏智驾路线时间表
+
+## 2026-12-13 更新：VLA 自适应减速 12 月首批推送落地（AI日报）
+
+- **12 月首批 OTA 推送启动**（G9L、MONA L05 首发，11/25 已录节奏兑现）：拥堵路况续航 +12.4%、制动踏板介入 -95%、**98% 制动由能量回收完成**（[[xpeng-g9l]]、[[mona-l05]]）
+- **新数据点：二代 VLA 推送后品牌出险率 -13.93%**——共驾从「能耗标签」延伸到「安全标签」（保险理赔口径，[[ads-insurance-2026]] 语境：出险率第一次有价格意义）
+- 判断：VLA 变现通道从「智驾标签」转向「能耗 + 安全双标签」——订阅收费（2027Q2 已录）前的体验付费心智建设（[[adas-pricing-models-2026]]）

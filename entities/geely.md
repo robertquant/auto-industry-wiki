@@ -1,10 +1,10 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [oem-cn, strategy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
 # 吉利汽车 (Geely Auto)
@@ -333,3 +333,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **吉利发布加拿大市场首款车型**——北美渗透路径从墨西哥向加拿大延伸（[[chinese-oem-export]]）
 - **借雷诺渠道新增三国分销协议**（12/12 盖世）——南美渠道复制（[[renault]] 巴西合资 26.4%）继续扩容，海外渠道网络进一步拓展
 - 判断：北美（加拿大）+南美（雷诺渠道）双线——出口首破百万（12/2 已录 1,012,118）之后，出海竞争从「量」进入「渠道体系」维度；领克900L 同日上市（[[lynk-900l]]）为国内高端化另一脚
+
+## 2026-12-13 补充：雷诺协议细则 + 银河 E5 登陆加拿大（晨报/晚报）
+
+- **借雷诺渠道三国分销细则**（12/10-11 协议，待反垄断审批）：巴西分销领克/极氪、韩国分销吉利、阿根廷分销吉利新能源——12/12 已录「新增三国分销」落细（[[renault]]）
+- **银河 E5 登陆加拿大**——北美渗透继续推进（12/12 已录加拿大首款车型）
+- 判断：雷诺渠道 = 吉利在南美/韩国的「零自建」网络——出口首破百万（12/2 已录）后的渠道体系竞争（[[chinese-oem-export]]）：轻资产网络模式（三大出海模式已录）的教科书执行

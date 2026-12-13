@@ -1,10 +1,10 @@
 ---
 title: 外资车企拥抱中国智驾
 created: 2026-05-15
-updated: 2026-10-09
+updated: 2026-12-13
 type: concept
 tags: [strategy, partnership, technology, china]
-sources: [memory/2026-05-15.md, memory/2026-06-07.md, raw/articles/2026-10-07-daily-digest.md]
+sources: [memory/2026-05-15.md, memory/2026-06-07.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 外资车企拥抱中国智驾
@@ -75,3 +75,10 @@ sources: [memory/2026-05-15.md, memory/2026-06-07.md, raw/articles/2026-10-07-da
 - **承泰科技获德系豪华品牌毫米波雷达定点——本土首家**（盖世）：中国毫米波雷达供应商首次拿到德系豪车项目
 - 意义：中国智驾供应链从「方案层面被外资采购」（Momenta/华为）延伸到**传感器单品层面**——「外资拥抱中国智驾」走向零部件层（对照 [[liDAR-cost]] 降本逻辑）
 - 判断：与 [[momenta]] 进入标致/Jeep 全球流程同向，中国供应链渗透外资体系正从「智驾大脑」向下沉到「感知器官」
+
+## 2026-12-13 更新：BBA 智驾中国化进入交付期（晨报）
+
+- **奔驰**：新一代 CLA 首搭 Momenta 车位到车位、年内 9 款新车落地（[[mercedes-benz]]）
+- **宝马**：新世代 iX3/i3 沿用 Momenta 方案、沈阳投产（[[bmw]]）
+- **奥迪**：A6L e-tron 落地乾崑智驾（[[audi]]）——德系在华智驾栈「Momenta/华为乾崑双供应商」格局成形（[[momenta]]、[[huawei-ads]]）
+- 判断：从「方案签约」（10/07 已录外包定局）到「交付期」——2027 产品周期验证本土化成败：量级与毛利是验收线（[[chinese-oem-export]]、[[entry-ev-profit-crisis]]）

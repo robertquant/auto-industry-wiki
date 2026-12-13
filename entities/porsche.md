@@ -1,10 +1,10 @@
 ---
 title: 保时捷 (Porsche)
 created: 2026-10-12
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [oem-eu, vehicle, sales, strategy, export]
-sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, concepts/china-carbon-credit-export.md, raw/articles/2026-10-17-daily-digest.md]
+sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-evening.md, concepts/china-carbon-credit-export.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 保时捷 (Porsche)
@@ -57,3 +57,8 @@ sources: [raw/articles/2026-10-12-daily-digest.md, daily-news/2026-10-12-gasgoo-
 
 - **Barclays 下调保时捷至减持**——与宝马同批下调（宝马 2026 EBIT 65 亿欧/利润率 5.2% vs 共识 7%，[[bmw]]）；投行集体认欧洲豪华的中国利润结构性下滑
 - 判断：与 12/8 销售负责人离职（转型失速人事动荡）同框——收缩期（2035 战略，10/17 已录）的资本市场定价正式开始；Barclays 同口径看好法拉利、大众（[[volkswagen]]）
+
+## 2026-12-13 补充：裁员 3900 人累计口径（晨报）
+
+- **2026 累计裁员约 3900 人**（德系三巨头合计约 5.8 万：大众 1.9 万/宝马 8000/保时捷 3900）——与 2035「主动收缩」战略（10/17 已录 9000 人目标口径）的年度执行进度（[[volkswagen]]、[[bmw]]）
+- 判断：收缩战略年度执行量级确认——资本市场定价（12/12 Barclays 减持）与组织收缩同步

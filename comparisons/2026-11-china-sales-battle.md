@@ -1,10 +1,10 @@
 ---
 title: 2026年11月中国车企销量战报
 created: 2026-12-02
-updated: 2026-12-10
+updated: 2026-12-13
 type: comparison
 tags: [comparison, sales, oem-cn, trend]
-sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md, daily-news/2026-12-06-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, daily-news/2026-12-08-gasgoo-evening.md]
+sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-evening.md, daily-news/2026-12-06-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, daily-news/2026-12-08-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
 # 2026年11月中国车企销量战报
@@ -79,3 +79,8 @@ sources: [raw/articles/2026-12-02-daily-digest.md, daily-news/2026-12-02-gasgoo-
 ## 12/12 补充：11 月豪华榜 + 年底新车窗口（晨报）
 - **11 月豪华品牌销量榜**：特斯拉 57,062 > 小米 51,590 > 理想 44,050 > 宝马 32,775——「豪华」榜单由新势力/特斯拉占据前三，宝马掉至传统豪华第一（[[bmw]]、[[li-auto]]）
 - **年底新车窗口**：领克900L 12/12（[[lynk-900l]]）、问界新车 12/15、秦PLUS EV 12/16（[[byd]]）、奇瑞艾瑞泽7 月底——两周密集上市是 2027 价格体系第一轮锚定（[[chery]]）
+
+## 12/13 补充：12 月首周渗透率 74.6%——同比承压、环比企稳（晚报）
+- **乘联分会：12 月首周零售 23.3 万辆（同比 -9%、环比 +6%），新能源 17.4 万辆（+10%），渗透率 74.6%**——「同比承压、环比企稳」：存量置换撑盘、年底翘尾大概率缺席、警惕经销商压库
+- **出口首破千万辆同框**（1-11 月 1030.3 万、新能源占比 50.2% 首次过半）——内销同比承压 vs 出口结构过半：剪刀差叙事从 11 月（12/6 已录）延续到 12 月首周（[[chinese-oem-export]]）
+- 判断：12 月总量大概率低于 2025 同期——2026 年内销收缩定局，2027 价格体系（年底新车窗口 12/12 已录）在更小的国内市场里厮杀（[[2026-11-market-weak-start]]）

@@ -1,10 +1,10 @@
 ---
 title: 岚图 (Voyah)
 created: 2026-11-19
-updated: 2026-12-02
+updated: 2026-12-13
 type: entity
 tags: [oem-cn, vehicle, policy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 岚图 (Voyah)
@@ -44,3 +44,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily
 ## 2026-12-02 更新：11月交付 13,047 辆（晚报）
 - **11 月交付 13,047 辆；1-11 月累计交付同比 +5%**——泰山（[[lantu-taishan]]，12 月上旬上市）进入放量节奏（[[2026-11-china-sales-battle]]）
 - 判断：泰山 43.99 万旗舰上探 + 资质落地（11 月已录）后，岚图进入「港股资产叙事 + 40 万级冲高」双轨验证期
+
+## 2026-12-13 更新：换帅——卢放辞任、蒋焘接任（AI日报）
+
+- **卢放辞任董事长**（12/11 港交所公告、12/12 发酵）；**蒋焘接任**（前 COO/总经理、生产制造出身）——央企高端品牌掌舵人从「产品/营销型」向「制造/运营型」切换
+- 背景：泰山 12 月上旬上市冲 40 万级（ADS5 四激光 + 鸿蒙座舱 6，11/27 已录预售）——换帅节点与旗舰上市同窗口
+- 判断：从「以量为主」转向「规模利润平衡」——智能化依赖华为（[[huawei-auto]]）自研边际投入风险低，短期智驾研发降速风险可控；2027 看泰山放量与利润结构（[[2026-11-china-sales-battle]]）

@@ -1,10 +1,10 @@
 ---
 title: 玛莎拉蒂 (Maserati)
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [oem-eu, strategy, ecosystem]
-sources: [raw/articles/2026-12-12-daily-digest.md, daily-news/2026-12-12-gasgoo-evening.md]
+sources: [raw/articles/2026-12-12-daily-digest.md, daily-news/2026-12-12-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 玛莎拉蒂 (Maserati)
@@ -40,3 +40,8 @@ Stellantis 12/10 玛莎拉蒂品牌日官宣四方合作：**玛莎拉蒂 × 江
 - [[yinwang]] - 智能部件提供方
 - [[leapmotor]] - Stellantis 另一中国合作线对照
 - [[china-tech-reverse-export]] - 技术反向输出概念
+
+## 2026-12-13 补充：在华年销仅 1374 辆（晨报）
+
+- **玛莎拉蒂在华年销仅 1374 辆**——四方合作（12/12 已录）前夜的中国盘子量化：在华实际量级不足 1500 辆/年；新车贴尊界标销售 = 欧洲超豪华在华沦为「设计 + 底盘外包商」（[[zunjie]]）
+- 判断：1374 辆 vs 尊界渠道——量级之低使「品牌稀释」风险（12/12 已录）对称性反转：玛莎拉蒂在华已无可稀释，尊界渠道反而是唯一增量入口（[[china-tech-reverse-export]] 量级变化再验证）

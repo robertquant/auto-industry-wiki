@@ -1,10 +1,10 @@
 ---
 title: 奥迪 (Audi)
 created: 2026-10-23
-updated: 2026-12-10
+updated: 2026-12-13
 type: entity
 tags: [oem-eu, strategy, sales]
-sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 奥迪 (Audi)
@@ -84,3 +84,8 @@ sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-
 - **E7X 特别版全系标配 900V 平台**（盖世 11/13 披露）+ 主打智能化升级——奥迪在华「电动化 + 智能化」双线提速信号
 - **E7X 首发 Momenta R7 世界模型辅助驾驶**（晨报口径）——奥迪在华全面绑定中国智驾供应链；同日 [[wenjie-m8]]/[[aistaland]] GT7 打 L3 牌，德系豪华加入「L3 架构」卡位（[[l3-architecture-preemption-2026]]）
 - 判断：从「四环守燃油、字母标攻纯电」的切割，到「世界智驾」发布会——AUDI 品牌已被定义为中国市场专用智驾品牌；900V + Momenta = 大众集团在华智驾供应链选择从「自研为主」转向「中国方案优先」的又一落点
+
+## 2026-12-13 补充：A6L e-tron 落地乾崑智驾 + TT 电动复活（晨报）
+
+- **A6L e-tron 落地乾崑智驾**——一汽奥迪线首次接入华为乾崑（字母标 E7X 走 Momenta、四环 A6L 走乾崑：奥迪在华智驾双供应商格局成形）（[[huawei-ads]]、[[foreign-automakers-chinese-ad]]）
+- **TT 电动复活谍照**：约 650km 续航、2027 投产——经典燃油跑车序列电动化复活（对照 11/29 已录长春 PPE 产能利用率 <10%：跑车品类承接电动叙事）

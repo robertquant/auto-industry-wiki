@@ -1,10 +1,10 @@
 ---
 title: 华为汽车生态 (Huawei Auto)
 created: 2026-09-09
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [tier1, adas, cockpit, ai, ecosystem, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 华为汽车生态 (Huawei Auto)
@@ -167,3 +167,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 ## 2026-11-30 补充：OpenChassis——底盘接口标准化（AI日报）
 - **引望发布 OpenChassis**（乾崑 ADS + XMC 驾控融合原生架构）：与中汽学会/清华/同济共建底盘统一接口规范、面向车企/高校/标准组织开放（[[yinwang]]）——乾崑生态从智驾/座舱扩展到底盘层
 - 判断：华为「智驾（乾崑）+ 座舱（鸿蒙）+ 底盘（OpenChassis）+ 补能（换电协同）」四线生态闭环成形——2027 竞争从单点功能转向生态承载力（[[2026-guangzhou-auto-show]]）
+
+## 2026-12-13 补充：ADS 5 OTA 推进岚图系 + 存量车年度覆盖近 200 万台（AI日报）
+
+- **ADS 5 OTA 推进岚图系**（12/12 岚图知音 5.0.2 实测）：7 月首发问界/尊界/智界/启境后铺开（[[lantu]]）
+- **年度 OTA 覆盖近 200 万台存量车**、春节前三大版本；**ADS 累计里程 183 亿公里**——存量数据资产的量化口径
+- 判断：存量车免费跨代升级 = 不收订阅费、收生态费 + 数据费——对 FSD 订阅制（[[tesla-fsd-china]]）的中国式回应；智驾竞争从「新车上配置」延伸到「存量车持续升级」（[[adas-pricing-models-2026]]、[[ads-insurance-2026]] 算账阶段语境）

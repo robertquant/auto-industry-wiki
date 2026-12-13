@@ -1,10 +1,10 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-12
+updated: 2026-12-13
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
-sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
 ---
 
 # 蔚来 (NIO)
@@ -290,3 +290,9 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **截至 Q2 蔚来订阅渗透率接近 20%**；李斌称订阅是最公平的定价方式——订阅派（[[adas-pricing-models-2026]]）量化数据点落地
 - **港股涨超 8% 押注全新 ET5T**（12/19 NIO Day 发布）——主品牌不靠 ET5T/新 ES6 拉动则「乐道扛销量」结构性问题延续（11 月 34,323 垫底新势力，[[new-forces-landscape-2026]]）
 - 判断：订阅渗透率 20% = 智驾订阅商业模式在中国跑通的首个量化证据——与小鹏官宣 2027 Q2 订阅（[[xiaopeng]]）同框，「算账阶段」三线（保险/收费/FSD，[[tesla-fsd-china]]）共振
+
+## 2026-12-13 更新：漠河闪充实测争议道歉 + 全新 ET5T 首发细节（晨报）
+
+- **漠河闪充争议**：-20℃ 漠河闪充实测视频风波后蔚来道歉——冬季补能成为年末舆论主战场（对照 [[byd]] 漠河闪充站 12/8 已录节奏：实测数据营销进入「互相拆台」阶段）
+- **全新 ET5T 12/19 NIO Day 首发细节**：尺寸加长、预计 900V 平台（[[800v-platform]]）——NT3.0 切换继续（12/2 已录定档；12/12 已录港股涨超 8% 押注）
+- 判断：ET5T 是主品牌 2027 换新周期的第一发——NT3.0 全面切换后核心技术「电压代差」问题进入修复通道（[[new-forces-landscape-2026]]）
