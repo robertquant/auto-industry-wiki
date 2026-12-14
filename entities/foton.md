@@ -1,13 +1,18 @@
 ---
 title: 福田汽车 (Foton)
 created: 2026-10-09
-updated: 2026-12-05
+updated: 2026-12-14
 type: entity
 tags: [oem-cn, adas, strategy]
 sources: [raw/articles/2026-10-09-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-11-01-daily-digest.md]
 ---
 
 # 福田汽车 (Foton)
+
+## 2026-12-14 更新：印尼首个新能源重卡工厂投产（晚报）
+
+- **福田印尼首个新能源重卡工厂投产**（纬达贝工业园）——商用车出海从整车出口转向**产能本地化**（对照广汽巴基斯坦今日同框，[[gac]]）
+- 判断：印尼 = 镍矿/物流枢纽双定位（电池原料腹地 + 矿业运输刚需）——新能源重卡「跑到矿场门口」的出海逻辑：就地卖车 + 就地取材（[[chinese-oem-export]]、[[global-battery-market-2026]]）
 
 ## 2026-12-05 更新：×宁德时代合资电池租赁公司——商用车「车电分离」探路（晚报）
 - **福田公告拟与 [[catl]] 合资成立电池租赁公司**：注册资本 **2 亿元、双方各持股 50%**；开展新能源电池经营性租赁，聚焦新能源卡车电池租赁与场景运营——商用车「**车电分离**」的规模化探路（承接 11/29 商用车底盘换电互换标准 QC/T 1325-2026，[[nev-battery-swap]]）

@@ -1,11 +1,17 @@
 ---
 title: 固态电池技术路线
 created: 2026-05-03
-updated: 2026-12-02
+updated: 2026-12-14
 type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
+## 2026-12-14 更新：双里程碑——太蓝 GWh 产线投产 + 卫蓝 600Wh/kg 飞测（晚报）
+
+- **太蓝新能源潜江基地投产**（12/11）：**全球首条 GWh 级超高能量密度固态量产产线**（峰值 1.2GWh、年产超 1000 万支、300-650Wh/kg、动工到投产仅 10 个月），产能已被下游锁定，**主攻工业无人机/机器人**——「先机器人/飞行器、后汽车」产业化顺序（12/2 仲亮口径）的产线级实证（[[tailan-xinnengyuan]] 新建实体页）
+- **卫蓝新能源 600Wh/kg 固态电池完成飞测**（无人机续航翻倍）——高能量密度固态在飞行场景的技术可行性验证：与太蓝产线、中创新航航空级量产（310Wh/kg，12/11，[[zhongchuangxin-hang]]）构成低空经济三线卡位
+- 判断：2026 年底固态赛道「量产产线 + 场景实证」双线落地——产业化顺序共识（先无人机/机器人）开始被产线与订单坐实；车规上车仍是 2027+ 命题（[[l3-mass-production-2026]] 语境下电池先行的是非车场景）
+
 ## 2026-12-04 补充：超威动力立项全固态——竞赛蔓延至二线电池厂（晚报）
 - **超威动力布局全固态锂离子电池研发项目**——固态产业化竞赛从头部（[[catl]]/[[svolt]]/[[guangwan-jiyan]]）蔓延至二线电池厂
 - 判断：二线厂以固态立项寻求差异化卡位，但「2026=技术验证年」共识（12/2 已录）下多数项目停留在实验室口径——警惕发布/量产口径泡沫，产业化节奏判断不变

@@ -1,7 +1,7 @@
 ---
 title: 新势力格局质变
 created: 2026-05-25
-updated: 2026-12-12
+updated: 2026-12-14
 type: concept
 tags: [sales, market-share, strategy, china, ev]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-25.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -60,6 +60,12 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-05-25.md, raw/art
 - [[nio]] - 换电模式代表，稳健增长
 - [[stellantis]] - 零跑技术输出合作伙伴
 - [[china-tech-reverse-export]] - 欧洲技术输出新模式
+
+## 2026-12-14 更新：恒大汽车正式退市——资本神话终局（晚报）
+
+- **恒大汽车（0708.HK）12/14 9 时正式退出港股市场**（承接 12/12 取消上市地位口径落地）：市值曾超 **6000 亿港元**、**七年交付不足 1500 辆**、截至 2026/6 底**总资产仅 1.82 亿元、负债 327.22 亿元**——资产/负债极端倒挂（[[evergrande-auto]] 新建实体页）
+- 退出制造、转向**电池 + NEVS 轻资产**；与 [[faraday-future]]（纳斯达克退市通知，12/4）构成**中美退市清算双样本**——新势力尾部出清进入「退市常态化」阶段
+- 判断：6000 亿市值 vs 1500 辆交付 = 「资本叙事 vs 工程验证」极端对照样本；清单式清算（停牌 21 个月 → 除牌）成为尾部车企的标准退场通道（[[china-ev-warring-states]]、[[leapmotor]] 头部盈利对照）
 
 ## 2026-09-28 更新：8月格局——「零跑独一档 + 密集混战区」
 

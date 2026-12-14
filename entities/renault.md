@@ -1,7 +1,7 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-13
+updated: 2026-12-14
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
@@ -521,3 +521,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **巴西模式已跑通**：EX5 EM-i 本地下线、EX2 本地投产、累计约 3.5 万辆——「吉利出平台、雷诺出渠道」南美样本从签约走向放量（[[geely]]）
 - **雷诺 CEO 与法国政府就「欧洲制造」正面交锋公开化**：产业政策 vs 成本竞争力（12/6 致函欧盟已录；今日口径升级为公开交锋）——政策博弈进入二阶段（[[eu-industrial-accelerator-act]]）
 - 判断：futuREady 最务实一步 = 把空置产能与渠道租给吉利——渠道复用 + 平台共享成为中国车企出海第三路径（[[chinese-oem-export]]）
+
+## 2026-12-14 更新：5 Turbo 3E 量产官宣 + R5 获英国年度电动车（晨报）
+
+- **雷诺官宣量产 5 Turbo 3E**（12/13）：性能图腾从概念走向量产——情怀 IP 电动化收尾动作（巴黎车展首秀后定档，[[2026-paris-auto-show]]）
+- **R5 E-Tech 获英国年度电动车**：平价纯电家族在欧洲最大单一市场的奖项背书（[[twingo-e-tech]] 登顶法国 10 月纯电榜同线）
+- 判断：R5/Twingo 平价矩阵（走量）+ R5 Turbo 3E 性能图腾（声量）双线叙事成型——「本土防守 + 平价电动进攻」路线进入销量与奖项双兑现阶段（[[entry-ev-profit-crisis]]）

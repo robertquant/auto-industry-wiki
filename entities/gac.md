@@ -1,7 +1,7 @@
 ---
 title: 广汽集团 (GAC)
 created: 2026-10-04
-updated: 2026-11-28
+updated: 2026-12-14
 type: entity
 tags: [oem-cn, sales, export, policy]
 sources: [raw/articles/2026-10-04-daily-digest.md, daily-news/2026-10-04-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md]
@@ -90,3 +90,8 @@ sources: [raw/articles/2026-10-04-daily-digest.md, daily-news/2026-10-04-gasgoo-
 - 昊铂埃安 BU 销量 +55.96%、预计全年零售破 40 万辆；埃安 C 端用户占比升至 81%——网约车依赖下降
 - **自主出口 22.31 万辆、同比 +122%**；首次披露品质验证累计投入超 240 亿元/1500 余项验证体系——出海叙事+品质叙事双补位（[[chinese-oem-export]]）
 - 同场：旗新动力×祺盛动力战略签约（11/26 已录）广州车展窗口对冲关税（[[faw]]）
+
+## 2026-12-14 更新：进军巴基斯坦——出海版图再落一子（晚报）
+
+- **广汽进军巴基斯坦**（合作伙伴 LMC）——继泰国（10 月已录）、中亚之后的新市场：南亚市场卡位（对照 [[japanese-india-strategy]] 日系重仓印度的对照面，中国系以出口+合作伙伴轻模式进入巴基斯坦）
+- 判断：巴基斯坦 = 低汽车保有量 + 中资基建渗透市场，与福田印尼工厂（今日同框，[[foton]]）构成「一带一路」商乘两线出海样本（[[chinese-oem-export]]）

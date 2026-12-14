@@ -1,7 +1,7 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-13
+updated: 2026-12-14
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
@@ -366,3 +366,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 - **新一代 CLA 首搭 Momenta 车位到车位**、年内 9 款新车落地——「由中国定义、为全球输出」（12/6 已录）的产品化兑现（[[momenta]]）
 - 判断：BBA 智驾中国化从「方案签约」进入「交付期」——2027 产品周期验证本土化成败（[[foreign-automakers-chinese-ad]]）；对照 12/9 已录海外 L3 收缩（美版 S 级砍 Drive Pilot）——奔驰双线：中国 Momenta 交付线 vs 海外合规收缩线（[[eu-cn-l3-divergence-2026]]）
+
+## 2026-12-14 补充：城市智驾本月落地德国（晨报）
+
+- **奔驰城市智驾（城市 NOA）本月落地德国**——欧洲品牌在本土市场推出城市级智驾功能（对照 12/9 已录美版 L3 收缩：城市 NOA 先行、脱手 L3 收缩）
+- 判断：德国城市 NOA 落地 = 奔驰「中国方案全球化输出」链路（[[momenta]] 共研 + 中国供应链）在欧洲本土的首个体验兑现——欧洲法规（[[tesla-tad-europe-2026]] 通道）下智驾体验追赶的补位动作（[[bba-ev-ranking-2026]]）

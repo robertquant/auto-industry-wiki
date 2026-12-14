@@ -2163,3 +2163,12 @@
 - 顺带修复：xiaopeng frontmatter 补 type/tags（历史遗留缺失，12/13 顺手补齐）
 - 未建页（单次提及未达阈值/已覆盖）：采埃孚AI道路感知首搭神行者8（并入shenxingzhe-8语境待下轮核实）、中创新航航空电池（12/12已录）、一汽旗翼×宁德+竹蜻蜓低空供应链（央企单次供应链事件）、问界M6首月交付破2万（wenjie已录累计口径）、亚太股份摩洛哥工厂（供应链单次事件）、天机智能融资（资本单次事件）、碳酸锂企稳~86,000元/吨（12/11口径，研判#6素材未入库，下周重跑tracker）
 - 遗留：研判验证周回顾中断（memory_search 403），研判#9/#2/#4/#6 待写入 forecast-tracker，下周重跑
+
+## [2026-12-14] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；恒大正式退市 + 太蓝GWh固态产线 + 美国232电池调查）
+- 新建 raw/articles/2026-12-14-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-14-gasgoo-evening.md）
+- 新建实体 2：**tailan-xinnengyuan**（太蓝新能源：12/11 潜江基地投产=全球首条 GWh 级固态电池量产产线，峰值 1.2GWh/年超 1000 万支、300-650Wh/kg、动工到投产 10 个月、产能被下游锁定、主攻无人机/机器人——「先机器人/飞行器、后汽车」产业化顺序的产线级实证）、**evergrande-auto**（恒大汽车 12/14 正式退市：市值曾超 6000 亿港元、7 年交付不足 1500 辆、总资产仅 1.82 亿/负债 327.22 亿；与 FF 构成中美退市清算双样本）
+- 更新实体页 14：tesla（Holiday Update 2026.44.25.5：FSD v15+Reality View 全系推送/安全关键场景×25、Grok 下放 Intel Atom 老款 3/Y）、renault（5 Turbo 3E 量产官宣 12/13+R5 获英国年度电动车）、volkswagen（11 月在华新能源 3.2 万创新高）、mercedes-benz（城市智驾本月落地德国）、wenjie（新 M7 12/15 发布：L3 全域冗余+乾崑 ADS5）、baic（极狐阿尔法S L3 试点 20 万公里/6967 单/163 天 0 违章 0 事故）、gac（进军巴基斯坦×LMC）、foton（印尼首个新能源重卡工厂投产/纬达贝）、gotion（62.81 亿增资扩产 20GWh/前三季净利 1.002 亿超上年全年）、sunwoda（×齐飞航空 eVTOL 航空电池包）、honda-china（四灶真人 2027/4/1 接任社长）、lantu（蒋焘一身四职+卢放升东风副总+上半年净亏 3.9 亿）、catl（储能 2030 年占全球销售额一半）、audi（E7X=奥迪品牌首张 L3 牌照确认，BBA 排位赛宝马奔驰落后）
+- 更新概念页 4：north-america-ev-trade-barriers-2026（商务部 12/12 约谈通用等美车企+《2026 联网汽车安全法案》2027 起 15 年禁令+游说方含通用/福特/Stellantis；美国 232 条款电池/储能国安调查 12/11——整车禁入立法+供应链加税双轨闭环）、solid-state-battery（太蓝 GWh 产线投产+卫蓝 600Wh/kg 飞测——产业化顺序坐实）、un-autonomous-driving-regulation-2026（联合国 ADS 法规 7 月发布、12 月起生效窗口——进入互认执行期）、new-forces-landscape-2026（恒大正式退市细节——尾部清算终局）
+- 导航更新：index.md Last updated 2026-12-14；Total 438→**440**（entities 198→200）；新增 2 条目（tailan-xinnengyuan 电池厂商/svolt 后、evergrande-auto 历史品牌与案例/delorean 后）；blurb 更新 18 条；顺手修复两处插入位置错误（tailan/evergrande 条目误落 Comparisons/主题知识库 标题处，已移至正确分类并恢复标题）
+- 完整性校验：comm 输出为空 ✅（440 注册 = 440 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链（遗留断链清单：'aryl''' 畸形链接 + 中文别名链接 18 项（舱驾融合/城市NOA/地平线等，Obsidian 无法解析）+ 未建概念 11 项（agxbot/ai-infra/battery-aftermarket-crisis/byd-findreams/end-to-end/eu-patent-litigation/ev-tech/mitsubishi/policy/VLA模型/vlamodel）——归入历史遗留 lint 清单待批量清理）
+- 未建页（单次提及未达阈值/已覆盖）：本田社长人事（并入 honda-china）、比亚迪 120km/h L3（12/3 已录 byd）、智驾险名单（12/12 已录 ads-insurance-2026）、北汽 L3 及示范区 L4 保障（并入 ads-insurance-2026 语境）、卫蓝（并入 solid-state-battery，历史已有 ET7 半固态记录）、一汽入股零跑传闻（时间线冲突，未报）

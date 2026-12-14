@@ -1,13 +1,18 @@
 ---
 title: 本田中国
 created: 2026-05-13
-updated: 2026-12-08
+updated: 2026-12-14
 type: entity
 tags: [honda, china, sales-crash, market-share, crisis]
 sources: [daily-news/2026-05-13-gasgoo-evening.md, memory/2026-06-26.md, daily-news/2026-11-10-gasgoo-evening.md]
 ---
 
 # 本田中国
+
+## 2026-12-14 更新：四灶真人 2027/4/1 接任本田社长（晚报）
+
+- **本田官宣四灶真人 2027/4/1 接任社长**（49 岁，现任首席转型官）——软件/AI 追赶压力背景下的年轻化换帅（[[ces-2026-sdv]] 语境）：转型官升任 CEO = 本田从「硬件制造」向「软件转型」的组织表态
+- 判断：本田在华产能收缩（12/8 已录 -90%）与全球软件化换帅同框——日系内部改革与市场撤退并行（[[japanese-automaker-crisis-2026]]、[[automotive-rd-speed]]）
 
 ## 2026-12-08 更新：较 2020 峰值降约 90%（晨报）
 - **日媒口径：本田在华产量较 2020 峰值（162.7 万）降约 90%**——年化不足 20 万辆量级，合资产能利用率跌至冰点，为四家日企最极端样本（[[japanese-sales-china-2026]]）

@@ -1,11 +1,17 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-12
+updated: 2026-12-14
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
+## 2026-12-14 更新：Holiday Update——FSD v15 全系推送 + Grok 下放老款（AI日报）
+
+- **2026.44.25.5 Holiday Update（12/10 推送）**：**FSD v15 + Reality View 全系推送**（全系 FSD 车型），官方口径「**安全关键场景能力 ×25**」——v15 取代 v14 成为版本主线（对照 12/12 已录「FSD 新版本 2026 年 1-2 月部署」：v15 为存量推送、大版本推理+RL 升级在下轮）
+- **Grok 下放 Intel Atom 老款 Model 3/Y**：老硬件不换件获得大模型——软件层存量激活策略与 FSD 蒸馏路线（[[adas-model-distillation]]）同构：不换件升级锁定存量车主生态
+- 判断：v15 圣诞大版本 = 存量体验升级 + 订阅转化抓手；中国市场 FSD 入华（[[tesla-fsd-china]]）后的版本节奏与订阅定价（[[adas-pricing-models-2026]]）成为对标锚点
+
 ## 2026-12-12 更新：Robotaxi 撤安全员冲刺 + AI5 量产节奏 + FSD 新版本（AI日报）
 
 - **Robotaxi 冲刺「去安全员」**：马斯克 12/9 xAI 黑客马拉松称奥斯汀**三周内（约 12/31）撤安全员**——对照 Waymo 同日官宣圣安东尼奥无安全员（[[waymo]]），无安全员城市数成为 2027 美国 L4 竞赛的记账单位（[[waymo-vs-tesla-robotaxi-2026]]）

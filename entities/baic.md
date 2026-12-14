@@ -1,7 +1,7 @@
 ---
 title: 北汽集团 (BAIC)
 created: 2026-10-23
-updated: 2026-12-10
+updated: 2026-12-14
 type: entity
 tags: [oem-cn, sales, strategy, policy]
 sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entities/baic-xingtan-5x.md, concepts/l3-mass-production-2026.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
@@ -59,3 +59,8 @@ sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entitie
 - **北汽新能源 11 月销售 46,512 辆（+44.9%、环比 +44.5%）创单月新高**；1-11 月累计 24.4 万（+39.9%）
 - 明细：**极狐 38,504**（阿尔法 T7 破 1 万、15-20 万级中大型纯电 SUV 销冠）、**享界 8,008**（G9 环比 +50%，[[xiangjie]]）
 - 判断：行业批发环比仅 +4% 背景下增量来自自身产品周期而非大盘（[[2026-11-market-weak-start]]）——极狐 + 享界双品牌放量 = 北汽新能源从「换电差异化」（11/14 已录）进入「产品周期红利」阶段
+
+## 2026-12-14 更新：极狐阿尔法 S L3 试点运营破 20 万公里（晚报）
+
+- **极狐阿尔法 S L3 试点运营里程破 20 万公里 / 6967 单**，**163 天 0 违章 0 事故**——首批 L3 附条件准入（10/31 已录）后的运营实绩披露，极狐成为北汽 L3 叙事的数据锚点（[[l3-mass-production-2026]]、[[ads-insurance-2026]] 首批 8 家车企名单语境）
+- 判断：0 违章 0 事故 + 20 万公里 = 「接管率之外的安全验证」口径——L3 竞争从准入牌照进入运营里程竞速（对照比亚迪 120km/h 批量实测今日同框，[[byd]]）

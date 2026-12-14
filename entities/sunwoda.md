@@ -1,13 +1,18 @@
 ---
 title: 欣旺达动力（Sunwoda）
 created: 2026-11-02
-updated: 2026-12-05
+updated: 2026-12-14
 type: entity
 tags: [battery, oem-cn, supply-chain]
 sources: [raw/articles/2026-11-02-daily-digest.md, daily-news/2026-11-02-gasgoo-evening.md, entities/li-auto-lianshan-battery.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
 ---
 
 # 欣旺达动力
+
+## 2026-12-14 更新：×齐飞航空联合开发 eVTOL 航空电池包（晚报）
+
+- **欣旺达 × 齐飞航空联合开发 eVTOL 航空电池包**——从消费/动力电池延伸至**低空经济**（对照 [[zhongchuangxin-hang]] 航空级电池 12/11 量产、[[catl]] 航空电池）——电池厂第二增长曲线集群成型（[[flying-car-race-2026]]、[[solid-state-battery]] 场景先行语境）
+- 判断：低空经济成电池厂标配第二曲线——中创新航（量产）、宁德（350Wh/kg）、欣旺达（eVTOL 开发）三线卡位；欣旺达以「代工产能 + 车企绑定」（理想/小米已录）叠加航空场景 = 产能复用 + 场景多元化
 
 ## 2026-12-05 更新：「去宁德化」三线策略核心标的——理想持股口径更新（晚报）
 - **理想出资 26.5 亿入股欣旺达，晚报口径持股 8.79%**（前录口径 11.17%/11.7%，两口径并存待核——可能为不同轮次/口径）——理想电池「**L8 换装欣旺达电芯、i6 选用中创新航**」（[[li-auto]]）：自研电芯标准+双代工产能落地为配置表事实

@@ -1,7 +1,7 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-13
+updated: 2026-12-14
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
@@ -240,3 +240,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 
 - **长安 × 宁德时代百万辆换电战略合作**：启源 Q05 换电大单品、巧克力统一接口、整车开发 → 电池银行全链条、合作十年——换电朋友圈从「单车型」（五菱 12/7 已录、北控 11/26 已录）升级到「集团级战略」（[[changan]]、[[nev-battery-swap]]）
 - 判断：宁德换电矩阵 = 2520 座网络（11/26）＋五菱国民车（A0 级）＋长安央企大单品（Q05）——第二个平台级业务（12/7 已录判断）再添央企背书（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-14 补充：储能 2030 目标全球销售额一半 + 美国 232 调查（晚报）
+
+- **宁德预计储能业务 2030 年占全球销售额一半**——储能从第二曲线升级为半壁江山战略（232 调查语境下「中国产全球约 80% 电池、60-90% 精炼材料」的产能事实背书）（[[north-america-ev-trade-barriers-2026]]）
+- 同框：美国启动 232 条款电池/储能国安调查（12/11 商务部长）——正负极/电解液/电芯/逆变器/BMS 全覆盖，或成加税依据——宁德储能叙事与美国贸易工具直接对冲（[[overseas-battery-plant-headwinds-2026]]）

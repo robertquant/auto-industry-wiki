@@ -1,7 +1,7 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-12-13
+updated: 2026-12-14
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
@@ -401,3 +401,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **全新迈特威上市**（燃油 MPV 守盘）——燃油基盘继续输血转型（对照 ID. 系列推进，[[id-era-5x]]）
 - **2026 累计裁员约 1.9 万人**（德系三巨头合计约 5.8 万：大众 1.9 万/宝马 8000/保时捷 3900）——与 12/8「2030 未来计划」遣散 1.5 万口径量级一致（[[bmw]]、[[porsche]]）
 - 判断：燃油守盘（迈特威）+ 裁员缩减（1.9 万）同框 = 大众「用燃油利润养转型、用裁员保现金」的双轨态（[[entry-ev-profit-crisis]]）
+
+## 2026-12-14 补充：11 月在华新能源 3.2 万辆创新高（晨报）
+
+- **大众 11 月在华新能源销量 3.2 万辆创单月新高**——在华新能源基盘持续爬坡（对照 12/7 已录「2026 在华超 20 款新能源 + 反攻元年」口径）
+- 判断：3.2 万辆/月量级仍是合资外资在华新能源第一梯队（对照 BBA，[[bba-ev-ranking-2026]]），但与自主头部单月 50 万（[[byd]]）不在同一数量级——大众在华新能源「走量验证」但「量级鸿沟」未弥合（[[id-era-5x]]、[[china-brand-market-share-2026]]）

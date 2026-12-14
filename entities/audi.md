@@ -1,7 +1,7 @@
 ---
 title: 奥迪 (Audi)
 created: 2026-10-23
-updated: 2026-12-13
+updated: 2026-12-14
 type: entity
 tags: [oem-eu, strategy, sales]
 sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-08-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-13-gasgoo-evening.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
@@ -89,3 +89,9 @@ sources: [raw/articles/2026-11-11-daily-digest.md, daily-news/2026-10-23-gasgoo-
 
 - **A6L e-tron 落地乾崑智驾**——一汽奥迪线首次接入华为乾崑（字母标 E7X 走 Momenta、四环 A6L 走乾崑：奥迪在华智驾双供应商格局成形）（[[huawei-ads]]、[[foreign-automakers-chinese-ad]]）
 - **TT 电动复活谍照**：约 650km 续航、2027 投产——经典燃油跑车序列电动化复活（对照 11/29 已录长春 PPE 产能利用率 <10%：跑车品类承接电动叙事）
+
+## 2026-12-14 补充：E7X 上海 L3 牌照确认——奥迪品牌首张 L3 牌照（晚报）
+
+- **上汽奥迪官宣 E7X 获上海 L3 公共道路测试牌照**：奥迪品牌**首张 L3 牌照**、Momenta L3 能力首发车型（12/8 已录获批口径，今日确认品牌首张属性）——德系第一家把 L3 重新摆上台面的品牌
+- **BBA 智驾排位赛**：奥迪（E7X L3 牌照 + 乾崑 A6L 双供应商，12/13 已录）暂时领先，**宝马、奔驰落后半个身位**（对照 [[bmw]] 沈阳 Momenta 交付线、[[mercedes-benz]] 德国城市 NOA 落地）
+- 判断：奥迪以「L3 牌照」定义智驾叙事节点，但牌照≠体验——2027 量产兑现才是 BBA 智驾中国化验收线（[[foreign-automakers-chinese-ad]]、[[l3-mass-production-2026]]）
