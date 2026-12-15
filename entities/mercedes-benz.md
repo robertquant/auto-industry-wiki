@@ -1,10 +1,10 @@
 ---
 title: 奔驰 (Mercedes-Benz)
 created: 2026-09-09
-updated: 2026-12-14
+updated: 2026-12-15
 type: entity
 tags: [oem-eu, ev-tech, adas, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, memory/2026-07-02.md, european-automakers/2026-06-movement.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 奔驰 (Mercedes-Benz)
@@ -371,3 +371,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 - **奔驰城市智驾（城市 NOA）本月落地德国**——欧洲品牌在本土市场推出城市级智驾功能（对照 12/9 已录美版 L3 收缩：城市 NOA 先行、脱手 L3 收缩）
 - 判断：德国城市 NOA 落地 = 奔驰「中国方案全球化输出」链路（[[momenta]] 共研 + 中国供应链）在欧洲本土的首个体验兑现——欧洲法规（[[tesla-tad-europe-2026]] 通道）下智驾体验追赶的补位动作（[[bba-ev-ranking-2026]]）
+
+## 2026-12-15 补充：利润率指引下调至 2-3% + CTO 表态跳过 L3 直奔 L4（晨报）
+
+- **奔驰下调利润率指引至 2-3%**（Q3 后再次下调）——豪华品牌利润率跌入大众化区间（对照 [[bmw]] 同期 EBIT 指引收缩，德系双雄同病）；**德国劳资协议获批高管降薪**——成本削减延伸到管理层
+- **CTO 表态：跳过 L3 直奔 L4**——与 12/9 已录美版 S 级砍 Drive Pilot（海外 L3 收缩）同向：奔驰放弃 L3（法规复杂、责任重、商业模式薄）直接押 L4（[[l4-global-race-2027]]）；而中国合资/智驾合作线（12/13-14 已录 Momenta、乾崑）仍以 L2+ 交付
+- 判断：利润率 2-3% + 跳过 L3 = 奔驰「技术路线（L4 长期）+ 财务（收缩）双保守」——与 [[stellantis]]/大众的「押 2027 反转」形成欧洲三巨头分化（[[mercedes-vs-stellantis-q3-2026]]、[[bba-ev-ranking-2026]]）

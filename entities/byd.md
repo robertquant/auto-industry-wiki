@@ -1,10 +1,10 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-13
+updated: 2026-12-15
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
@@ -408,3 +408,8 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 - **天神之眼智驾全系软件永久免费**（回应收费传闻）：**419 万车主受益**、激光版选装 +1.2 万买断——免费派立场从表态（12/9 杜国忠）升级为政策（[[adas-pricing-models-2026]]）：用存量装机量养数据飞轮、直接向订阅派开战
 - **钠电全球首台港口 AGV 青岛港投运**：低温容量保持 + 高倍率间隙快充 + 长循环；同款电池配套轨道吊储能——钠电「车辆 + 储能」双场景落地（[[sodium-ion-battery]]）
 - 判断：免费政策 = 419 万存量账号锁死智驾入口（订阅派无存量优势）；钠电 AGV = 三电成本第二支线（[[global-battery-market-2026]] 语境）
+
+## 2026-12-15 补充：第三代秦PLUS EV 明日上市——刀片 + 后驱 505km（晨报）
+
+- **第三代秦PLUS EV 12/16 上市**（12/12 定档兑现）：**刀片电池（[[gen-2-blade-battery]] 语境）+ 后驱 + CLTC 505km**——应对秦系 -57.7% 的换代压力（11 月插混已换代，[[byd-qin-plus-dmi]]）；10 万级纯电价格锚（[[2026-11-china-sales-battle]]）
+- 判断：后驱 + 505km 在三代秦 PLUS 上落地 = 比亚迪把「后驱纯电」标准下放到 10 万级——动力平台代差压缩到入门盘（[[global-battery-market-2026]] 语境）；年底换代窗口（新唐/秦 PLUS 双线）定调 2027 价格体系

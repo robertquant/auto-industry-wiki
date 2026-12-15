@@ -1,10 +1,10 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-12-14
+updated: 2026-12-15
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 大众汽车 (Volkswagen)
@@ -406,3 +406,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 - **大众 11 月在华新能源销量 3.2 万辆创单月新高**——在华新能源基盘持续爬坡（对照 12/7 已录「2026 在华超 20 款新能源 + 反攻元年」口径）
 - 判断：3.2 万辆/月量级仍是合资外资在华新能源第一梯队（对照 BBA，[[bba-ev-ranking-2026]]），但与自主头部单月 50 万（[[byd]]）不在同一数量级——大众在华新能源「走量验证」但「量级鸿沟」未弥合（[[id-era-5x]]、[[china-brand-market-share-2026]]）
+
+## 2026-12-15 补充：Q3 亏 58.6 亿欧 + Cariad 再裁 1600 人 + 印度关税案败诉（晨报/晚报）
+
+- **大众 Q3 亏损 58.6 亿欧**（对照 11/12 已录经营亏损口径量级）——集团层面季度亏损常态化；**Cariad 年底再裁 1600 人（30%）**——软件部门裁员延续（ID. 系列软件化语境），与整车裁员 1.9 万（12/13 已录）构成「整车 + 软件」双线收缩
+- **大众印度关税案败诉，面临创纪录 12 亿美元追缴**——印度准入争议（高关税争议案）的终局风险：大众在印度市场（对照斯柯达东欧/印度策略）的合规成本暴增
+- 判断：Q3 亏损 + Cariad 裁员 + 印度追缴 = 大众「成本重构（德国）+ 合规风险（新兴市场）」双线承压；在华 CEA 架构合作（12/10 已录 [[xiaopeng]] 合作）是唯一的增长叙事（[[entry-ev-profit-crisis]]、[[eu-cn-l3-divergence-2026]]）

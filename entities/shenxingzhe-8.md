@@ -1,10 +1,10 @@
 ---
 title: 神行者8 (Shenxingzhe 8)
 created: 2026-09-28
-updated: 2026-10-23
+updated: 2026-12-15
 type: entity
 tags: [vehicle, oem-cn, adas, ev-tech]
-sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-09-28.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-10-19-daily-digest.md]
+sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-09-28.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 神行者8
@@ -46,3 +46,8 @@ sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-09-28.md, raw/art
 - **限时权益价 28.99 万元起**（较 9/3 上市价 30.99 万起下探 2 万）——上市 6 周即变相降价，豪华增程 SUV 价格战传导（对照 [[li-auto]] L9、[[wenjie]] M9 市场）
 - **三电细节首次完整披露**：CLTC 纯电续航 310km；**宁德时代 60.3kWh 骁遥增混全地形专用电池**（[[catl]] 增混专用产品线）；**800V + 6C 超充**（20%-80% 约 12 分钟）；华为乾崑 ADS
 - 判断：神行者 8 的「28.99 万 + 800V + 6C + 乾崑 ADS」= 奇瑞×捷豹路虎用中国三电全家桶打 30 万级，权益价下探反映增程赛道价格锚整体下移（[[range-extender-trend]]）
+
+## 2026-12-15 补充：采埃孚 AI 道路感知量产落地（晚报）
+
+- **采埃孚AI 道路感知方案（采埃孚，[[tier1-mna-consolidation-2026]] 语境）量产落地神行者 8**——12/13 晚报「待核实」口径确认：Tier1 的 AI 感知算法进入量产车（神行者 8 = [[chery]] × [[jaguar-land-rover]] × 华为乾崑三方合作车型，9/3 上市已录）；采埃孚此前为底盘 Tier1，AI 感知是 Tier1「算法上探」样本（[[tier1-mna-consolidation-2026]]）
+- 判断：采埃孚 AI 道路感知上车 = 「硬件 Tier1 做算法」的案例——与华为乾崑（整车厂绑定）形成 AI 感知供给双轨；神行者 8 成为「智驾方案多供应商共存」的实车样本（[[adas-self-develop]]）

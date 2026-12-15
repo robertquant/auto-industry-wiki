@@ -1,10 +1,10 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-12
+updated: 2026-12-15
 type: entity
 tags: [oem-eu, strategy, ecosystem]
-sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
@@ -184,3 +184,9 @@ sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-n
 ## 2026-12-06 补充：欧洲份额 21.7%→15.3%——最大输家（晨报）
 - **Dataforce 口径：Stellantis 欧洲市场份额从 21.7% 降至 15.3%**，同期雷诺升至 9.5%、中国品牌合计 9.6%（前 8 月 72.5 万辆，[[eu-ev-market-2026]]）——双面夹击：中国军团蚕食（[[chinese-oem-export]]）与雷诺平价本土派（[[renault]]）同抢基本盘
 - 判断：零跑合作（[[leapmotor-stellantis]]）的「止血逻辑」坐实——让中国性价比车型在自己的体系内消化替代，是份额保卫的最后抓手（[[leapmotor]]）
+
+## 2026-12-15 补充：大股东背书 Filosa + 2027 起欧系切换 LFP（晨报）
+
+- **Stellantis 大股东（Exor 阿涅利家族）公开支持 CEO Filosa**，押注 **2027 年现金流转正**——新 CEO 的「止血叙事」获得资本背书，但与 12/11 已录欧洲份额 15.3%（Dataforce）的持续下滑形成时间赛跑（[[chinese-oem-export]] 蚕食语境）
+- **2027 年起欧系车型切换 LFP 电池**——11/3 已录「欧洲扩 LFP」的集团级确认：欧系入门电动车成本再战（[[ternary-vs-lfp-2026]]、[[catl]] 西班牙工厂绑定）
+- 判断：Filosa 路线 = 「2027 现金流转正（财务锚）+ LFP 降本（产品锚）」双锚——大股东背书换取 2027 前不再追加注资压力；与零跑合作（[[leapmotor-stellantis]]）同属「借中国供应链止血」逻辑（[[entry-ev-profit-crisis]]）

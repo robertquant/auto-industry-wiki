@@ -1,10 +1,10 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-14
+updated: 2026-12-15
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 ## 2026-12-08 更新：「Made in Europe」草案冲击 + R5 产量破 10 万（晨报）
 - **欧盟工业法案草案细则冲击**：2028 年起 **R4/R5/Twingo 三款小型 EV 超 30% 产量将失去补贴资格**——尽管均在欧洲生产，本地含量标准仍难达标；要求过渡期（[[eu-industrial-accelerator-act]]）——保护主义首次正面砸到欧洲本地工厂
@@ -527,3 +527,10 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **雷诺官宣量产 5 Turbo 3E**（12/13）：性能图腾从概念走向量产——情怀 IP 电动化收尾动作（巴黎车展首秀后定档，[[2026-paris-auto-show]]）
 - **R5 E-Tech 获英国年度电动车**：平价纯电家族在欧洲最大单一市场的奖项背书（[[twingo-e-tech]] 登顶法国 10 月纯电榜同线）
 - 判断：R5/Twingo 平价矩阵（走量）+ R5 Turbo 3E 性能图腾（声量）双线叙事成型——「本土防守 + 平价电动进攻」路线进入销量与奖项双兑现阶段（[[entry-ev-profit-crisis]]）
+
+## 2026-12-15 补充：Made in Europe 弹性请求 + R5 产量破 10 万辆 + 单踏板（晨报/晚报）
+
+- **雷诺向欧盟请求「Made in Europe」规则弹性**：2028 年起 R4/R5/Twingo 若超 30% 产量（定稿口径）在法国外生产，恐失补贴资格——继 12/6 致函欧盟、12/13 公开交锋后，政策博弈进入「规则弹性谈判」阶段（[[eu-industrial-accelerator-act]]、[[eu-hybrid-export-caps-2026]]）
+- **R5 产量突破 10 万辆**——平价纯电主力兑现走量；**2027 年 1 月起 R5 新增单踏板模式**——功能迭代补体验短板（对标 [[byd]] 单踏板语境）
+- 同框：12/15 晚报——雷诺韩国承接吉利销售网络（12/13 已录三国分销细则的「韩国段」落地，[[geely]]）
+- 判断：R5 产量破 10 万 = 雷诺「本土防守 + 平价电动进攻」（12/14 已录）的进攻侧兑现；但 Made in Europe 弹性诉求显示其「成本竞争力 vs 补贴资格」的结构性矛盾未解——2028 R4/R5/Twingo 产量分布将成政策博弈焦点（[[entry-ev-profit-crisis]]）

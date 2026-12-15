@@ -1,10 +1,10 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-12-13
+updated: 2026-12-15
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 长城汽车 (Great Wall Motor)
@@ -109,3 +109,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 
 - **长城获超 40 亿元海外税收补贴**——为 60 万辆出海目标垫资（海外 1-11 月 61 万已达标、12/2 已录；补贴进入出口扩张资金池）（[[chinese-oem-export]]）
 - 判断：出海补贴入账 = 「出口换现金流」策略的政策侧确认——海外利润输血国内高端化（魏牌/坦克 12/2 已录失速）成为 2027 关键财务逻辑（[[new-forces-landscape-2026]]）
+
+## 2026-12-15 补充：海外累计突破 60 万台（晚报）
+
+- **长城海外累计销量突破 60 万台**——12/13 已录「超 40 亿海外税收补贴 + 1-11 月海外 61 万已达标」的累计口径落地；「出口换现金流」策略（12/13 已录判断）的销量侧兑现（[[chinese-oem-export]]）
+- 判断：海外 60 万台 + 补贴入账 = 长城内销承压（魏牌/坦克 12/2 已录失速）下的财务缓冲——2027 关键财务逻辑仍是海外利润输血国内高端化（[[new-forces-landscape-2026]]）

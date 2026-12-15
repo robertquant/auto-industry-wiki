@@ -1,10 +1,10 @@
 ---
 title: 沃尔沃汽车 (Volvo Cars)
 created: 2026-09-16
-updated: 2026-12-13
+updated: 2026-12-15
 type: entity
 tags: [oem-eu, strategy, sales, export]
-sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 沃尔沃汽车 (Volvo Cars)
@@ -131,3 +131,9 @@ sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-10-01-daily
 
 - **9-11 月全球销量 -17%**；**纯电占比升至 37%**——「西方研发+中国销售」模式（10/29 CEO 判词）报表侧持续恶化（[[geely]] 体系整合语境）
 - 判断：量跌质升——转型结构在收缩总量里继续抬升，2027 看 EX 系列（EX60/EX90）能否止跌（[[china-tech-reverse-export]]）
+
+## 2026-12-15 补充：CEO 称处境严峻继续裁员 + 股价历史低点（晨报）
+
+- **沃尔沃 CEO 称处境严峻、继续裁员**（晨报口径，未具名）；**股价 12/11 盘中 -14% 创历史低点**（单日跌幅为历史级）——9-11 月全球销量 -17%（12/13 已录）后资本市场情绪集中释放
+- **CEO 路线终局**：10/29「西方研发+中国销售」判词（已录）——报表侧恶化（Q3 营业亏损 55.9 亿 SEK）+ 股价历史低点 = 沃尔沃独立叙事濒临失效，吉利系整合（[[geely]] × [[zeekr-lynk-co-merger]]）进入倒计时（[[polestar-us-ban-2026]] 同源压力）
+- 判断：沃尔沃是欧洲传统豪华在「中国失量、欧洲失价」双重挤压下的极端样本——裁员续命 vs 体系整合，2027 看 [[geely]] 集团动作而非沃尔沃自身（[[china-tech-reverse-export]]）

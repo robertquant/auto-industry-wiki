@@ -1,11 +1,16 @@
 ---
 title: 固态电池技术路线
 created: 2026-05-03
-updated: 2026-12-14
+updated: 2026-12-15
 type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
+## 2026-12-15 补充：中科源本——国内首条车载硫化物全固态产线投产（晚报）
+
+- **中科源本国内首条车载硫化物全固态产线投产**——硫化物路线（[[solid-state-battery]] 三大路线之一：硫化物/氧化物/聚合物）首次有产线级落地；行业口径 **2027 固态装机或达 2.3GWh**
+- 判断：继太蓝氧化物产线（12/14 已录）后硫化物路线补位——固态产业化从「单点样板」进入「多路线产线并存」阶段；2.3GWh 量级仅相当于头部电池厂单月出货的零头，2027 仍是边缘渗透而非主流替代（[[catl]]、[[svolt]] 口径互证）
+
 ## 2026-12-14 更新：双里程碑——太蓝 GWh 产线投产 + 卫蓝 600Wh/kg 飞测（晚报）
 
 - **太蓝新能源潜江基地投产**（12/11）：**全球首条 GWh 级超高能量密度固态量产产线**（峰值 1.2GWh、年产超 1000 万支、300-650Wh/kg、动工到投产仅 10 个月），产能已被下游锁定，**主攻工业无人机/机器人**——「先机器人/飞行器、后汽车」产业化顺序（12/2 仲亮口径）的产线级实证（[[tailan-xinnengyuan]] 新建实体页）

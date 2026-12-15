@@ -1,10 +1,10 @@
 ---
 title: 十五五规划 (2026-2030) 智能网联新能源汽车产业规划
 created: 2026-09-16
-updated: 2026-10-22
+updated: 2026-12-15
 type: concept
 tags: [policy, trend, adas, strategy]
-sources: [daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, memory/2026-09-29.md, raw/articles/2026-10-22-daily-digest.md]
+sources: [daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, memory/2026-09-29.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 十五五规划 (2026-2030) 智能网联新能源汽车产业规划
@@ -43,6 +43,14 @@ sources: [daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-
 - 新能源汽车下乡行动
 - 氢燃料电池商用车示范行动
 - 自动驾驶规模应用行动
+
+## 2026-12-15 补充：自动驾驶量化目标细化（人民日报 12/12）
+
+人民日报披露「十五五」智驾渗透率量化目标（[[ads-light-standard-2026]] 语境）：
+
+- **2030 自动驾驶规模应用**；**L2 渗透率 95%+、L3 渗透率 35%+**；**2028 为 L4 规模化关键节点**
+- 基线对照：**2026 年前 7 月 L2 渗透率已达 72.34%**——到 2030 年 95%+ 意味着 L2 从「高阶配置」走向「全系标配」，增量空间主要在 10 万级以下入门盘（[[city-noa-penetration]]、[[lidar-penetration]]）
+- 判断：目标体系从「定性安全基准」（9/11 首次确立）细化出「渗透率+时间表」——给车企 2027-2028 产品周期（[[l3-mass-production-2026]]）提供确定性需求锚；L4 关键节点 2028 与行业「2028 规模化」共识（[[l4-global-race-2027]] 语境）对齐
 
 ## 政策亮点
 

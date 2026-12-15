@@ -1,10 +1,10 @@
 ---
 title: 岚图 (Voyah)
 created: 2026-11-19
-updated: 2026-12-14
+updated: 2026-12-15
 type: entity
 tags: [oem-cn, vehicle, policy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 岚图 (Voyah)
@@ -56,3 +56,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily
 - **蒋焘集董事长/党委书记/总经理/CEO 一身**（12/13 已录接任口径的职数确认）；**卢放升任东风集团副总**（而非离职）——央企体系内人事升迁逻辑
 - **2026 上半年净亏 3.9 亿元**承压——换帅节点与亏损数据同框：央企高端品牌「规模利润平衡」考核压力显性化（[[dongfeng]]、[[dealer-margin-crisis]]）
 - 判断：蒋焘（制造出身）一身四职 = 岚图阶段切换信号：从品牌扩张（卢放）到运营止血（蒋焘）；泰山放量（43.99 万起，12/8 已录）决定 2027 盈亏平衡节奏
+
+## 2026-12-15 补充：梦想家 9 右舵版香港上市——78-88 万港元（晚报）
+
+- **梦想家 9 右舵版香港上市（78-88 万港元）**——岚图旗舰在香港（右舵市场桥头堡）落地（对照 [[zeekr]]/[[li-auto]] 右舵出海 12/13 已录）——央企高端品牌出海「港版」定价（约 75-85 万人民币量级）高于内地
+- 判断：蒋焘接任（12/13-14 已录）后的第一个市场动作 = 出海找增量；右舵香港上市是东南亚/英联邦市场的「样板间」逻辑（[[chinese-oem-export]]）——泰山放量（43.99 万起，12/8 已录）+ 右舵出海决定 2027 盈亏平衡节奏（[[dongfeng]]）

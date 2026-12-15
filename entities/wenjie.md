@@ -1,11 +1,11 @@
 ---
 title: 问界 (AITO)
 created: 2026-05-03
-updated: 2026-12-14
+updated: 2026-12-15
 type: entity
 tags: [oem-cn, vehicle, adas, ecosystem]
 tags: [wenjie, aito, huawei, seres, china, ev, erev]
-sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-03.md, memory/2026-06-13.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md]
+sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-03.md, memory/2026-06-13.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
 contradictions: [seres]
 ---
 
@@ -152,3 +152,8 @@ contradictions: [seres]
 
 - **问界新 M7 12/15 发布**（12/1 官宣口径）：**L3 全域冗余架构 + 乾崑 ADS 5**——广州车展首秀（11/29 已录，预售 30.98 万起、整车一体 L3 架构）后的正式上市
 - 判断：新 M7 上市 = 华为系 L3 架构进入 30 万级走量阶段；M8（11/13 已录）＋M7 双车完成 30-40 万主力带覆盖（[[l3-architecture-preemption-2026]]），与问界品牌「L3 实车测试超 1100 万公里」存量验证（11/29 已录）同框（[[huawei-ads]]）
+
+## 2026-12-15 更新：新 M7 正式上市——896 线激光雷达 + 800V（汽车AI日报）
+
+- **问界新 M7 12/15 深圳上市**：乾崑 ADS5（[[huawei-ads]]）+ **896 线激光雷达** + 面向 L3 全域冗余架构 + **800V**（[[800v-platform]]）+ 三联屏，**预售 30.98 万起**——广州车展首秀（11/29 已录）后如期落地
+- 判断：新 M7 = 华为系「L3 架构 + 激光雷达」组合下探 30 万级的走量样本（[[l3-architecture-preemption-2026]]）；896 线激光雷达从 M9（6 激光雷达 896 线）向 M7 单激光扩散——激光雷达「减配不减技术代」路线（对照 [[lidar-penetration]] 中低端标配化并行存在）

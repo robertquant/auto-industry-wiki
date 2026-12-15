@@ -1,13 +1,19 @@
 ---
 title: 换电模式 (NEV Battery Swap)
 created: 2026-08-09
-updated: 2026-12-13
+updated: 2026-12-15
 type: concept
 tags: [ev-tech, battery-tech, trend, ecosystem]
-sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
+sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 换电模式 (NEV Battery Swap)
+
+## 2026-12-15 更新：北汽/东风/五菱接入宁德体系——换电联盟扩容到央企盘（晚报）
+
+- **北汽/东风/五菱接入宁德时代换电体系**；长安×宁德此前签约剑指百万台换电乘用车（12/13 已录）——宁德换电朋友圈从「产品合作」进入「集团级接入」：北汽（[[baic]] 央企）、东风（[[dongfeng]] 央企）、长安（[[changan]] 央企）三家央企 + 上汽通用五菱（合资盘）同框
+- **2027 被视作换电规模化拐点**——与宁德巧克力换电「2027 网络密度目标」（11/30 已录）互为印证；对照 [[geely-nio-swap-alliance]]（吉利×蔚来，车企自建）：宁德「电池厂+央企联盟」与车企「自建联盟」双轨格局定型（[[catl]]）
+- 判断：央企集体接入宁德 = 换电标准之争从「两派并存」走向「宁德系主导」——央企图自身销量、宁德图网络边际成本摊薄；2027 拐点兑现与否取决于网络利用率而非装机口号
 
 ## 2026-12-05 更新：商用车「车电分离」——福田×宁德电池租赁合资（晚报）
 - **福田×宁德合资电池租赁公司**（注册资本 2 亿、各持 50%）：新能源卡车电池经营性租赁与场景运营——商用车「车电分离」从标准（11/29 底盘换电互换标准 QC/T 1325-2026）进商业模式（[[foton]]、[[catl]]）

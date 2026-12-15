@@ -1,13 +1,19 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-12-13
+updated: 2026-12-15
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 
+
+## 2026-12-15 补充：自主五强内销全线下滑——出口成为唯一增量（晨报）
+
+- **11 月自主五强（比亚迪/吉利/奇瑞/长安/长城）内销全线下滑，出口撑盘**——内需连续 8 个月降幅超 20%（晚报口径）下，头部自主的增量几乎全部来自海外（[[2026-11-china-sales-battle]] 语境）
+- 同框：**长城海外累计突破 60 万台**（[[great-wall]]，12/13 已录海外税收补贴垫资逻辑兑现）；吉利银河 E5 2027 初进加拿大（[[geely]]）
+- 判断：出口从「战略选项」变成「利润与产量基座」——千万辆时代（12/13 已录）后，出海对头部自主的财报意义（产量利用率、毛利率、库存出清）首次超过内销边际（[[auto-industry-profit-2026]]）
 
 ## 2026-12-13 更新：出口首破千万辆——新能源占比首次过半（晚报里程碑）
 

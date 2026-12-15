@@ -3,8 +3,8 @@ title: 小鹏汽车 (XPeng)
 created: 2026-05-11
 type: entity
 tags: [oem-cn, adas, vehicle]
-updated: 2026-12-13
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+updated: 2026-12-15
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
 # 小鹏汽车
@@ -326,3 +326,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 
 - **G7 上市**：全系图灵 AI 智驾 + 800V/5C 超充——智驾 + 超充硬件的标配下沉（G 系走量补充，对照 G9L 2026-11 已录 [[xpeng-g9l]]）
 - 判断：G7 上市 + 本月 VLA 自适应减速 OTA（[[ai-co-driving]] 12/13 已录落地）同窗口 = 图灵智驾「标配化 + 功能落地」双推进——订阅收费（2027Q2 已录）前用标配扩大付费基数
+
+## 2026-12-15 补充：香港设最大海外研发中心——物理 AI 实验室迁港（晨报）
+
+- **小鹏在香港设立最大海外研发中心，物理 AI 实验室（机器人方向）迁至香港**——继马来西亚本地生产（12/8 已录）、欧洲/中东布局后，研发出海第一站；香港 = 国际化人才 + 资本通道枢纽（[[xpeng-chip-external-supply]]、[[china-tech-reverse-export]]）
+- 同框：2027 押注 AI 仿真/工程设计（12/15 工信部 CTO 圆桌口径，[[ai-in-automotive-rd]]）——研发中心出海与该战略同向
+- 判断：物理 AI 实验室迁港 = 具身智能（[[physical-ai]] 语境）研发国际化信号——避开内地机器人研发人才/资本内卷，香港市场是海外 IPO 与人才双重接口（[[chinese-oem-export]] 研发侧延伸）
