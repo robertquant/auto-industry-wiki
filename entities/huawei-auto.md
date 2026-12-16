@@ -1,7 +1,7 @@
 ---
 title: 华为汽车生态 (Huawei Auto)
 created: 2026-09-09
-updated: 2026-12-13
+updated: 2026-12-16
 type: entity
 tags: [tier1, adas, cockpit, ai, ecosystem, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
@@ -173,3 +173,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **ADS 5 OTA 推进岚图系**（12/12 岚图知音 5.0.2 实测）：7 月首发问界/尊界/智界/启境后铺开（[[lantu]]）
 - **年度 OTA 覆盖近 200 万台存量车**、春节前三大版本；**ADS 累计里程 183 亿公里**——存量数据资产的量化口径
 - 判断：存量车免费跨代升级 = 不收订阅费、收生态费 + 数据费——对 FSD 订阅制（[[tesla-fsd-china]]）的中国式回应；智驾竞争从「新车上配置」延伸到「存量车持续升级」（[[adas-pricing-models-2026]]、[[ads-insurance-2026]] 算账阶段语境）
+
+## 2026-12-16 补充：华为云智能汽车峰会——智驾云国产算力份额第一（12/14 上海练秋湖，AI日报）
+
+- **华为云智驾云国产算力份额第一**：TOP30 车企 95% 选华为云、联网车辆 7000万+、云算力 65 EFLOPS、乌兰察布单集群 2000 PFLOPS、千卡训练 40 天零故障断点恢复<10 分钟——智驾训练/仿真算力供给侧的华为主导地位（[[auto-ai-cloud-market]] 12/16 已录细节）
+- 判断：云侧国产算力登顶 + 车侧乾崑 ADS（12/13 已录 OTA 190 万存量）双线闭环——华为对英伟达 CUDA 生态的 B 端反攻（[[nvidia]] 中国份额下滑语境）叠加「云车机」下一形态预埋（[[cabin-driving-fusion]]）

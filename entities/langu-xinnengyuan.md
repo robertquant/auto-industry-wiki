@@ -1,7 +1,7 @@
 ---
 title: 蓝固新能源
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-16
 type: entity
 tags: [battery, battery-tech, supply-chain]
 sources: [daily-news/2026-11-06-gasgoo-evening.md]
@@ -36,3 +36,9 @@ sources: [daily-news/2026-11-06-gasgoo-evening.md]
 ## 待观察
 - B+轮后扩产节奏与客户定点
 - 全固态电解质何时进入头部电池厂供应链（[[catl]] 等）
+
+## 2026-12-16 更新：固态电解质量产布局披露（晚报）
+
+- **氧化物固态电解质年产能已达 5600 吨，规划升至 2.1 万吨**；遂宁基地硫化物、卤化物全固态材料产线预计 **2028 年投产**
+- **电解质产品适配钠电体系**（极片掺混、隔膜涂覆等多场景）——固态 + 钠电双赛道（对照 [[ronbay]] 钠电正极、[[sodium-ion-battery]]）
+- 判断：万次级氧化物产能 + 遂宁 2028 硫化物/卤化物线 = 从「材料商」向「多路线电解质平台」升级——与 [[tailan-xinnengyuan]]（GWh 产线、场景先行）构成固态材料/产线两翼（[[solid-state-battery]] 产业化窗口语境）

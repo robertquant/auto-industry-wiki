@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-15
+updated: 2026-12-16
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -302,3 +302,8 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **蔚来（20%）× 奇瑞（20%）× 江淮（19%）等五方拟设合营企业**：纯电研发 + 供应链 + 工业软件一体化——蔚来以软件/技术能力入股（[[cross-oem-ev-consortium-2026]] 语境），NT3.0 技术资产首次对外变现
 - **全新 ET5T 12/19 NIO Day 亮相细节确认**：**NT3.0 + 900V（[[800v-platform]]）+ 三激光雷达**——12/13 已录「加长 + 预计 900V」落细：三激光雷达 = 蔚来全系「激光雷达标配」路线延续（对照 [[lidar-penetration]]）
 - 判断：ET5T 三激光雷达 + 900V = NT3.0 代差修复（12/13 已录）的产品侧兑现；合营企业 = 现金流压力下的技术变现（研发摊薄）通道——2027 主品牌换新周期（[[new-forces-landscape-2026]]）前补血
+
+## 2026-12-16 补充：对造谣者提起民事诉讼——漠河争议舆论划线（晨报）
+
+- **蔚来对造谣者提起民事诉讼**（「漠河极寒充电」争议余波）——12/13道歉后法律追责升级：冬季补能舆论战从「公关回应」进入「司法划线」阶段（对照 [[byd]] 漠河闪充站12/8已录的实测数据营销）
+- 判断：起诉造谣者 = 年底舆论管控信号——测试争议的内容二创与截取传播将成车企重点治理对象；冬季补能实测宣传进入合规敏感期（[[tesla-fsd-china]] 舆情治理对照）

@@ -1,7 +1,7 @@
 ---
 title: 岚图 (Voyah)
 created: 2026-11-19
-updated: 2026-12-15
+updated: 2026-12-16
 type: entity
 tags: [oem-cn, vehicle, policy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -61,3 +61,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily
 
 - **梦想家 9 右舵版香港上市（78-88 万港元）**——岚图旗舰在香港（右舵市场桥头堡）落地（对照 [[zeekr]]/[[li-auto]] 右舵出海 12/13 已录）——央企高端品牌出海「港版」定价（约 75-85 万人民币量级）高于内地
 - 判断：蒋焘接任（12/13-14 已录）后的第一个市场动作 = 出海找增量；右舵香港上市是东南亚/英联邦市场的「样板间」逻辑（[[chinese-oem-export]]）——泰山放量（43.99 万起，12/8 已录）+ 右舵出海决定 2027 盈亏平衡节奏（[[dongfeng]]）
+
+## 2026-12-16 更正：梦想家 9 右舵版港价细分——PRESTIGE 109.9 万 / LIMITED 139.9 万港元（晚报）
+
+- **价格口径更正**：梦想家 9 右舵版香港上市实际为 **PRESTIGE 版 109.9 万港元、LIMITED EDITION 版 139.9 万港元**——为**在港售价最贵国产 MPV**（新浪汽车 12/15）；12/15 晨报口径（78-88 万港元）与细分版本价不符，晚报口径更权威，已更正
+- 同步发布「暖心科技，可靠相伴」品牌主张与全球发展规划——右舵市场是出海关键突破口
+- 判断：109.9-139.9 万港元（约 100-128 万人民币）港价 vs 内地价的溢价 = 右舵稀缺性 + 香港豪车税结构；「最贵国产 MPV」定位与内地 30 万级起售价形成两端定价（[[chinese-oem-export]] 高端溢价样本，对照 [[li-auto]] MEGA 右舵香港 104.88 万港币 12/13 已录）

@@ -1,7 +1,7 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-15
+updated: 2026-12-16
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
@@ -413,3 +413,10 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 
 - **第三代秦PLUS EV 12/16 上市**（12/12 定档兑现）：**刀片电池（[[gen-2-blade-battery]] 语境）+ 后驱 + CLTC 505km**——应对秦系 -57.7% 的换代压力（11 月插混已换代，[[byd-qin-plus-dmi]]）；10 万级纯电价格锚（[[2026-11-china-sales-battle]]）
 - 判断：后驱 + 505km 在三代秦 PLUS 上落地 = 比亚迪把「后驱纯电」标准下放到 10 万级——动力平台代差压缩到入门盘（[[global-battery-market-2026]] 语境）；年底换代窗口（新唐/秦 PLUS 双线）定调 2027 价格体系
+
+## 2026-12-16 补充：西安工厂年产破百万 + 秦PLUS EV上市 + 夏上市（晨报）
+
+- **西安工厂年产首破百万辆**（财联社12/16）：全国最大单一工厂，四条总装线日产4000-4400辆——叠加11月50万辆月销（12/2已录），全年销冠无悬念；西安+郑州双百万产能基地成型
+- **第三代秦PLUS EV今日（12/16）上市**：CLTC统一505km、电机峰值功率100kW、**前驱改后驱**、刀片电池、轴距增至2800mm、智驾天神之眼B激光版、座舱DiLink 150——售价压10万级（[[byd-qin-plus-dmi]] DM-i兄弟车，12/15已录预告今日兑现）
+- **2026款比亚迪夏上市**：限时19.68万起——王朝首款四屏（副驾屏+后排吸顶屏）、第五代DM（1.5T+200kW电机）、纯电100/218km（[[byd-xia]] 新建页）
+- 判断：西安百万产能 + 秦PLUS EV后驱下放 + 夏四屏MPV = 年底三连击锁销冠、智能化价格锚打到10万级（[[2026-11-china-sales-battle]]）——后驱+激光雷达组合抬升10万级纯电家轿配置水位

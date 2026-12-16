@@ -2181,3 +2181,13 @@
 - 导航更新：index.md Last updated 2026-12-15；Total 440→**441**（concepts 213→214）；新增 1 条目（cross-oem-ev-consortium-2026/data-loop 前）；blurb 更新 22 条（实体 15 + 概念 6 + 新条目 1）
 - 完整性校验：comm 输出为空 ✅（441 注册 = 441 文件，0 缺失）；今日新增/更新页 wikilink 无新增断链（修正 4 处自查：agxbot→physical-ai、xe-universal-dao 移除、[[zf]]→tier1-mna-consolidation-2026 语境、[[software-defined-vehicle]]/[[skoda]] 移除）
 - 未建页（单次提及未达阈值/已覆盖）：中科源本硫化物产线（并入 solid-state-battery）、江淮（并入合营概念页，无独立实体页）、中央经济工作会议国补（并入 2026-11-market-weak-start）、盖世二级供应商账期调研（供应链单次事件）、岚图梦想家9右舵（并入 lantu）、奇瑞×天纳克（并入 chery）
+
+## [2026-12-16] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；比亚迪年底三连击 + FF退出整车制造 + 城市NOA第三方过半）
+- 新建 raw/articles/2026-12-16-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-16-gasgoo-evening.md）
+- 新建实体 1：**byd-xia**（比亚迪夏 2026-12-16 上市限时19.68万起：王朝首款四屏[副驾屏+后排吸顶屏]、第五代DM 1.5T+200kW、纯电100/218km——四屏座舱下放中大型MPV）
+- 更新实体页 13：byd（西安工厂年产首破百万=全国最大单一工厂/秦PLUS EV上市：505km+后驱+天神之眼B激光版+DiLink150/夏上市对照[[byd-xia]]——年底三连击）、xiaopeng（双Orin-X存量智驾免费升级覆盖26万车主——存量赠体验增量收订阅双轨）、nio（对造谣者提起民事诉讼——漠河争议从公关回应进入司法划线）、tesla（TAD获欧盟委员会专业委员会支持→授权荷兰RDW推进型式批准）、faraday-future（**退出整车制造**：FF91+FX平台+600余知识产权整体出售、转Physical AI、12年投入40亿美元交付约20辆=单车成本2亿美元；与[[evergrande-auto]]构成中美清算双样本）、cidi（港股IPO认购收官：超购14.1倍/募资最多14.2亿港元/12/19挂牌03881.HK、矿卡份额5.2%第六、亏损扩大至4.6亿+271%）、qingzhou（L4真无图小时级开城+佐思第三方NOA累计份额Momenta 27.8% vs 轻舟26.3%）、wenjie（新M7上市价28.98万起较预售-2万、1小时大定5800台——预售不锁价）、lantu（梦想家9右舵港价更正：PRESTIGE 109.9万/LIMITED 139.9万港元——最贵国产MPV，12/15晨报78-88万口径不符已更正）、denza（Z9GT澳洲预定115,990澳元≈50.2万、2027/2交付）、langu-xinnengyuan（氧化物产能5600吨→2.1万吨、遂宁硫化物/卤化物2028投产、适配钠电）、changan（重庆深化备忘录：全序列换电研发/宁德统一接口）、huawei-auto（华为云智能汽车峰会：智驾云国产算力份额第一、65EFLOPS、乌兰察布2000PFLOPS——对英伟达CUDA B端反攻）
+- 更新概念页 4：city-noa-penetration（**2026前三季第三方方案51.9%反超车企自研48.1%——第三方过半分水岭，「自研叙事」含金量明年最大雷**）、auto-ai-cloud-market（华为云65EFLOPS×95% TOP30车企覆盖=智驾算力供给侧国产主导；与中移动国家队构成双支柱）、solid-state-battery（青岛崂山产线细节：电解质合成/成膜/叠层成型全流程+国内建成在建全固态中试线超20条=2026-27中试线集中落地期）、cross-oem-ev-consortium-2026（股权细化：奇瑞20%/蔚来20%/江淮19%/另两家科技企业各13%）+ tesla-tad-europe-2026（欧盟委员会专业委员会支持——意大利样板向委员会级推广）
+- 导航更新：index.md Last updated 2026-12-16；Total 441→**442**（entities 200→201）；新增 1 条目（byd-xia 产品/平台，37→38）；blurb 更新 20 条
+- 完整性校验：见下方 comm 输出（需确认空）；今日新增/更新页 wikilink 自查无新增断链
+- 未建页（单次提及未达阈值/已覆盖）：中科源本青岛产线细节（并入 solid-state-battery）、吉利2027款E5加拿大（12/13已录）、智己LS9明日上市（12/12已录定档）、特斯拉TAD欧盟委员会支持（并入 tesla/tesla-tad-europe-2026）、采埃孚AI道路感知神行者8（12/15已录）、五方合资股权细节（并入 cross-oem-ev-consortium-2026）、1-11月出口首破千万（12/13已录）
+

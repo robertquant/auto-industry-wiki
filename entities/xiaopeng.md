@@ -3,7 +3,7 @@ title: 小鹏汽车 (XPeng)
 created: 2026-05-11
 type: entity
 tags: [oem-cn, adas, vehicle]
-updated: 2026-12-15
+updated: 2026-12-16
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
 ---
 
@@ -332,3 +332,8 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **小鹏在香港设立最大海外研发中心，物理 AI 实验室（机器人方向）迁至香港**——继马来西亚本地生产（12/8 已录）、欧洲/中东布局后，研发出海第一站；香港 = 国际化人才 + 资本通道枢纽（[[xpeng-chip-external-supply]]、[[china-tech-reverse-export]]）
 - 同框：2027 押注 AI 仿真/工程设计（12/15 工信部 CTO 圆桌口径，[[ai-in-automotive-rd]]）——研发中心出海与该战略同向
 - 判断：物理 AI 实验室迁港 = 具身智能（[[physical-ai]] 语境）研发国际化信号——避开内地机器人研发人才/资本内卷，香港市场是海外 IPO 与人才双重接口（[[chinese-oem-export]] 研发侧延伸）
+
+## 2026-12-16 补充：双Orin-X存量车型智驾免费升级——覆盖26万车主（晨报）
+
+- **小鹏双Orin-X存量车型智驾免费升级，覆盖26万车主**——存量车主硬件×软件免费升级（对照 [[byd]] 天神之眼免费12/13已录）——存量智驾生态第二例「免费升级兑现存量承诺」
+- 判断：存量免费升级 = 订阅派（2027Q2收费官宣，12/12已录）与免费派的折中——存量赠体验、增量收订阅，双轨并行（[[adas-pricing-models-2026]] 语境）

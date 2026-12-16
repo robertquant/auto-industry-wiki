@@ -1,7 +1,7 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-14
+updated: 2026-12-16
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -221,3 +221,8 @@ Cybercab投运后，MPCI（平均关键安全介入里程）成为行业关注�
 ## 2026-12-09 更新：上海第 500 万辆细节坐实 + 前 11 月交付近 90 万（晚报）
 - 12/7 上海临港工厂第 500 万辆下线：本土化率 98%、平均 30 多秒下线一台、**400 万→500 万仅用一年**；全球累计 1000 万辆中近半产自上海；乘联口径前 11 月上海交付近 90 万辆（+18.83%）
 - 判断：「上海出口基地」模式量化坐实（11/24 已录出口首超内销）——中国产能贡献全球半壁，与 FSD 入华实测（[[tesla-fsd-china]]）构成「产能红利 vs 体验缺口」双面（[[eu-cn-l3-divergence-2026]]）
+
+## 2026-12-16 更新：TAD 获欧盟委员会专业委员会支持（晚报）
+
+- **欧盟委员会专业委员会支持特斯拉驾驶辅助系统（TAD）推进欧盟型式批准**，下一步授权荷兰主管机构 RDW 完成程序——批准公布后特斯拉将启动推出；目前司机仍须对行车全程负责，距「欧盟全面适用」仍有程序性距离（[[tesla-tad-europe-2026]] 意大利首例后的欧盟层面推进）
+- 判断：欧盟层面背书 = 意大利样板（11/21 已录）向委员会级推广——TAD 欧洲准入从「小国试水」进入「委员会背书+成员国执行」通道（[[un-autonomous-driving-regulation-2026]]）

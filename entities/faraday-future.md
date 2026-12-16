@@ -1,7 +1,7 @@
 ---
 title: 法拉第未来 (Faraday Future / FF)
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-16
 type: entity
 tags: [oem-us, controversy]
 sources: [raw/articles/2026-12-07-daily-digest.md, daily-news/2026-12-07-gasgoo-evening.md, raw/articles/2026-12-08-daily-digest.md]
@@ -23,8 +23,18 @@ sources: [raw/articles/2026-12-07-daily-digest.md, daily-news/2026-12-07-gasgoo-
 - **贾跃亭回应（12/7）**：已按期申请听证并积极整改，同时推进 **Robotaxi 及 AI 视舱业务**——转型叙事延续
 - 判断：FF 退市 = 2020 年代初期「PPT 造车+美股融资」模式的清算样本；转型 Robotaxi 与 [[waymo-vs-tesla-robotaxi-2026]]、[[l4-global-race-2027]] 的头部竞赛无实质交集，更多是存量资产自救叙事
 
+## 2026-12-14-16 重大更新：退出整车制造——整车业务整体出售（晚报/晨报）
+
+- **12/14公告：计划整体出售整车业务及全部相关资产，正式退出造车**，转向 Robotaxi 转型叙事之外的 **Physical AI 投资控股业务**（机器人AI/AI视舱）
+- **出售范围**：FF 91、FX Super One 平台、**600余项知识产权**；已签约美国投行面向全球发出出售邀约，已有数家企业表达收购意向（晚报12/15口径）
+- **贾跃亭公开认错**——十二年造车长跑就此画上句号
+- **清算账本**：12年投入近 40 亿美元、累计交付约 20 辆 → **单车成本约 2 亿美元**——「造车史最贵学费」；与 [[evergrande-auto]]（七年交付不足1500辆）构成中美退市清算双样本
+- 判断：FF 从「PPT造车」到「出售造车业务」= 美股融资模式终极清算；Physical AI 转型 = 借风口换标签，无根本性资产支撑（[[new-forces-landscape-2026]] 尾部出清语境）
+
 ## 关系网络
 
 - [[xiaopeng-yoyo]] - Robotaxi 业务对照（交付运营 vs 资质自救）
 - [[new-forces-landscape-2026]] - 新势力格局洗牌背景
 - [[china-ev-warring-states]] - 中国电动车战国时代淘汰赛
+- [[evergrande-auto]] - 中美退市清算双样本（对照）
+- [[physical-ai]] - 转型方向标注

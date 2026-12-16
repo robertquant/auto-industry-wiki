@@ -1,7 +1,7 @@
 ---
 title: 城市 NOA 渗透率突破 15%
 created: 2026-05-30
-updated: 2026-12-01
+updated: 2026-12-16
 type: concept
 tags: [adas, city-noa, penetration-rate, data]
 sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-12-01-daily-digest.md]
@@ -73,3 +73,9 @@ sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-pa
 ## 2026-12-01 更新：佐思口径——第三方方案份额 31.6% 升至第二（AI 日报）
 - **城市 NOA 第三方方案（非车企自研）份额 31.6%**（去年同期 9.7%，+21.9pp 升至第二）——第三方方案商从「补充选项」变「结构主力」（[[qianli-tech]] G-ASD 18 个月百万辆同日放量）
 - 判断：第三方与车企自研（[[xiaopeng]] 图灵共驾、[[huawei-ads]] 乾崑）双轨齐放量——城市 NOA 竞争焦点从「方案归属」转向「体验交付速度」（[[ai-co-driving]] 12 月 OTA 同框）
+
+## 2026-12-16 更新：2026前三季第三方方案 51.9% 反超车企自研 48.1%（AI日报/佐思）
+
+- **2026前三季城市 NOA 第三方方案合计占 51.9%，反超车企自研的 48.1%**——第三方从「补充选项」（12/1 已录 31.6% 升至第二）到「过半主力」，一个季度内完成质变
+- **第三方内部格局**：Momenta 累计份额 27.8%（第一名）、[[qingzhou]] 轻舟 26.3%（第二）——轻舟小时级开城 L4 无图方案（12/16 已录）是份额跃升的技术支撑
+- 判断：第三方过半是分水岭——「车企自研叙事」含金量是明年估值最大的雷（[[adas-self-develop]] 分层评估）：自研口径 vs 供应商交付的差异将经受财报与事故责任双重检验（[[adas-liability-guarantee]]）；第三方头部（Momenta/轻舟）确定性受益（[[momenta]]/[[qingzhou]]）

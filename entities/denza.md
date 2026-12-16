@@ -1,7 +1,7 @@
 ---
 title: 腾势（Denza）
 created: 2026-11-17
-updated: 2026-12-03
+updated: 2026-12-16
 type: entity
 tags: [oem-cn, vehicle, export, strategy]
 sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md]
@@ -35,3 +35,8 @@ sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily
 ## 2026-12-03 更新：腾势 N9 承担比亚迪 120km/h L3 批量实测
 - **腾势 N9（天神之眼方案）为比亚迪 120km/h L3 批量路测主力车型**（12/2 启动，[[byd]]）——高端品牌承担 L3 首测任务，与 [[yangwang-dingyao]]（璇玑 A3 三芯）构成自研算力高端矩阵
 - 判断：N9 承担 L3 实测 = 腾势在比亚迪智驾叙事中的「验证主力」定位（对照 Z9 GT 销冠的走量定位，11/20 已录）——L3 实测窗口期（[[l3-mass-production-2026]]）内高端线率先攒验证里程
+
+## 2026-12-16 更新：Z9GT 澳洲预定——右舵发达国家市场（晚报）
+
+- **腾势 Z9GT 澳洲开启预定**：115,990 澳元（约 50.2 万人民币），仅推三电机四驱 Performance 版（三电机独立驱动 + 后轮独立转向 + 超千匹马力），预计 2027 年 2 月首批交付
+- 判断：Z9 GT 出海澳洲 = 比亚迪高端产品加速打入右舵发达国家市场（对照 [[lantu]] 梦想家9右舵香港 12/16 已录）——腾势承担比亚迪体系「海外高端定价」测试职能（[[chinese-oem-export]] 高端线出海语境）

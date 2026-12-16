@@ -1,7 +1,7 @@
 ---
 title: 长安汽车 (Changan)
 created: 2026-08-17
-updated: 2026-12-13
+updated: 2026-12-16
 type: entity
 tags: [oem-cn, ev-tech, vehicle]
 sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-evening.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
@@ -195,4 +195,5 @@ sources: [raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-14-gasgoo-
 ## 2026-12-13 更新：×宁德时代百万辆换电战略合作——集团层面定调（晚报）
 
 - **长安 × 宁德时代百万辆换电战略合作**：聚焦**启源 Q05** 打造换电大单品、巧克力换电统一接口、覆盖整车开发 → 电池银行全链条、**升级至集团层面（合作十年）**——从车型合作升级为集团战略（对照 12/7 五菱合作 [[wuling]]、北控场景 [[catl]]：宁德换电朋友圈再扩容）
+- **12/16 深化备忘录（重庆签约）**：换电车型全序列研发 + 配套生态 + 供应链协同 + 海外联合布局，推动百万台长安换电乘用车落地，宁徳牵头统一换电接口标准（朱华荣、曾毓群出席签约）——12/13 战略的合作细则落地（[[nev-battery-swap]] 央企集团级接入语境）
 - 判断：长安成为宁德换电「央企第一单」——与引望 × 宁德 99 秒换电（[[yinwang]]）同标准体系，换电从「网络 + 车型」进入「集团级战略绑定」阶段（[[nev-battery-swap]]）

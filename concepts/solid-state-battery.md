@@ -1,7 +1,7 @@
 ---
 title: 固态电池技术路线
 created: 2026-05-03
-updated: 2026-12-15
+updated: 2026-12-16
 type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
@@ -9,6 +9,12 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-15-daily
 ## 2026-12-15 补充：中科源本——国内首条车载硫化物全固态产线投产（晚报）
 
 - **中科源本国内首条车载硫化物全固态产线投产**——硫化物路线（[[solid-state-battery]] 三大路线之一：硫化物/氧化物/聚合物）首次有产线级落地；行业口径 **2027 固态装机或达 2.3GWh**
+
+## 2026-12-16 补充：青岛崂山产线细节——全流程工程化链路打通（晚报）
+
+- **产线细节**（青岛崂山，1MWh 车载硫化物全固态产线）：覆盖**电解质合成、成膜、叠层成型全流程**——国内首次打通硫化物全固态电池「材料-终端」工程化链路
+- **行业窗口**：国内建成/在建全固态中试线已超 **20 条**；预计 **2027 年头部企业启动小批量车规交付**、全年装机有望 2.3GWh（12/15 已录口径细化）
+- 判断：20+ 中试线窗口 = 2026-2027 中试线集中落地期确认（对照 12/11 已录太蓝 GWh 产线/巨湾 10/13 已录）——全固态从「路线叙事」进入「产线良率竞争」（[[solid-state-battery]] 产业化三分法语境）
 - 判断：继太蓝氧化物产线（12/14 已录）后硫化物路线补位——固态产业化从「单点样板」进入「多路线产线并存」阶段；2.3GWh 量级仅相当于头部电池厂单月出货的零头，2027 仍是边缘渗透而非主流替代（[[catl]]、[[svolt]] 口径互证）
 
 ## 2026-12-14 更新：双里程碑——太蓝 GWh 产线投产 + 卫蓝 600Wh/kg 飞测（晚报）
