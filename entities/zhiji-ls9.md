@@ -1,13 +1,19 @@
 ---
 title: 智己LS9
 created: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-17
 type: entity
 tags: [vehicle, adas, platform, ev-tech]
-sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily-digest.md]
+sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily-digest.md, raw/articles/2026-12-17-daily-digest.md]
 ---
 
 # 智己LS9
+
+## 2026-12-17 更新：正式上市 33.98 万起——预售口径兑现（日报）
+
+- **今日上市，33.98 万起**——12/12 预售定价兑现，旗舰冲量进入交付验证（对照 10 月零售仅 566 辆的「不能输的补课」语境）
+- **硬件总成落地**：英伟达 **Thor 700TOPS** + Momenta 世界模型 **IM AD ZETA** 随车交付（[[im-ad]]）、高通 **SA8797** 座舱 + **IM AIOS 4** + 千问大模型（[[snapdragon-8797]]）——三激光 + 全线控标配的 L3 感知/执行域双预埋（[[chassis-domain-control]]）随上市兑现
+- 判断：33.98 万锚定「Thor 700TOPS + 三激光 + 全线控」的旗舰配置包、增程版主打 1508km 综合续航（[[range-extender-trend]]）——智己把 Momenta 方案从「技术叙事」压进定价验证；后续跟踪上市后零售爬坡曲线（对照 12/16 已录 LS6 月销口径）
 
 ## 2026-12-12 更新：预售 33.98 万起、12/17 上市（晚报）
 

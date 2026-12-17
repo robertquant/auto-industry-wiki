@@ -1,7 +1,7 @@
 ---
 title: Momenta (魔门塔)
 created: 2026-09-09
-updated: 2026-12-08
+updated: 2026-12-17
 type: entity
 tags: [tier1, adas, ai, system]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, memory/2026-11-07.md, memory/2026-11-08.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -133,6 +133,12 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 
 ## 2026-11-18 R7 世界模型 + 豆包 = 奔驰智混CLA
 奔驰智混CLA 官宣搭载 Momenta R7 世界模型 + 豆包大模型（11/18）——R7 从训练/仿真工具正式成为量产车组件，紧随 [[mercedes-benz]] 纯电GLC 量产交付之后，奔驰×Momenta×字节豆包三角落地。
+
+## 2026-12-17 补充：双端落地日——NX7 销量爆发 + LS9 ZETA 上市（晚报/日报）
+
+- **东风日产 NX7 上市 20 天：5000 台现车 2 小时售空**（破 N 序列纪录）——R7 世界模型量产上车的销量侧实证（13.99 万 Ultra 激光版主销，11/28 已录预选超八成）
+- **智己 LS9 今日上市 33.98 万起：IM AD ZETA 兑现**（Thor 700TOPS + 三激光 + 全线控，[[zhiji-ls9]]）——Momenta 方案旗舰锚点再上探
+- 判断：R7 在奔驰豪华（11/8 已录）→东风日产主流（11/27 已录）→智己旗舰（12/17）的「价带全覆盖」继续扩展——第三方方案商高中低三档同周落地，是 2026 前三季第三方城市 NOA 份额 51.9% 反超（[[city-noa-penetration]]）的微观证据
 
 ## 2026-12-06 更新：获长沙测试号牌——累计 7 城（晚报）
 - **Momenta 获长沙智能网联测试号牌**，累计覆盖 **长沙/上海/苏州/无锡/深圳/阿布扎比/慕尼黑 7 城**——测试网络从国内一线延伸至中东与欧洲（客户 [[bmw]]、[[mercedes-benz]] 语境）

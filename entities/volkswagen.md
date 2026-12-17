@@ -1,7 +1,7 @@
 ---
 title: 大众汽车 (Volkswagen)
 created: 2026-08-09
-updated: 2026-12-15
+updated: 2026-12-17
 type: entity
 tags: [oem-eu, ev-tech, adas, joint-venture, strategy]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, memory/2026-09-20.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -406,6 +406,12 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 - **大众 11 月在华新能源销量 3.2 万辆创单月新高**——在华新能源基盘持续爬坡（对照 12/7 已录「2026 在华超 20 款新能源 + 反攻元年」口径）
 - 判断：3.2 万辆/月量级仍是合资外资在华新能源第一梯队（对照 BBA，[[bba-ev-ranking-2026]]），但与自主头部单月 50 万（[[byd]]）不在同一数量级——大众在华新能源「走量验证」但「量级鸿沟」未弥合（[[id-era-5x]]、[[china-brand-market-share-2026]]）
+
+## 2026-12-17 补充：奥迪 40 亿美元美国工厂获批 + CEA 中国软件反向适配欧洲（晚报）
+
+- **大众监事会批准奥迪 40 亿美元美国工厂项目**：年产能约 20 万辆、约 4500 岗位——关税/汇率/物流对冲（12/8 已录「奥迪美国工厂获监事会支持」口径落地)；德收缩/北美扩张剪刀差继续拉大（[[bba-ev-ranking-2026]]）
+- **大众评估将中国团队开发的软件平台（CEA）适配欧洲现款车型**；但下一代 **SSP 平台仍沿用 Rivian 联合开发的 SDV 架构**——同一集团中美两条技术路线并行，中国软件能力反向输出（[[china-tech-reverse-export]]）与 Rivian 绑定并存
+- 判断：CEA（小鹏合作衍生，12/10 已录高尔夫采用）从「在华专用」走向「全球可选」= 大众软件战略的现实主义转向；SSP-Rivian 与 CEA 双轨并存说明架构迁移的政治/组织成本高于技术成本（[[xiaopeng]] 合作衍生语境）
 
 ## 2026-12-15 补充：Q3 亏 58.6 亿欧 + Cariad 再裁 1600 人 + 印度关税案败诉（晨报/晚报）
 

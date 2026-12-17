@@ -1,7 +1,7 @@
 ---
 title: 岚图 (Voyah)
 created: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-17
 type: entity
 tags: [oem-cn, vehicle, policy, sales]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily-digest.md, daily-news/2026-11-19-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -61,6 +61,11 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-19-daily
 
 - **梦想家 9 右舵版香港上市（78-88 万港元）**——岚图旗舰在香港（右舵市场桥头堡）落地（对照 [[zeekr]]/[[li-auto]] 右舵出海 12/13 已录）——央企高端品牌出海「港版」定价（约 75-85 万人民币量级）高于内地
 - 判断：蒋焘接任（12/13-14 已录）后的第一个市场动作 = 出海找增量；右舵香港上市是东南亚/英联邦市场的「样板间」逻辑（[[chinese-oem-export]]）——泰山放量（43.99 万起，12/8 已录）+ 右舵出海决定 2027 盈亏平衡节奏（[[dongfeng]]）
+
+## 2026-12-17 补充：×宁德十年深化合作协议——央企全生态绑定（晚报）
+
+- **宁德时代×岚图签署十年深化合作协议**（宁德总部，东风总经理冯长军/岚图董事长卢放/宁德董事长曾毓群出席）：**麒麟/骁遥/神行电池岚图全系规模化应用** + 切入**换电、CIIC 一体化智能底盘、磐石底盘、V2G** 新生态；供应端推进**近地化产能配套**，市场端联合拓展**海外高端新能源市场**（[[catl]]、[[nev-battery-swap]]、[[chassis-domain-control]]）
+- 判断：岚图从「电池采购客户」升级为「宁德体系合作伙伴」——央企高端品牌绑定电池/底盘全生态；在蒋焘接任（12/13 已录）+ 东风接入宁德换电体系（12/15 已录 [[nev-battery-swap]]）语境下，岚图的「泰山放量 + 香港右舵 + 宁德体系」三位一体构成 2027 盈亏平衡叙事（对照 12/14 已录上半年净亏 3.9 亿）
 
 ## 2026-12-16 更正：梦想家 9 右舵版港价细分——PRESTIGE 109.9 万 / LIMITED 139.9 万港元（晚报）
 

@@ -1,7 +1,7 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-15
+updated: 2026-12-17
 type: entity
 tags: [oem-eu, strategy, ecosystem]
 sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -184,6 +184,11 @@ sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-n
 ## 2026-12-06 补充：欧洲份额 21.7%→15.3%——最大输家（晨报）
 - **Dataforce 口径：Stellantis 欧洲市场份额从 21.7% 降至 15.3%**，同期雷诺升至 9.5%、中国品牌合计 9.6%（前 8 月 72.5 万辆，[[eu-ev-market-2026]]）——双面夹击：中国军团蚕食（[[chinese-oem-export]]）与雷诺平价本土派（[[renault]]）同抢基本盘
 - 判断：零跑合作（[[leapmotor-stellantis]]）的「止血逻辑」坐实——让中国性价比车型在自己的体系内消化替代，是份额保卫的最后抓手（[[leapmotor]]）
+
+## 2026-12-17 补充：推迟供应商付款曝光——米兰股价盘中 -11%（晚报）
+
+- **曝部分供应商款项推迟至 2027 年结算**（单笔超 5000 万欧元），米兰股价盘中跌 11%——现金止血动作先行于 12/15 已录的「2027 现金流转正」叙事（[[stellantis]] 大股东 Exor 背书语境）
+- 判断：推迟供应商付款 = 「现金流转正」承诺的兑现手段而非经营改善——与零跑合作（[[leapmotor-stellantis]]）、欧宝产能开放（12/10 已录）同属「借外部资产止血」路线；供应商账期恶化将侵蚀欧洲本地供应链信任（[[dealer-margin-crisis]] 语境）
 
 ## 2026-12-15 补充：大股东背书 Filosa + 2027 起欧系切换 LFP（晨报）
 

@@ -1,7 +1,7 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-14
+updated: 2026-12-17
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
@@ -240,6 +240,12 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 
 - **长安 × 宁德时代百万辆换电战略合作**：启源 Q05 换电大单品、巧克力统一接口、整车开发 → 电池银行全链条、合作十年——换电朋友圈从「单车型」（五菱 12/7 已录、北控 11/26 已录）升级到「集团级战略」（[[changan]]、[[nev-battery-swap]]）
 - 判断：宁德换电矩阵 = 2520 座网络（11/26）＋五菱国民车（A0 级）＋长安央企大单品（Q05）——第二个平台级业务（12/7 已录判断）再添央企背书（[[battery-swap-vs-ultra-fast-charging]]）
+
+## 2026-12-17 补充：×岚图十年深化协议——央企朋友圈再扩容（晚报）
+
+- **宁德时代×岚图十年深化合作协议**（12/17 宁德总部）：麒麟/骁遥/神行电池岚图全系规模化应用 + 换电/CIIC 一体化智能底盘/磐石底盘/V2G 新生态 + 近地化产能配套 + 海外高端新能源联合拓展（[[lantu]]）
+- 序列对照：长安百万辆换电（12/13）→东风/北汽/五菱接入换电体系（12/15）→岚图十年全生态（12/17）——央企/国资朋友圈从「换电单点合作」升级为「全生态体系绑定」，「部件红利见顶」后电池厂对车企的战略价值从供应转向体系赋能（[[nev-battery-swap]]、[[chassis-domain-control]]）
+- 同日：**×CIP 签约墨西哥首个 GWh 级光储项目（La Alegría）**——储能海外订单从欧洲（[[battery-passport-2026]] 语境）向拉美多元化，2030 储能占全球销售额半数（12/14 已录）的战略在订单结构上落地
 
 ## 2026-12-14 补充：储能 2030 目标全球销售额一半 + 美国 232 调查（晚报）
 

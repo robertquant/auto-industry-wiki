@@ -1,7 +1,7 @@
 ---
 title: 舱驾融合技术趋势
 created: 2026-05-30
-updated: 2026-06-11
+updated: 2026-12-17
 type: concept
 tags: [technology, chips, cockpit, smart-driving]
 sources: [memory/2026-05-30.md, memory/2026-06-11.md]
@@ -76,6 +76,11 @@ sources: [memory/2026-05-30.md, memory/2026-06-11.md]
 - [[auto-chip-competitive-landscape]] - 汽车芯片竞争格局
 - [[autonomous-driving-chips]] - 智驾芯片市场
 - [[qualcomm-auto]] - 高通汽车芯片战略
+## 2026-12-17 补充：商用车定点——舱驾一体从乘用车向商用车渗透（晚报）
+
+- **欧冶半导体舱驾一体芯片及解决方案获商用车龙头定点，预计 2027/6 量产**——此前「福芯一号」5G 舱行泊方案已实现算法/芯片/通信全链路国产化——舱驾一体渗透路径从乘用车（10/02 已录星空6P/8797 量产）延伸到商用车
+- 判断：商用车（对成本敏感、场景单一）是舱驾融合降本逻辑（页首「够用+便宜」判断）的天然适配场景；国产舱驾芯片（[[horizon-robotics]]/[[blacksesame]] 语境）在商用车市场的定点竞争将更早进入价格战
+
 ## 2026-10-02 更新：量产元年确认（星空6P首发 + 征程1500万）
 
 - **地平线星空6P Q3量产、iCAR V27 首发**：5nm/650TOPS，单车降本 1,500-4,000元、交付周期 18→8个月（见 [[starry-sky-chip]]）

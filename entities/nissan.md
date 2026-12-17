@@ -1,7 +1,7 @@
 ---
 title: 日产汽车 (Nissan)
 created: 2026-08-09
-updated: 2026-12-09
+updated: 2026-12-17
 type: entity
 tags: [oem-jp, ev-tech, strategy]
 sources: [daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-22-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md]
@@ -114,6 +114,12 @@ sources: [daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-22-daily
 - **成本拆解**：禾赛 ATX/速腾 MX 级半固态雷达单车 2000-3000 元；8650 域控 3000-5000 元；整套（雷达+域控+8295P+AR-HUD）Max→Ultra 差价仅 1 万——打包价被压极低（[[snapdragon-8650]]）
 - **数据点**：预售订单超八成选最贵 Ultra 激光雷达版——合资顶配从「展示品」变「主销」；13.99 万城市 NOA 价格锚点获市场认可
 - 判断：智驾成本下探 = 8650 中阶芯片 + 雷达白菜价 + Momenta 按量分成三件事同时发生；东风日产 = 宁德电池+Momenta 智驾+高通芯片+讯飞语音，「合资底盘×中国智能化」组合拳（对照 [[gac-toyota]]、[[audi]] 同路径）
+
+## 2026-12-17 补充：NX7 上市 20 天——5000 台现车 2 小时售空（晚报）
+
+- **东风日产销售副总王骞：NX7 上市 20 天，5000 台现车 2 小时售空**，打破 N 序列新能源车型销售纪录——11/28「上市 3 小时订单破万」后交付/消化侧验证（[[nissan]] 语境）
+- 结构：11.99 万起标配宁德 40.9 度电池（「大电池平权」11/27 已录）+ Ultra 版 Momenta R7 世界模型+激光雷达（预售超八成选激光版 11/28 已录）——「性价比+智驾」打法在合资主流新能源市场跑出月销万辆级单品
+- 判断：合资品牌「宁德电池+Momenta 智驾+高通芯片」组合拳（11/28 已录）的市场验证样本；与智己 LS9 同日上市（[[zhiji-ls9]]）对照——Momenta 方案在合资主流（13.99 万）与自主旗舰（33.98 万）两端同时落地（[[momenta]]、[[lidar-penetration]]）
 
 ## 2026-12-09 更新：Re:Nissan 降本收尾，2027 年 2 月发布增长战略（晨报）
 - **Re:Nissan 3650 亿日元降本计划收尾**；集团将于 **2027 年 2 月发布增长战略**——降本兑现后进入「增长叙事」阶段

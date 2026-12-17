@@ -1,7 +1,7 @@
 ---
 title: 欧洲EV市场2026
 created: 2026-07-02
-updated: 2026-12-06
+updated: 2026-12-17
 type: concept
 tags: [sales, trend, policy, prediction]
 sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-07-02-eu-carmakers.md, daily-news/2026-07-03-eu-carmakers-weekly.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -137,6 +137,12 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 ## 2026-11-30 补充：ACEA 1-9 月结构——HEV 居首、BEV 首超汽油（晨报）
 - **ACEA 1-9 月欧洲动力结构**：HEV 36.3% 居首、**BEV 22.7% 首次超过汽油**（燃油 -19.1%，10/23 已录）——纯电对燃油的结构性替代在「份额」与「单月绝对量」（10 月 27.98 万辆首超油+柴，11/29 已录）双向确认
 - **比亚迪 28.4 万辆跻身欧洲集团销量前十**（[[china-oem-europe-top10-2026]]）——中国单一品牌进入欧洲前十集团，是「中国军团份额 14.8%」的个体化证据（[[chinese-oem-export]]）
+
+## 2026-12-17 更新：11 月渗透率 34.4% 创年内新高——政策同步收紧（晚报）
+
+- **11 月欧洲 19 个主要市场 BEV 注册量同比 +55%、渗透率 34.4%**（去年同期 23.8%）——年内新高，Q3 季度级首超（12/6 已录）后的渗透率继续爬坡（[[eu-hybrid-export-caps-2026]]）
+- **同日：欧盟拟将日韩零部件排除在电动车补贴本地含量认定之外**（土耳其同排除，英国/挪威/瑞士获优惠待遇）——11 月修订提案口径反转，本地化含量规则收紧直接压缩中日韩电池/零部件企业欧洲布局空间（[[eu-70x70-rule]]、[[overseas-battery-plant-headwinds-2026]]）
+- 判断：渗透率新高 + 补贴含量收紧并行 = 「市场扩容」与「准入收紧」双向错位持续——中国车企欧洲出口窗口（[[chinese-oem-export]]）继续收窄，本地化产能（[[byd-hungary-factory]]、[[leapmotor]]）与增程（[[eu-hybrid-export-caps-2026]]）之外，电池本地含量成了新约束维度
 
 ## 2026-12-06 更新：Q3 纯电 71 万辆史上首超油+柴合计 + 中国份额 9.6%（晨报）
 - **欧盟 Q3 纯电注册 71 万辆，首次超过汽油+柴油合计（65.55 万辆），占 27%**——11/29 已录「单月首超」升级为「季度级首超」，结构性拐点坐实
