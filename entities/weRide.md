@@ -1,13 +1,18 @@
 ---
 title: 文远知行
 created: 2026-05-08
-updated: 2026-11-21
+updated: 2026-12-18
 type: entity
 tags: [adas, ai, export, trend]
-sources: [memory/2026-06-09.md, memory/2026-11-08.md, raw/articles/2026-11-21-daily-digest.md]
+sources: [memory/2026-06-09.md, memory/2026-11-08.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 文远知行 (WeRide)
+
+## 2026-12-18 更新：右舵 Robotaxi GXR 量产下线——右舵市场量产落地（晚报）
+
+- **右舵 Robotaxi GXR 量产下线**（面向新加坡/香港，2027 部署 200-300 台）——右舵 L4 从试点（11/8 Tada 新加坡小巴已录）进入量产交付
+- 判断：新加坡/香港成右舵 L4 商业化主战场——「车+运营权分离」轻资产出海模式（11/8 已录）的右舵量产级验证；200-300 台为区域级运营而非扩张叙事（[[l4-global-race-2027]]）
 
 中国L4级自动驾驶公司，专注于Robotaxi和无人驾驶解决方案。
 

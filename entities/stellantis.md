@@ -1,13 +1,19 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-17
+updated: 2026-12-18
 type: entity
 tags: [oem-eu, strategy, ecosystem]
-sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
+
+## 2026-12-18 更新：北美 9 厂停产清库存——双线收缩加剧（晨报）
+
+- **北美 9 厂 2027 年初停产清库存**、Q1 减产约 8 万辆——北美库存危机正式动刀（对照 12/12 已录欧洲产能收缩）
+- **股价 12/8 历史新低（年内 -68%）**、**穆迪展望负面**——资本市场定价持续恶化（[[euro-stoxx-50-exit]] 结构性定价语境）
+- 判断：北美清库存 + 欧洲份额下滑（15.3%，[[chinese-oem-export]] 蚕食）+ 推迟供应商付款（12/17 已录）= 三大市场同步收缩——Filosa「2027 现金流转正」（12/15 已录）被库存减值/减产双重加压；北美停产释放产能置换机会（欧宝开放中国车企 12/10 已录同构）
 
 ## 2026-12-12 更新：增长战略——产能换技术、渠道换车型（晨报）
 

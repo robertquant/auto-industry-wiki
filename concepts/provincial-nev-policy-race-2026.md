@@ -1,13 +1,19 @@
 ---
 title: 省市智能网联产业政策竞赛（2026）
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-18
 type: concept
 tags: [policy, trend]
-sources: [raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 省市智能网联产业政策竞赛（2026）
+
+## 2026-12-18 更新：重庆「AI+」定向 + 广州全域开放——场景开放+技术定向（AI 日报）
+
+- **重庆印发「AI+」行动方案**：点名**车规级芯片 + 具身智能**——技术定向从整车/智驾延伸到芯片与机器人（[[auto-chip-competitive-landscape]]、[[humanoid-robot-industry]]）
+- **广州自动驾驶示范运营全域开放**：机场/高铁 **19 条线路**——「场景开放喂 L4 数据」路线再放大（对照 12/6 已录广东省条例听证，[[l4-global-race-2027]]）
+- 判断：政策工具从「鼓励试点」转向「场景开放 + 技术定向」双轨——重庆表态给芯片/具身产业资源、广州开放给 L4 场景数据；智驾下一战场的胜负手是政策资源分配（[[fifteen-five-plan]]、[[sanjin-access-management-2026]]）
 
 2026-12-06 多地智能网联新政密集发布——中央「十五五」规划（[[fifteen-five-plan]]）定方向后，省市进入产业落地竞争阶段：政策从「鼓励试点」转向「明确量化目标 + 排产承诺」。
 

@@ -1,13 +1,19 @@
 ---
 title: 沃尔沃汽车 (Volvo Cars)
 created: 2026-09-16
-updated: 2026-12-15
+updated: 2026-12-18
 type: entity
 tags: [oem-eu, strategy, sales, export]
-sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 沃尔沃汽车 (Volvo Cars)
+
+## 2026-12-18 更新：CEO 警告处境危急 + 追加裁员 2500 + 根特/成都工厂谈判（晨报）
+
+- **CEO 公开警告处境「危急」**，**追加裁员 2500 人**——12/15 已录「处境严峻继续裁员」口径再升级，裁员两位数轮次延续（[[japanese-automaker-crisis-2026]] 欧洲版对照）
+- **与吉利谈判根特/成都工厂交易**——资产重组进入实质阶段：吉利系整合（12/15 已录「整合倒计时」）从报表压力转向**产能资产层面**（[[geely]]、[[zeekr-lynk-co-merger]]）
+- 判断：独立叙事濒临失效（12/15 已录股价历史低点）→ 工厂交易谈判 = 沃尔沃成为吉利体系产能资源池的信号；2027 看吉利集团动作而非沃尔沃自身
 
 ## 概述
 瑞典豪华汽车品牌，2010年被[[geely]]收购后进入吉利生态体系。2026年迎来在华业务关键转折：大中华区换帅、中国区销量暴跌、承接领克欧洲经销商角色。

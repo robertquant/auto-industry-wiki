@@ -1,13 +1,18 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-16
+updated: 2026-12-18
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
-sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 蔚来 (NIO)
+
+## 2026-12-18 更新：全新 ET5T 明日 NIO Day 武汉发布（晨报）
+
+- **全新 ET5T 定档 12/19 NIO Day 武汉发布**：NT3.0 + 全域900V + **5C 超充（5 分钟 250km）**，明年 4 月交付（12/2/12/13/12/15 预告口径坐实，[[nio]] 页已录三激光雷达）
+- 判断：900V 下放至 ET5T 级别 = NT3.0 全系切换提速——「全域900V」从旗舰向主力车型扩散，5C 超充 5 分钟 250km 是补能参数战的新标尺（对照 [[byd]] 漠河闪充 12/8 已录低温实测[[ultra-fast-charging]]）
 
 ## 2026-12-05 更新：李斌 16 次「有信心」——全年盈利目标 vs Q4 指引下滑（晚报）
 - **媒体沟通会李斌 16 次提及「有信心」**回应 2026 全年盈利目标；蔚来自 2025 Q4 起**连续四季度盈利**，但 **Q4 营收/交付指引同比下滑引发资本市场担忧**——李斌：不会因短期股价变化忽略经营实质

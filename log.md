@@ -2202,3 +2202,13 @@
 - 未建页（单次提及未达阈值/已覆盖）：亿纬锂能亚洲总部吉隆坡（12/16，供应链单次事件）、斯凯孚出售密封件业务（欧洲零部件剥离单次）、利纳马入股 Myant（传感器织物单次）、UQI优奇无人物流（具身叙事并入 physical-ai 语境）、蔚来工业智能体（并入 ai-in-automotive-rd 语境，12/15 已录同主题）、工信部 CTO 圆桌 AI 提效（12/15 已录 ai-in-automotive-rd）、东风日产 NX7（并入 nissan）、宁德×岚图与 CIP（并入 catl/lantu）
 - 遗留：智界品牌之夜结果（ADS/座舱升级节奏）、LS9 上市后零售爬坡、欧盟本地含量细则生效口径——明日核实；研判验证周回顾（memory_search 403）下周重跑
 - **索引修复（同日追加）**：发现并修复 5 处历史遗留「条目合并」问题（相邻两页被挤在同一行，无换行：mercedes-benz+porsche、renault→stellantis、volkswagen+volvo、tesla+waymo、gotion+guangwan-jiyan）——拆分后各页恢复独立行，同时清理了拆分过程中产生的重复条目；volkswagen/stellantis 12/17 blurb 已正确落到自身条目。修复后索引结构校验：0 合并行、0 重复条目、comm 输出为空 ✅
+
+## [2026-12-18] ingest | 每日整理（行业晨报 + 雷诺周报 + 汽车AI日报 + 盖世晚报；地平线黎曼架构+HSD Together + 大众中国三电进欧洲 + 智己智驾终身免费 + 极氪009光辉）
+- 新建 raw/articles/2026-12-18-daily-digest.md（晨报+雷诺周报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-18-gasgoo-evening.md）
+- 新建页面 0（今日无达阈值新实体/概念，全部并入既有页）
+- 更新实体页 11：horizon-robotics（**首届技术生态大会**：BPU「黎曼」架构=国内首个物理AI原生计算架构首搭征程7P（L4平台2027上市）/2-32bit全精度/部署效率×5；**HSD Together 算法服务商业模式**=从全栈自证转向平台+抽佣；星途ET5/深蓝L06两周激活超1.2万辆——城区智驾杀入15万内；KKClaw OS整车智能体OS风云T9L首发）、zeekr（009光辉上市89.9万起：GH徽标独立/敦煌限定99台——超豪华序列独立）、zhiji-ls9（LS9 2.0权益价33.98万+**首任车主智驾终身免费**——收费潮反向站队免费派）、nio（全新ET5T明日12/19 NIO Day武汉发布：NT3.0+全域900V+5C超充5分钟250km、明年4月交付）、byd（天神之眼2027欧洲城市领航+×Be.EV英国1500kW闪充曼彻斯特；杨冬生L3 2027就绪/2028落地、辅助驾驶保有量441万辆/日数据里程2.7亿公里）、volkswagen（**考虑用中国市场电机/电池/电控降本下一代电动高尔夫**——中国供应链进欧洲车型分水岭；ID.Era 5X 9.99万起）、stellantis（北美9厂2027初停产清库存/Q1减产约8万辆/穆迪负面）、volvo（CEO警告处境危急+追加裁员2500人、×吉利谈判根特/成都工厂交易）、renault（×Tohmo欧洲首个公寓V2G方案+新Kangoo 1/8布鲁塞尔首发；一周两连降级Barclays/BofA——政策风险+成本定价期）、volcengine（豆包座舱双擎版发布/AIVA ME7首搭12/21盲订；三方装机口径——豆包700万vs鸿蒙200万vs腾讯1800万）、weRide（右舵Robotaxi GXR量产下线：新加坡/香港、2027部署200-300台）
+- 更新概念页 5：adas-pricing-models-2026（智己LS9终身免费——免费派再添品牌级弹药，免费派转进攻姿势）、v2g-2026（雷诺×Tohmo欧洲首个公寓V2G方案：日均13小时/年省€120/€799+€6.9订阅——场景标准化产品）、provincial-nev-policy-race-2026（重庆「AI+」行动方案点名车规芯片+具身智能、广州自动驾驶全域开放机场高铁19条——场景开放+技术定向双轨）、humanoid-robot-industry（九部门人形机器人标准体系建设指南2026版——标准层定调；**顺手修复2处历史断链**：[[leapmotor#自研机器人确认]]→[[leapmotor]]、[[tesla#Optimus宁波审厂]]→[[tesla]]）、tier1-mna-consolidation-2026（瑞萨22.5亿美元收购PLM软件商Aras——并购标的延伸至软件资产）
+- 导航更新：index.md Last updated 2026-12-18；Total **442**（无新增页面，计数不变）；blurb 更新 17 条（实体 11 + 概念 6？实为概念 5——共 16 条目标中 17 条命中：volcengine 基础条目系首次追加动态 blurb）
+- 完整性校验：comm 输出为空 ✅（442 注册 = 442 文件，0 缺失）；今日新增链接自查发现并修复 1 处错误：horizon-robotics [[ads-self-develop]]→[[adas-self-develop]]（拼写）；今日页面链接全部有效 ✅
+- 未建页（单次提及未达阈值/已覆盖）：极氪009光辉（并入 zeekr）、KKClaw OS/HSD Together（并入 horizon-robotics，后续激活量数据可单独成页）、咖咖虾（同上）、瑞萨收购Aras（并入 tier1-mna-consolidation-2026）、Be.EV（并入 byd/ultra-fast-charging 语境）、九部门人形机器人标准（并入 humanoid-robot-industry）、重庆/广州政策（并入 provincial-nev-policy-race-2026）
+- 遗留：ASIVA ME7 12/21盲订数据、HSD激活量是否破2万、蔚来ET5T NIO Day发布结果——明日核实；研判验证周回顾（memory_search 403）下周重跑

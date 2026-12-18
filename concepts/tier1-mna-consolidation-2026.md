@@ -1,13 +1,18 @@
 ---
 title: 外资Tier1并购整合潮（2026-10）
 created: 2026-10-11
-updated: 2026-11-06
+updated: 2026-12-18
 type: concept
 tags: [supply-chain, trend, tier1]
-sources: [raw/articles/2026-10-11-daily-digest.md, daily-news/2026-10-11-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md]
+sources: [raw/articles/2026-10-11-daily-digest.md, daily-news/2026-10-11-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 外资Tier1并购整合潮（2026-10）
+
+## 2026-12-18 更新：瑞萨 22.5 亿美元收购 Aras——并购标的转向软件资产（晚报）
+
+- **瑞萨电子 22.5 亿美元收购 PLM 软件商 Aras**——芯片厂收购工业软件：Tier1 并购从「硬件资产/产能」（页首交易清单）延伸到**软件/数字化研发资产**（PLM = 产品生命周期管理，研发-制造-售后全链数据底座）
+- 判断：并购标的转换 = 「系统级集成能力」军备竞赛（页首已录）的软件侧——芯片厂补 PLM 意在做「芯片+工具链+研发数据」闭环（[[ai-r-and-d-toolchain]]、[[auto-ai-toolchain]]）；与英飞凌 RISC-V/合肥创新应用中心（[[infineon]]）的「需求定义前移」同构：Tier1 竞争从卖器件升级为包研发流程
 
 ## 概述
 2026年10月第一周，欧洲/北美 Tier1 与中资买家在**照明、热管理、底盘执行器、电池管理**四个方向集中发生并购与整合——供应链在电动化转型期的「分兵合围」：欧系卖资产补现金，中资买资产补技术，Tier1 进入「系统级集成能力」军备竞赛。

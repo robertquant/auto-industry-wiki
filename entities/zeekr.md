@@ -1,13 +1,19 @@
 ---
 title: 极氪 (Zeekr)
 created: 2026-05-10
-updated: 2026-11-11
+updated: 2026-12-18
 type: entity
 tags: [zeekr, geely, premium, ev, china]
-sources: [raw/articles/2026-11-11-daily-digest.md, 官方公告, 汽车之家, 懂车帝, 太平洋汽车, memory/2026-06-24.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-19-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, 官方公告, 汽车之家, 懂车帝, 太平洋汽车, memory/2026-06-24.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 极氪 (Zeekr)
+
+## 2026-12-18 更新：009光辉上市——超豪华序列独立（晨报）
+
+- **极氪009光辉上市，89.9万起**——全系独立「GH」徽标（金色光辉标识），超豪华序列正式独立成势
+- **敦煌限定版限量99台**（预估超200万）——限量叙事+文化联名，对标[[yangwang]]鼎曜/[[zunjie]]的百万级锚点打法
+- 判断：极氪从「30万级高端」（9X/8X，页首已录）上探「90万级超豪华」——09X出海立价（9/30已录百万级）之后的国内超豪华锚点；吉利系高端矩阵「极氪9X→009光辉→领克900L」（[[zeekr-lynk-co-merger]]）价格带进一步拉开
 
 ## 概述
 吉利集团旗下高端新能源品牌，定位30万+豪华市场。2021年成立，目前是中国品牌高端化最成功的案例之一。

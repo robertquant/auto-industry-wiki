@@ -1,13 +1,19 @@
 ---
 title: 火山引擎
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-18
 type: entity
 tags: [strategy, partnership, china, cockpit]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-06-06.md, memory/2026-06-10.md, memory/2026-06-19.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-06-06.md, memory/2026-06-10.md, memory/2026-06-19.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 火山引擎
+
+## 2026-12-18 更新：豆包座舱「双擎版」+ 三方装机口径同框（AI 日报）
+
+- **豆包座舱「双擎版」发布**，**AIVA ME7 首搭**（12/21 盲订）——赛豆科技（[[saidou]]）字节系整车产品线兑现
+- **三方装机口径首次同框**：豆包汽车超 **700 万辆** vs 华为鸿蒙座舱超 **200 万辆** vs 腾讯座舱超 **1800 万辆**（[[tencent-tai]]）——座舱大模型市场份额分层清晰：腾讯生态（微信/QQ 连接器）规模最大、豆包居第三方次席、鸿蒙口径为全栈自研装机
+- 判断：豆包 700 万为累计装机口径（页首已录争议），规模优势不等于壁垒（[[cockpit-ai-barrier-layering]]）——「双擎版」从单模型向多模型/多模态协同演进，座舱 AI 竞争从「有没有大模型」转向「模型组合效率」（[[cockpit-llm]]）
 
 ## 概述
 火山引擎，字节跳动旗下云服务平台，提供车机大模型解决方案。核心产品为豆包大模型，是字节跳动"上车"战略的核心载体。

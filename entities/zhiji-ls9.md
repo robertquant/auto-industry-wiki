@@ -1,13 +1,19 @@
 ---
 title: 智己LS9
 created: 2026-12-09
-updated: 2026-12-17
+updated: 2026-12-18
 type: entity
 tags: [vehicle, adas, platform, ev-tech]
-sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily-digest.md, raw/articles/2026-12-17-daily-digest.md]
+sources: [daily-news/2026-12-09-gasgoo-evening.md, raw/articles/2026-12-09-daily-digest.md, raw/articles/2026-12-17-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 智己LS9
+
+## 2026-12-18 更新：首任车主智驾终身免费——收费潮中反向站队（晨报）
+
+- **「LS9 2.0」权益价 33.98 万**，全系三激光雷达 + 全线控灵蜥底盘 + 综合续航 1508km（增程，[[range-extender-trend]]）
+- **首任车主智驾终身免费**——在智驾收费潮（特斯拉/蔚来/宝马/引望 L2 收费，12/17 已录 [[adas-pricing-models-2026]]）中**反向站队免费派**：比亚迪天神之眼全系免费（12/13）之后，第二个明确「永久免费」口径的品牌级动作
+- 判断：LS9 用「智驾终身免费」对冲技术叙事（Thor 700TOPS+三激光+全线控）——免费派阵营扩大，订阅派的增量市场进一步收窄；上汽对「软件变现」持反共识立场值得跟踪（[[im-ad]]、[[adas-pricing-models-2026]]）
 
 ## 2026-12-17 更新：正式上市 33.98 万起——预售口径兑现（日报）
 

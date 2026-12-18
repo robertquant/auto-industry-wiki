@@ -1,13 +1,18 @@
 ---
 title: 人形机器人产业 (Humanoid Robot Industry)
 created: 2026-08-09
-updated: 2026-12-06
+updated: 2026-12-18
 type: concept
 tags: [ai, trend, ecosystem]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 人形机器人产业 (Humanoid Robot Industry)
+
+## 2026-12-18 更新：九部门人形机器人标准体系建设指南（2026 版）——标准层定调（晚报）
+
+- **九部门印发人形机器人标准体系建设指南（2026版）**——国家队标准框架落地：从本体/部件到软件/数据的分层标准（对照 [[fifteen-five-plan]] 智驾标准逻辑）
+- 判断：标准先行 = 赛道从「资本炒作」进入「合规建设」期——与重庆「AI+」行动点名具身智能（同日，[[provincial-nev-policy-race-2026]]）同框：政策层同时给资源（重庆）与规则（九部门），2027 量产验收线（12/6 已录）前标准落地是必要条件（[[embodied-data-gap-2026]]）
 
 ## 概述
 具身智能赛道商业化加速，2026年8月宇树科技IPO定价150.80元/股，发行市值约610亿元，成为"A股人形机器人第一股"，标志具身智能赛道在国内资本市场迎来首个明确估值坐标。
@@ -43,7 +48,7 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 - **海外订单超5000万元**：连续与欧洲、日韩等市场客户签约，交付Walker C1和U1。海外客户买单≈真有用（与国内政府采购形成对照），后续复购率是观察重点
 
 ### 零跑确认自研机器人
-9月16日零跑技术发布会上，朱江明确认零跑已小规模投入具身智能并做出完全自研机器人。详情见[[leapmotor#自研机器人确认]]。
+9月16日零跑技术发布会上，朱江明确认零跑已小规模投入具身智能并做出完全自研机器人（详见 [[leapmotor]] 页）。
 
 ### 特斯拉Optimus宁波审厂（2026年9月20日）
 特斯拉Optimus人形机器人量产推进到供应商审厂阶段：
@@ -54,7 +59,7 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 | 阶段 | 量产前供应商资质审查 |
 | 产业协同 | 宁波汽车零部件集群→机器人生产，复用汽车供应链能力 |
 
-**判断**：Optimus量产从"实验室验证"进入"供应商品控+生产验证"阶段。拓普集团作为汽车Tier1切入机器人供应链，验证了"汽车产业链协同机器人"的逻辑。与[[tesla#Optimus宁波审厂]]关联。
+**判断**：Optimus量产从"实验室验证"进入"供应商品控+生产验证"阶段。拓普集团作为汽车Tier1切入机器人供应链，验证了"汽车产业链协同机器人"的逻辑（关联 [[tesla]] 页 Optimus 条目）。
 
 ### 蚂蚁灵波开源世界模型
 蚂蚁旗下灵波科技开源LingBot-World 2.0，Small版仅13亿参数可在消费级单卡运行。降低机器人仿真训练门槛。

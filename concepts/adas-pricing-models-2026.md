@@ -1,13 +1,19 @@
 ---
 title: 智驾收费模式分歧（免费 vs 订阅 vs 买断）
 created: 2026-12-11
-updated: 2026-12-17
+updated: 2026-12-18
 type: concept
 tags: [adas, pricing, strategy, trend]
-sources: [raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-17-daily-digest.md]
+sources: [raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-17-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 智驾收费模式分歧（免费 vs 订阅 vs 买断）
+
+## 2026-12-18 更新：智己 LS9 智驾终身免费——免费派再添品牌级弹药（晨报）
+
+- **智己 LS9 2.0 首任车主智驾终身免费**（权益价 33.98 万，[[zhiji-ls9]]）——继比亚迪天神之眼全系永久免费（12/13）后，第二个明确「永久免费」口径的品牌级动作
+- 免费派阵容：比亚迪（419 万存量 [[byd]]）+ 智己（上汽系）——「存量装机量养数据飞轮」逻辑扩大；订阅派：特斯拉/蔚来/宝马/引望（L2 收费，12/17 已录）+ 小鹏（2027Q2 官宣，12/12 已录）
+- 判断：免费派从「防守姿势」（对冲订阅）转为「进攻姿势」（智己用终身免费做上市卖点）——订阅派的增量市场被头部免费派持续封堵，2027 上半财报季裁判点（页尾已录）之前，收费派需证明订阅收入足以覆盖免费派的销量反噬
 
 ## 背景
 

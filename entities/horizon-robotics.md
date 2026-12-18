@@ -1,13 +1,21 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-12-03
+updated: 2026-12-18
 type: entity
 tags: [chip, adas, ai, tier1]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md]
 ---
 
 # 地平线 (Horizon Robotics)
+
+## 2026-12-18 更新：首届技术生态大会——黎曼架构 + HSD Together 商业模式转弯（头条/晚报）
+
+- **BPU「黎曼」架构发布**：国内首个**物理AI原生计算架构**，首搭**征程7P**（L4超级计算平台，2027上市）；支持 **2-32bit 全精度**，部署效率 ×5——余凯把战场从 TOPS 拉到「单位算力效率」（承接 10/30 算力口径战，[[tops-spec-war-2026]]）
+- **「HSD Together」算法服务商业模式**：称人力/算力/上市周期 ↓90%——从「卖芯片」转向「平台+抽佣」：全栈自研不赚钱、卖铲子才赚钱（[[adas-self-develop]] 分层视角下的商业模式验证样本）
+- **量产硬数据**：星途ET5/深蓝L06 上市两周激活超 **12,000 辆**——城区智驾杀入 15 万内（[[city-noa-penetration]]、[[deepal]] 语境）
+- **咖咖虾 KKClaw OS 整车智能体OS**（奇瑞风云T9L首发）——从芯片/算法上探整车智能体操作系统层（[[vehicle-computing-agent]]）
+- 判断：HSD Together = 地平线从「交钥匙全栈」退到「平台/生态」——降低车企信任门槛、放大生态复用；征程7P 2027 上市与 Thor（[[nvidia]]）正面竞争，但叙事锚点已换成「等效效率×部署效率」
 
 ## 概述
 中国智驾芯片龙头，2026年征程系列累计量产突破1500万片，市占率13.6%居国产第一。从征程（智驾芯片）向星空（舱驾融合）双线扩张，是[[volkswagen]]合资公司酷睿程的技术底座。
