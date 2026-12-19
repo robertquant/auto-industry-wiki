@@ -1,11 +1,16 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-16
+updated: 2026-12-19
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
+## 2026-12-19 补充：Cybercab 天津首秀——Robotaxi 认知铺路（AI日报）
+
+- **Cybercab 天津万象城首秀（12/19-25）**：无方向盘/踏板双座 Robotaxi——中国北方市场首次公众展示（12/4 股东大会已录 Cybercab 本月少量销售、明年扩量，[[waymo-vs-tesla-robotaxi-2026]] 语境）
+- 判断：不打智驾订阅价格战、不卷城市 NOA 开通数，专注 Robotaxi 认知铺路——**赌监管窗口、跳过付费智驾中间态**（[[adas-pricing-models-2026]]）；在华落地前提仍是法规与 FSD 审批（[[tesla-fsd-china]]）
+
 ## 2026-12-14 更新：Holiday Update——FSD v15 全系推送 + Grok 下放老款（AI日报）
 
 - **2026.44.25.5 Holiday Update（12/10 推送）**：**FSD v15 + Reality View 全系推送**（全系 FSD 车型），官方口径「**安全关键场景能力 ×25**」——v15 取代 v14 成为版本主线（对照 12/12 已录「FSD 新版本 2026 年 1-2 月部署」：v15 为存量推送、大版本推理+RL 升级在下轮）

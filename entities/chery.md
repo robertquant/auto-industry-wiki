@@ -1,10 +1,9 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-12-15
-type: entity
+updated: 2026-12-19type: entity
 tags: [oem-cn, export, sales, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 ## 2026-12-08 更新：前 11 月 277.9 万——完成率 86.8% 自主第一（晨报）
 - **前 11 月 277.9 万辆**、年度目标完成率 **86.8%**（自主头部最高，[[2026-11-china-sales-battle]]）；11 月出口 18.36 万居中国品牌第一（[[china-export-leaders-2026]]）
@@ -214,6 +213,11 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **艾瑞泽7 定档 12 月底上市（8.39 万起）**：1.5T 燃油 / 1.5L 插混双线，**对标秦PLUS**——燃油+插混双线夹击主流家轿盘（[[byd-qin-plus-dmi]] 换代窗口）
 - **QQ3 宁德版 6.09-8.29 万**：+2000 元换宁德电芯——入门级「电池品牌平权」战术（[[catl]]）
 - 判断：奇瑞国内盘双线下探（燃油 8.39 万 + 纯电 6.09 万）——出口王在国内 10 万级价格带继续增兵，与比亚迪形成正面价格摩擦（[[2026-11-china-sales-battle]]）
+
+## 2026-12-19 补充：前10月出口 175.2 万辆——出海第一口径（晨报）
+
+- **奇瑞前 10 月出口 175.2 万辆（+64.8%），中国品牌出海第一**（崔东树口径；与 12/8 已录「前 11 月出口 18.36 万居中国品牌第一」同向）
+- 判断：出口王结构持续强化（[[chinese-oem-export]] 语境）——总量收缩下出口是唯一增长极，2027 看五方合营（[[cross-oem-ev-consortium-2026]]）纯电技术池落地
 
 ## 2026-12-15 补充：五方合营企业发起 + 天纳克全球合作（晚报）
 

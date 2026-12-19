@@ -1,13 +1,18 @@
 ---
 title: 尊界 (Zunjie)
 created: 2026-07-31
-updated: 2026-12-12
-type: entity
+updated: 2026-12-19type: entity
 tags: [oem-cn, vehicle, luxury]
-sources: [memory/2026-07-31.md, daily-news/2026-08-14-gasgoo-evening.md]
+sources: [memory/2026-07-31.md, daily-news/2026-08-14-gasgoo-evening.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 
 # 尊界 (Zunjie)
+
+## 2026-12-19 更新：全量召回 25,321 辆——踏板事件监管闭环（AI日报/晚报）
+
+- **江淮召回尊界全量 25,321 辆**（S800 21,161 + V800 3,667 + V680 493），12/19 起，市场监管总局缺陷调查下开展；联合调查组定性**制动踏板支架结构强度设计不足**（排除制造工艺）——10 月踏板事件（[[zunjie-brake-pedal-controversy]]）的监管结局：从「免费升级」走向全量召回
+- 处置：免费换踏板总成 + 2 万积分 + 制动终身质保 + 延保 2 年
+- 判断：智驾新品牌第一张全量召回罚单——百万级定价的「安全/可靠性」根基被监管定调结算；对玛莎拉蒂四方合作（2028 首批）节奏与品牌稀释风险是负面变量（[[maserati]]）；华为系「软件强、硬件工程弱」结构性风险首次出账（[[huawei-auto]]）
 
 ## 2026-12-12 更新：玛莎拉蒂合作落地——尊界承接欧洲豪华品牌中国市场车型（AI日报/晚报）
 
@@ -72,7 +77,7 @@ sources: [memory/2026-07-31.md, daily-news/2026-08-14-gasgoo-evening.md]
 - 判断：「免费升级」= 变相承认设计冗余不足；百万级定价根基（安全/可靠性）受到直接冲击
 
 ## 关系网络
-- [[zunjie-brake-pedal-controversy]] - 事件完整时间线与三方角力
+- [[zunjie-brake-pedal-controversy]] - 事件完整时间线与三方角力（**12/19 全量召回落定**）
 - [[huawei-auto]] - 智驾/座舱提供方
 - [[seres]] - 鸿蒙智行品牌矩阵
 - [[aistaland]] - 华为赋能模式对比

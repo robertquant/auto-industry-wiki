@@ -1,13 +1,18 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-12-15
+updated: 2026-12-19
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 
 # 
+
+## 2026-12-19 补充：四车企自建滚装船队——出海竞争进入资产层（晨报）
+
+- **比亚迪 8 艘在运、订单至 18 艘**，总运力超 13 万车位、年出口能力约 250 万辆；**上汽/吉利/奇瑞跟进**自建船队（详见 [[roro-fleet-race-2026]]）——出口从产品/价格战升级为**物流资产+渠道网络竞赛**
+- 判断：千万辆出口（12/13 已录）后运力成为新稀缺资源——自建船队是 2027-2030 出海规模的设施预埋，与「渠道复用」（雷诺系轻资产样板）构成出海分层竞争
 
 ## 2026-12-15 补充：自主五强内销全线下滑——出口成为唯一增量（晨报）
 

@@ -1,15 +1,17 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-12-18
+updated: 2026-12-19
 type: entity
 tags: [chip, adas, ai, tier1]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 
 # 地平线 (Horizon Robotics)
 
 ## 2026-12-18 更新：首届技术生态大会——黎曼架构 + HSD Together 商业模式转弯（头条/晚报）
+
+> **12/19 晚报追加**：台积电（中国）总经理罗镇球站台；征程芯片累计量产超 1500 万套（与 12/18 已录 1500 万片口径互证）；KKClaw OS（[[vehicle-computing-agent]]）奇瑞风云T9L首发（[[chery]] 语境）——台积电背书 = 先进制程产能绑定信号（[[advanced-node-capacity-2027]]）
 
 - **BPU「黎曼」架构发布**：国内首个**物理AI原生计算架构**，首搭**征程7P**（L4超级计算平台，2027上市）；支持 **2-32bit 全精度**，部署效率 ×5——余凯把战场从 TOPS 拉到「单位算力效率」（承接 10/30 算力口径战，[[tops-spec-war-2026]]）
 - **「HSD Together」算法服务商业模式**：称人力/算力/上市周期 ↓90%——从「卖芯片」转向「平台+抽佣」：全栈自研不赚钱、卖铲子才赚钱（[[adas-self-develop]] 分层视角下的商业模式验证样本）

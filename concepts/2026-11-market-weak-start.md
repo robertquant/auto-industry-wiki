@@ -1,13 +1,19 @@
 ---
 title: 2026年11月零售开局走弱
 created: 2026-11-13
-updated: 2026-12-17
+updated: 2026-12-19
 type: concept
 tags: [trend, sales, policy]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 
 # 2026年11月零售开局走弱
+
+## 2026-12-19 补充：12 月零售预计 182 万——渗透率回落至 68.1%（晚报）
+
+- **乘联分会：12 月零售预计 182 万辆，新能源渗透率回落至 68.1%**（11 月 72.6%、12 月首周 74.6% 后回落）——**燃油车年末冲量所致，非需求转弱**（[[2026-11-china-sales-battle]] 语境）
+- 同框（崔东树口径）：11 月汽车销量 309 万辆（-10%）、1-11 月 2935 万（-5%）——全年总量收缩基调不变
+- 判断：渗透率 74.6%→68.1% 的回落验证「油电切换未线性推进」——燃油车在年末补贴/促销窗口回补份额，2027 渗透率增长斜率取决于政策（[[fifteen-five-plan]] 2030 L2 95% 目标）
 
 ## 2026-12-17 补充：12 月上旬零售 -14%——购置税退坡后真实需求显露（晚报）
 

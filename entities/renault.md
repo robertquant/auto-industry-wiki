@@ -1,11 +1,18 @@
 ---
 title: 雷诺 (Renault)
 created: 2026-09-09
-updated: 2026-12-18
+updated: 2026-12-19
 type: entity
 tags: [oem-eu, ev-tech, strategy, sales, export]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
+## 2026-12-19 补充：×吉利扩围落地——阿根廷/韩国分销 + 巴西本地投产 + 釜山技术中心（晨报）
+
+- **阿根廷授权经销**（吉利新能源官方经销商）+ **韩国官方分销**（吉利/领克/极氪）+ **巴西合资投产 EX5 EM-i + EX2**（2025-27 投资 8.99 亿欧）——12/13 已录协议细则从「待反垄断审批」进入落地执行
+- **雷诺韩国（Renault Korea）拟投 700 亿韩元建釜山技术中心（2027H1 投运）**——研发体系跟随渠道/产能出海（[[chinese-oem-export]] 语境）
+- **普罗沃与法国政府「欧洲制造」规则分歧**：R4/R5/Twingo 到 2028 年或三成产量失补贴资格（12/6-15 已录欧盟层面博弈的法国本土回响）——政策风险仍是执行期最大变量
+- 判断：雷诺变成吉利系「渠道+制造伙伴」= 轻资产出海模板（对照比亚迪自建船队重资产，[[roro-fleet-race-2026]]）
+
 ## 2026-12-18 更新：公寓 V2G 上线 + 一周两连降级（雷诺周报 12/11-18）
 
 - **×Tohmo 推出欧洲首个公寓 V2G 方案**（12 月起法国上线）：日均接入电网 **13 小时**、车主年省 **€120**；设备 €799 + €6.9/月订阅；Dacia Spring 预计 2027 接入（[[v2g-2026]]、[[dacia]]）——V2G 从「试点」到「公寓场景标准化产品」，补能/储能资产变现路线（洞察#4）

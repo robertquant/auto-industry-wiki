@@ -2212,3 +2212,14 @@
 - 完整性校验：comm 输出为空 ✅（442 注册 = 442 文件，0 缺失）；今日新增链接自查发现并修复 1 处错误：horizon-robotics [[ads-self-develop]]→[[adas-self-develop]]（拼写）；今日页面链接全部有效 ✅
 - 未建页（单次提及未达阈值/已覆盖）：极氪009光辉（并入 zeekr）、KKClaw OS/HSD Together（并入 horizon-robotics，后续激活量数据可单独成页）、咖咖虾（同上）、瑞萨收购Aras（并入 tier1-mna-consolidation-2026）、Be.EV（并入 byd/ultra-fast-charging 语境）、九部门人形机器人标准（并入 humanoid-robot-industry）、重庆/广州政策（并入 provincial-nev-policy-race-2026）
 - 遗留：ASIVA ME7 12/21盲订数据、HSD激活量是否破2万、蔚来ET5T NIO Day发布结果——明日核实；研判验证周回顾（memory_search 403）下周重跑
+
+## [2026-12-19] ingest | 每日整理（行业晨报 + 汽车AI日报 + 盖世晚报；NIO Day ET5T首发 + 尊界全量召回闭环 + 华境S五座上市 + 滚装船队竞赛）
+- 新建 raw/articles/2026-12-19-daily-digest.md（晨报+AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-19-gasgoo-evening.md）
+- 新建实体 1：**huajing-s-five-seats**（华境S五座版 12/19 上市 17.68 万起：SGMW×华为、全系标配乾崑ADS 5 Pro+鸿蒙座舱5、首发华为舱内激光雷达Limera[暗光30cm小目标检出+43%]、6天大定破5000/六座累计交付破4万——华为双轨向下放量+五菱分工模式样板）
+- 新建概念 1：**roro-fleet-race-2026**（四车企自建滚装船队：比亚迪8艘在运/订单18艘/运力超13万车位/年出口能力约250万辆，上汽/吉利/奇瑞跟进——出海竞争进入物流资产层）
+- 更新实体页 10：nio（**NIO Day 武汉：全新ET5T正式发布**——NT3.0/全域900V、中型跃级中大型旅行车[车长近5米]、AeroCruise巡风舱、同发NIOBIKE 5、2027/3试驾/4月交付；定价待核）、zunjie（**全量召回25,321辆**：S800 21,161+V800 3,667+V680 493、联合调查组定性「制动踏板支架结构强度设计不足」、免费换踏板总成+2万积分+制动终身质保+延保2年——10月踏板事件监管闭环、智驾新品牌首张全量召回罚单）、wuling（华境S五座版上市——华为出智能、五菱出成本量产样板）、horizon-robotics（台积电[中国]总经理罗镇球站台+征程累计量产超1500万套；KKClaw OS风云T9L首发语境）、tesla（Cybercab天津万象城首秀12/19-25——Robotaxi认知铺路、赌监管窗口跳过付费智驾中间态）、mercedes-benz（×北京奔驰70/30零部件采购合资+佟欧福兼任全球CPO——中国从制造基地升格产品定义中枢）、chery（前10月出口175.2万辆+64.8%中国品牌出海第一[崔东树]）、geely（星愿两年销量破百万+跟进自建滚装船队）、renault（×吉利扩围落地：阿根廷/韩国分销+巴西合资投产EX5 EM-i/EX2[8.99亿欧]+雷诺Korea釜山技术中心700亿韩元[2027H1]；R4/R5/Twingo 2028年或三成产量失补贴资格）
+- 更新概念页 4：zunjie-brake-pedal-controversy（**12/19 结局章**：全量召回+联合调查组定性「设计不足」排除制造工艺——事件从媒体实测争议到监管缺陷认定闭环，历时2.5个月）、chinese-oem-export（四车企自建滚装船队——出海竞争进入资产层）、2026-11-market-weak-start（12月零售预计182万辆、新能源渗透率回落至68.1%[燃油年末冲量非需求转弱]；11月大盘309万-10%/1-11月2935万-5%）、2026-11-china-sales-battle（12/19补：同口径并入）
+- 导航更新：index.md Last updated 2026-12-19；Total 442→**444**（entities 201→202、concepts 214→215）；新增 2 条目（huajing-s-five-seats 产品/平台 38→39、roro-fleet-race-2026 市场/趋势/政策）；blurb 更新 12 条（实体 9 + 概念 3）
+- 完整性校验：comm 输出为空 ✅（444 注册 = 444 文件，0 缺失）；今日新建页 wikilink 零断链 ✅；今日更新页新增链接全部有效（剩余 3 处 geely#银河/stepfun#与吉利深度绑定/zeekr-lynk-co-merger|领克 为历史遗留别名链接，非今日新增）
+- 未建页（单次提及未达阈值/已覆盖）：NIOBIKE 5（并入 nio，两轮生态单次事件）、Limera舱内激光雷达（并入 huajing-s-five-seats/huawei-auto 语境）、通快×德莎电芯激光剥离（12/18稿，供应链单次事件，已标注）、极星Formula 2030（并入 polestar 设计叙事）、Stellantis否认增资/大众Q3亏损（12/17-18已录）、奇瑞船队跟进（并入 roro-fleet-race-2026）、玛莎拉蒂四方合作召回联动（并入 zunjie）
+- 遗留：NIO Day ET5T定价与订单承接（30万+市场第二验证点）、尊界召回后江淮/华为后续应对、华境S五座版销量爬坡、A0纯电购置税退坡后单车利润——明日核实；研判验证周回顾（memory_search 403）下周重跑
