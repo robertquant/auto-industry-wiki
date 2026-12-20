@@ -1,10 +1,10 @@
 ---
 title: 东风汽车 (Dongfeng)
 created: 2026-10-22
-updated: 2026-11-27
+updated: 2026-12-20
 type: entity
 tags: [oem-cn, adas, ai, trend]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 东风汽车
@@ -49,3 +49,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-22-daily
 - **奕境X9（东风×华为乾崑 DH 项目品牌首款车）纯电版今日上市**：限时 27.98/31.98 万，**华系首个全域千伏平台**——天擎智电 1000V、自研 1500V SiC 功率模块（耐压 1900V）、宁德 102kWh 千伏电池 CLTC 705km 实测达成率 97.4%、全系标配四激光雷达+乾崑 ADS 5（详见 [[imjing-x9]]）
 - **奕派 EP7 首发确认**：四驱 405kW、CLTC 1010km 版本计划中——华为引望×宁德时代×时代电服「智能化补能生态」**首个量产落地车型**，乾崑智驾与巧克力换电网络车端/站端/云端数据互通（[[yinwang]]、[[catl]]）
 - 判断：东风在乾崑生态内双品牌（奕境走千伏平台高端、奕派走换电轿跑）同日亮相——央企把华为方案从「单品合作」升级为「矩阵合作」，与一汽红旗（[[hongqi-h9]]）同日乾崑落地构成央企×华为的集体验收日
+
+## 2026-12-20 补充：卢放任东风本田董事长 + 奕境增资 55.2 亿（晚报）
+
+- **卢放（东风集团副总、党委常委）出任东风本田董事长**（12/18 晚披露）——合资板块高层调整持续（[[honda-china]] 语境）
+- **奕境运营主体东风乘用车科技（成都）注册资本增至约 55.2 亿元**（12/19 天眼查）——华为「五界两境」格局中东风侧投入实质加码（[[imjing-x9]]）
+- 判断：卢放任合资板块董事长 = 东风系高管轮换整合合资资源；奕境增资 = 央企×华为深度孵化品牌进入实质投入期——「央企×华为」模式第一个验收点（[[huawei-auto]]）

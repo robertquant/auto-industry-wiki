@@ -1,10 +1,10 @@
 ---
 title: 赛力斯 (Seres)
 created: 2026-08-17
-updated: 2026-11-20
+updated: 2026-12-20
 type: entity
 tags: [oem-cn, adas, ai, vehicle]
-sources: [daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md]
+sources: [daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 contradictions: [wenjie]
 ---
 
@@ -103,3 +103,8 @@ contradictions: [wenjie]
 ## 2026-11-15 更新：前三季度亏约 3 亿（盖世晚报）
 - **赛力斯前三季度净亏约 3 亿元**——问界销量高位（新 M8 11/13 上市，[[wenjie-m8]]）下仍未扭亏：华为智选模式「量增收不增利」的结构样本
 - 判断：与余承东 11/13「华为主导产品定义」（11/14 已录）同框——制造/渠道端高投入 + 产品定义权在外，盈利兑现滞后于销量叙事；扭亏时点与智选车权益分配细则（2027 年谈判）强相关（[[wenjie]]、[[huawei-auto]]）
+
+## 2026-12-20 补充：物理AI品牌 AIROB（AI日报）
+
+- **12/14 发布物理AI品牌 AIROB**：整车感知/控制能力迁移机器人；**人形机器人已在超级工厂承担真实生产任务**；首款消费级四足 12/17 发布
+- 判断：赛力斯从「华为智选车制造商」向「物理AI 技术公司」叙事延伸——AI 战略竞争进入资产层（注册资本、产线、机器人实岗），不再只讲架构故事（[[physical-ai]]、[[humanoid-robot-industry]]）

@@ -1,10 +1,10 @@
 ---
 title: 理想汽车 (Li Auto)
 created: 2026-08-10
-updated: 2026-12-13
+updated: 2026-12-20
 type: entity
 tags: [oem-cn, adas, ai, vehicle, ev-tech]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/2026-08-18.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-21-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, daily-news/2026-10-18-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, daily-news/2026-11-08-gasgoo-evening.md, memory/2026-11-08.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 理想汽车 (Li Auto)
@@ -286,3 +286,8 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-10.md, memory/
 - **理想 i6 全国交付**：5C + AD Max、CLTC 720km、首月目标 1.5 万辆（对照 12/7 已录 i6/i8 订单破 10 万、产能拟翻倍）——纯电 i 系列放量关键月
 - **MEGA 右舵香港上市：104.88 万港币**——右舵市场首发落地（12/10 已录首款右舵车型定档）+ 高端价格锚（约人民币 96 万级）
 - 判断：i6 交付 + MEGA 香港 + 12/19 OTA 5.0（110 城 NOA）三连击 = 纯电战略 2026 收官验证——成败看 i6 爬坡（[[2026-11-china-sales-battle]]）
+
+## 2026-12-20 补充：王兴减持 1866 万股、套现 8.28 亿港元（晚报）
+
+- **王兴 12/1-10 连续 8 个交易日减持理想 1866 万股**：均价约 44.35 港元、持股 21.44%→20.36%、套现 8.28 亿港元——发生在股价年内跌近三成、11/23 创 40.08 港元历史低点后的低位区间；理想回应称个人财务行为、不影响基本面
+- 判断：低位减持 = 创始团队筹码松动信号（对照 12/5 李斌「16 次有信心」）——新势力资本叙事压力测试样本；基本面验证仍看 i6 爬坡（12/13 已录）

@@ -1,10 +1,10 @@
 ---
 title: 奕境X9
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-20
 type: entity
 tags: [vehicle, oem-cn, ev-tech, adas, battery]
-sources: [daily-news/2026-11-27-gasgoo-evening.md, raw/articles/2026-11-27-daily-digest.md]
+sources: [daily-news/2026-11-27-gasgoo-evening.md, raw/articles/2026-11-27-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 奕境X9
@@ -27,3 +27,8 @@ sources: [daily-news/2026-11-27-gasgoo-evening.md, raw/articles/2026-11-27-daily
 - [[dongfeng]] - 东风集团（奕境/奕派母公司）
 - [[800v-platform]] - 千伏平台演进语境
 - [[catl]] - 102kWh 千伏电池供应商
+## 2026-12-20 补充：运营主体增资至 55.2 亿 + HarmonySpace 6 首搭（晚报/AI日报）
+
+- **奕境品牌运营主体（东风乘用车科技成都）注册资本 1 亿→约 55.2 亿（+5417%）**（12/19 天眼查）——央企×华为深度孵化进入实质投入期
+- **奕境X9 首搭鸿蒙座舱 HarmonySpace 6**（AI日报口径，11/27 上市时乾崑 ADS 5 已录，座舱侧确认）
+- 判断：注册资本跳增 = 品牌从「单品上市」进入「组织与资产投入」阶段；千伏平台（11/27 已录）+鸿蒙座舱 = 华为全栈深度绑定样本

@@ -1,10 +1,10 @@
 ---
 title: 2026碳酸锂价格暴涨
 created: 2026-05-13
-updated: 2026-11-16
+updated: 2026-12-20
 type: concept
 tags: [battery, supply-chain, cost, policy]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-09-29.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-09-29.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 2026碳酸锂价格暴涨
@@ -108,3 +108,8 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-03-daily
 - **宁德时代对龙蟠科技（LFP 正极）年度采购上限 70 亿→90 亿元（+28.6%）**——因磷酸铁锂正极采购需求明显增加；截至 11/16 关联方已付款 **61.04 亿元**（达原上限 87.2%、接近 2025 全年 30.51 亿的两倍）
 - 判断：**碳酸锂价格上行 + 下游排产旺盛正传导至正极材料端**（盖世明示「供应链紧绷信号明确」）——本页 11/1「现货破 10 万」以来锂价底部反复（11/11 崔东树口径已录），**量价同步回暖则材料链涨价周期可能开启**：宁德上调采购上限 = 中游需求量的先行指标，**跟踪排产与库存数据验证**（[[battery-white-box]] 穿透式采购语境、[[catl]]）
 - 对照：与 10/13「需求好≠价格涨」准则互补——当时是供给过剩压价，本轮是需求+价格同向回暖的信号组合，中游采购量（上限上调 28.6%）已是实锤
+
+## 2026-12-20 补充：12 月企稳信号——现货 8.5-8.8 万区间（研判周报口径）
+
+- **12 月期货约 85,160 元/吨、现货 8.5-8.8 万区间震荡**——11 月低点（8.15 万）后企稳，但仍低于外购辉石冶炼完全成本线 9.2 万
+- 判断：四次企稳预期（12万/10万/11月筑底）连错后**首次实盘企稳信号**——底部确认仍需供给端减产/关停证据（准则15，「成本线是必要条件非充分条件」；[[forecast-tracker]] 研判6）

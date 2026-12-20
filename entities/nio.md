@@ -1,9 +1,10 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-19type: entity
+updated: 2026-12-20
+type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
-sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
+sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 蔚来 (NIO)
@@ -317,3 +318,11 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 
 - **蔚来对造谣者提起民事诉讼**（「漠河极寒充电」争议余波）——12/13道歉后法律追责升级：冬季补能舆论战从「公关回应」进入「司法划线」阶段（对照 [[byd]] 漠河闪充站12/8已录的实测数据营销）
 - 判断：起诉造谣者 = 年底舆论管控信号——测试争议的内容二创与截取传播将成车企重点治理对象；冬季补能实测宣传进入合规敏感期（[[tesla-fsd-china]] 舆情治理对照）
+
+## 2026-12-20 补充：ET5T 预订价落地 + 五方合营公示（晚报）
+
+- **全新 ET5T 开启预订：整车 27.88 万起、BaaS 17.08 万起**——12/19 NIO Day 发布后首个预订口径（昨日遗留定价项落地）
+- 规格落细：升格**中大型旅行车**（车长 5060mm/轴距 3050mm）、NT3.0 平台+全域 900V、全系标配 102kWh 宁德时代电池、CLTC 最高 805km、最低电耗 13.1kWh；三激光雷达+800万像素摄像头+**自研 9031 智驾芯片**+NWM 3.0 世界模型；2027 年 4 月交付
+- **五方合营公示**：上海市监局 12/10 公示（至 12/19）——奇瑞 20%/蔚来 20%/江淮 19%/合肥平台公司各 13%，纯电研发+供应链+工业软件（[[cross-oem-ev-consortium-2026]]）
+- 判断：27.88 万起（BaaS 17.08 万）= 30 万级旅行车市场锚点下探；9031 芯片+NWM 3.0 确认——NT3.0 代差修复（12/15 已录判断）的产品侧兑现进入预订验证
+

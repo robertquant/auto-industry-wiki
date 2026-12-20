@@ -1,10 +1,10 @@
 ---
 title: 跨车企纯电研发合营（2026）
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-20
 type: concept
 tags: [ecosystem, strategy, supply-chain, trend]
-sources: [raw/articles/2026-12-15-daily-digest.md, daily-news/2026-12-15-gasgoo-evening.md]
+sources: [raw/articles/2026-12-15-daily-digest.md, daily-news/2026-12-15-gasgoo-evening.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 跨车企纯电研发合营（2026）
@@ -32,3 +32,7 @@ sources: [raw/articles/2026-12-15-daily-digest.md, daily-news/2026-12-15-gasgoo-
 - 反垄断审批结果与另两家股东身份
 - 工业软件整合的具体标的（是否涉及采埃孚/Ansys 替代叙事）
 - 与奇瑞×天纳克（12/15 晚报）、理想×蔚来合作等近期供应链合作的关系
+## 2026-12-20 补充：上海市监局公示（12/10-12/19）（晚报）
+
+- **公示落地**：上海市监局 12/10 公示新设合营企业案（至 12/19）——奇瑞 20%/蔚来 20%/江淮 19%/两家合肥平台公司各 13%；主营纯电动乘用车技术研发、供应链管理等；2026 年 1 月三方协同创新框架协议的实体化落地
+- 判断：公示→反垄断审批→设立——「研发联盟」进入行政流程；安徽车企抱团补强产业链（[[chery]]、[[nio]]）；与央企重组（[[central-soe-restructuring-2026]]）构成两种整合路径

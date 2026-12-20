@@ -1,10 +1,10 @@
 ---
 title: 铃木 (Suzuki)
 created: 2026-05-27
-updated: 2026-11-01
+updated: 2026-12-20
 type: entity
 tags: [oem-jp, strategy, export, ev-tech]
-sources: [memory/2026-05-27.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-11-01-daily-digest.md]
+sources: [memory/2026-05-27.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 铃木 (Suzuki)
@@ -85,3 +85,8 @@ sources: [memory/2026-05-27.md, raw/articles/2026-10-12-daily-digest.md, raw/art
 ## 2026-11-01 补充：9 月印度零售份额跌破 40% 关口
 - **9 月零售份额 39.59%（跌破 40%）**（研判周报口径）——但失血主角是**塔塔（本土品牌，非中国品牌）**：比亚迪在印度仅 0.1%——「中国 EV 被政策性锁死」（[[japanese-india-strategy]]）的防守逻辑未被证伪，威胁来自本土对手而非中国
 - 判断：40% 心理关口失守 = Maruti 绝对统治的缓慢侵蚀开始；塔塔借混动/电动产品线蚕食，铃木的「混动优先」回应（10/12 已录 e-Sky）节奏是否够快待观察
+## 2026-12-20 补充：11 月销量 23.5 万辆、份额回升至 42.4%（研判周报口径）
+
+- **11 月马鲁蒂 235,478 辆（国内 192,021 + 出口 35,319）、市占率约 42.4%**——9 月 39.59% 低点后两连反弹（10 月 40.5%→11 月 42.4%），40% 关口「拉锯」延续
+- 印度 EV 侧：Tata 领跑（约 40% 份额），年初至 11/9 累计售 120,895 辆——威胁主角是塔塔的本土侵蚀而非中国品牌（[[forecast-tracker]] 研判2）
+- 判断：年末排灯节+GST 2.0 减税刺激延续，42.4% 反弹需打折看待——「崩塌」命题已死（依赖印度→成功），剩余命题只有「缓慢侵蚀」的长期叙事

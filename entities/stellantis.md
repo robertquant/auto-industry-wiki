@@ -1,10 +1,10 @@
 ---
 title: Stellantis (斯特兰蒂斯)
 created: 2026-09-09
-updated: 2026-12-18
+updated: 2026-12-20
 type: entity
 tags: [oem-eu, strategy, ecosystem]
-sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # Stellantis (斯特兰蒂斯)
@@ -201,3 +201,9 @@ sources: [raw/articles/2026-11-11-daily-digest.md, memory/2026-06-30.md, daily-n
 - **Stellantis 大股东（Exor 阿涅利家族）公开支持 CEO Filosa**，押注 **2027 年现金流转正**——新 CEO 的「止血叙事」获得资本背书，但与 12/11 已录欧洲份额 15.3%（Dataforce）的持续下滑形成时间赛跑（[[chinese-oem-export]] 蚕食语境）
 - **2027 年起欧系车型切换 LFP 电池**——11/3 已录「欧洲扩 LFP」的集团级确认：欧系入门电动车成本再战（[[ternary-vs-lfp-2026]]、[[catl]] 西班牙工厂绑定）
 - 判断：Filosa 路线 = 「2027 现金流转正（财务锚）+ LFP 降本（产品锚）」双锚——大股东背书换取 2027 前不再追加注资压力；与零跑合作（[[leapmotor-stellantis]]）同属「借中国供应链止血」逻辑（[[entry-ev-profit-crisis]]）
+
+## 2026-12-20 补充：考虑零跑 B10 挂欧宝品牌欧洲销售（研判周报）
+
+- **Stellantis 考虑零跑 B10 以欧宝品牌在欧洲销售+西班牙本地生产**——「联盟平台」从引入分销升级为**自有品牌委托中国技术**（品牌委托生产层级）
+- **岚图合资确认仍为 MOU 状态：5/20 签署超 7 个月未正式签约**——年底验证点大概率顺延 2027（[[lantu]]、[[forecast-tracker]] 研判4）
+- 判断：欧宝×零跑与岚图合资形成「两种路径」对照——Stellantis 更倾向「自有品牌×中国技术」而非「合资成立」；联盟平台的价值在贸易壁垒时代放大（[[leapmotor-stellantis]]、[[eu-hybrid-export-caps-2026]]）

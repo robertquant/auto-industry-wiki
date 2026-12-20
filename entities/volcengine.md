@@ -1,10 +1,10 @@
 ---
 title: 火山引擎
 created: 2026-06-06
-updated: 2026-12-18
+updated: 2026-12-20
 type: entity
 tags: [strategy, partnership, china, cockpit]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-06-06.md, memory/2026-06-10.md, memory/2026-06-19.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-06-06.md, memory/2026-06-10.md, memory/2026-06-19.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 火山引擎
@@ -109,3 +109,9 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily
 - **神龙汽车 × 火山引擎共研智能座舱**——法系合资座舱智能化外采主流化又一例
 - AI 日报（11/11）线索交叉验证：豆包大模型上车超 700 万辆（与既有口径一致）
 - 关联：[[saidou]]（字节生态）、[[cockpit-llm]]（座舱大模型格局）
+
+## 2026-12-20 补充：豆包座舱双擎版细节 + AIVA ME7 首搭（AI日报）
+
+- **豆包座舱助手「双擎版」细节**（12/16 FORCE 大会）：端云双引擎——简单指令端侧响应 <1 秒、复杂任务云端处理；**豆包大模型首次上车端侧**
+- **首搭 AIVA ME7**（[[aiva-me7]] 新建实体页）：20万+「具身智能 SUV」、赛力斯凤凰工厂（[[seres]]）、瞭望塔激光雷达、12/21「生命进化日」盲订
+- 判断：从云端 API 供应商升级为**端侧座舱基座**——字节上车战略从「卖模型」到「定体验」；座舱 Agent 量产首搭节点（[[cockpit-llm]] 语境）

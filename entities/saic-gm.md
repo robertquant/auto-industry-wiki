@@ -1,10 +1,10 @@
 ---
 title: 上汽通用 (SAIC-GM)
 created: 2026-08-06
-updated: 2026-10-22
+updated: 2026-12-20
 type: entity
 tags: [oem-cn, oem-us, joint-venture]
-sources: [daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md]
+sources: [daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 上汽通用 (SAIC-GM)
@@ -76,3 +76,9 @@ sources: [daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-
 - **中国连续 8 季度盈利、新能源占比超 60% 创新高**——合资续约至 2047（8/5 已录）后经营面持续验证（[[saic-gm]] 视角下的上汽通用）
 - **凯迪拉克 XT5 PHEV = 首款交付即搭载 Momenta R7 世界模型的豪华混动 SUV**（大众 ID.ERA 8X 同款方案，[[momenta]]）——从 Q3 交付 9,000 辆的燃油/轻混 XT5 扩展出 PHEV + 世界模型版本
 - 判断：「美国血统 + 中国智驾」已成高端品牌中国卖车的默认路径；智驾外包 [[momenta]] 成行业标准配方（[[foreign-automakers-chinese-ad]]）；通用把中国盈利再投资于回购而非新工厂——中国核心资产的利润奶牛定位固化（对照 [[tesla]] Q3 同期）
+## 2026-12-20 补充：别克至境 E7 插混出口韩国——「凯越轮回」（晚报）
+
+- **别克至境 E7 插混 12/15 上海临港装船发韩**：上汽通用别克首款出海高端新能源车
+- 技术：**逍遥架构**（合资车企首个中国团队主导研发）、真龙插混 Pro、CLTC 综合续航 1630km、韩国定价 4360-5299 万韩元
+- 「凯越轮回」：当年凯越原型来自韩国大宇，如今中国团队定义的架构反向输出韩国——合资价值从产能转向架构与产品定义输出（[[china-tech-reverse-export]]）
+- 判断：合资「中国团队主导研发→出口」样本——上汽通用从「技术承接端」向「创新策源地」（8/5 续约口径）的实质兑现

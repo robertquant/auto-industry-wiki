@@ -1,10 +1,10 @@
 ---
 title: 人形机器人产业 (Humanoid Robot Industry)
 created: 2026-08-09
-updated: 2026-12-18
+updated: 2026-12-20
 type: concept
 tags: [ai, trend, ecosystem]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 人形机器人产业 (Humanoid Robot Industry)
@@ -165,3 +165,9 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 ## 2026-12-06 补充：智元机器人数十亿融资（晚报）
 - **智元机器人完成数十亿元新一轮融资**——头部本体厂资本密度继续抬升（对照宇树 IPO 610 亿估值，已录）——具身智能「车企供应链外溢+资本化」双线验证（[[hesai]] 动力模组出货旁证、[[humanoid-talent-flow]]）
 - 判断：融资密度集中在头部（宇树/智元）——赛道资本从「广撒网」转向「头部集中」，2027 量产/商业化兑现是估值验收线（[[embodied-data-gap-2026]]）
+
+## 2026-12-20 补充：Q3 出货 1.6 万台「进厂未接班」+ PI 101 亿元融资（晚报）
+
+- **Counterpoint：Q3 全球人形机器人出货 1.6 万台、前三季度累计超 3.8 万台**——增量主要来自乐园/门店导览；工业现场落地集中上下料/搬运，多数项目处于「产训结合」小批量验证（一半干活、一半采数据）
+- **融资**：12/12-18 产业链披露 10 起融资，**Physical Intelligence 单轮 101 亿元领跑**——资金加速向头部集中
+- 判断：出货数字 ≠ 工业替代——「进厂未接班」验证具身商业化仍处数据采集期；资本向头部聚拢 = 赛道从「百花齐放」进入「头部淘汰」（[[physical-ai]] 语境）

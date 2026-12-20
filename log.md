@@ -2223,3 +2223,14 @@
 - 完整性校验：comm 输出为空 ✅（444 注册 = 444 文件，0 缺失）；今日新建页 wikilink 零断链 ✅；今日更新页新增链接全部有效（剩余 3 处 geely#银河/stepfun#与吉利深度绑定/zeekr-lynk-co-merger|领克 为历史遗留别名链接，非今日新增）
 - 未建页（单次提及未达阈值/已覆盖）：NIOBIKE 5（并入 nio，两轮生态单次事件）、Limera舱内激光雷达（并入 huajing-s-five-seats/huawei-auto 语境）、通快×德莎电芯激光剥离（12/18稿，供应链单次事件，已标注）、极星Formula 2030（并入 polestar 设计叙事）、Stellantis否认增资/大众Q3亏损（12/17-18已录）、奇瑞船队跟进（并入 roro-fleet-race-2026）、玛莎拉蒂四方合作召回联动（并入 zunjie）
 - 遗留：NIO Day ET5T定价与订单承接（30万+市场第二验证点）、尊界召回后江淮/华为后续应对、华境S五座版销量爬坡、A0纯电购置税退坡后单车利润——明日核实；研判验证周回顾（memory_search 403）下周重跑
+
+## [2026-12-20] ingest | 每日整理（研判验证周回顾补录 + 汽车AI日报 + 盖世晚报；ET5T预订落地 + 台积电车规工艺 + 欧宝×零跑B10 + AIVA ME7）
+- **补写 forecast-tracker 2026-12-20 周报**（今晨研判验证会话数据搜集后未落盘的待办）：研判2（马鲁蒂11月235,478辆/份额42.4%两连反弹——40%关口拉锯延续；Tata印度EV约40%份额/年初至11/9售120,895辆）、研判4（**确认MOU超7个月未正式签约——年底验证点顺延2027**；新信号：Stellantis考虑零跑B10挂欧宝品牌欧洲销售）、研判6（12月期货约85,160元/吨/现货8.5-8.8万——首次实盘企稳信号，准则15继续适用）、研判9（11月出口183,599/+34.3%、1-11月累计约193.6万/+61.4%）
+- 新建 raw/articles/2026-12-20-daily-digest.md（AI日报+晚报要点素材；晚报原文已在 daily-news/2026-12-20-gasgoo-evening.md）
+- 新建实体 2：**tsmc-auto-business**（台积电车规半导体业务：N7A/N5A量产DPPM<50、N3A 2026风险量产/2027上车、N4A年底就绪、N6A入车规家族、中国汽车电子四年复合增速超50%——车规先进制程供给方）、**aiva-me7**（AIVA品牌首款车：20万+具身智能SUV、赛力斯凤凰工厂、瞭望塔激光雷达、首搭豆包座舱双擎版[端侧<1秒]、12/21「生命进化日」盲订——豆包大模型首次上车端侧）
+- 更新实体页 13：nio（ET5T预订落地：27.88万/BaaS 17.08万、5060mm/3050mm中大型旅行车、NT3.0+全域900V、102kWh宁德、CLTC最高805km、三激光+自研9031+NWM 3.0、2027/4交付——昨日遗留定价项落地；五方合营公示）、volcengine（豆包座舱双擎版端云细节+AIVA ME7首搭）、seres（物理AI品牌AIROB：人形机器人超级工厂实岗/首款消费级四足12/17）、dongfeng（卢放任东风本田董事长+奕境增资55.2亿）、imjing-x9（运营主体增资1亿→55.2亿+5417%+首搭鸿蒙座舱HarmonySpace 6）、saic-gm（别克至境E7插混出口韩国：逍遥架构/真龙插混Pro/CLTC 1630km/4360-5299万韩元——凯越轮回）、chery（1-11月累计出口约193.6万/+61.4%）、suzuki（11月235,478辆/份额42.4%）、stellantis（欧宝×零跑B10+岚图合资MOU超7个月）、xiaopeng（香港研发中心落地科学园——九大研发中心成形）、li-auto（王兴减持1866万股/8.28亿港元）、horizon-robotics（星空6P+咖咖虾风云T9L量产上车+2026交付超500万颗/累计破1700万套/中高阶+5倍）、starry-sky-chip（星空6P上车细节：城堡隔离ASIL-D/8个月落地）
+- 更新概念页 5：advanced-node-capacity-2027（台积电车规工艺家族揭晓——先进制程恐慌对冲）、humanoid-robot-industry（Counterpoint Q3出货1.6万台「进厂未接班」+Physical Intelligence 101亿元融资领跑）、cross-oem-ev-consortium-2026（上海市监局12/10公示落地）、ai-testing-automation（工信部48项典型案例：座舱域控自动化测试、红旗ADAS验证42天→9.5天/人力-68%）、lithium-price-surge-2026（12月企稳信号）
+- 导航更新：index.md Last updated 2026-12-20；Total 444→**446**（entities 202→204）；新增 2 条目（tsmc-auto-business 芯片厂商 21→22、aiva-me7 产品/平台 39→40）；blurb 更新 13 条
+- 完整性校验：见下方 comm 输出（需确认空）；今日新建页与更新页 wikilink 自查无新增断链；**顺手修复 nio.md frontmatter 断行 bug**（`updated: 2026-12-19type: entity` 挤行，已拆分）
+- 未建页（单次提及未达阈值/已覆盖）：保隆科技全球化复盘（零部件单次事件）、王兴减持（并入 li-auto，资本事件单次）、ФF出售细节（12/16已录并入 faraday-future）、台积电细节（并入新建 tsmc-auto-business）、具身机器人进厂数据（并入 humanoid-robot-industry）
+- 遗留：AIVA ME7 12/21盲订结果（明日核实）、ET5T预订订单承接、风云T9L星空6P上市表现、欧宝×零跑B10官方确认

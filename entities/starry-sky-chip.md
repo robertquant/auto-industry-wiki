@@ -1,10 +1,10 @@
 ---
 title: 地平线星空芯片
 created: 2026-06-16
-updated: 2026-10-20
+updated: 2026-12-20
 type: entity
 tags: [chip, cockpit, adas, ai, platform]
-sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-09-24-daily-digest.md]
+sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 地平线星空芯片
@@ -64,3 +64,7 @@ sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/arti
 - [[snapdragon-8797]] - 高通旗舰竞品
 - [[byd-xuanji-a3]] - 比亚迪自研智驾芯片对比
 - [[storage-chip-surge-2026]] - 存储涨价（舱驾一体成本推手）
+## 2026-12-20 更新：星空 6P 量产上车风云T9L（晚报确认）
+
+- **风云T9L 全球首搭星空 6P**（奇瑞）：4 月技术发布→量产上车仅 **8 个月**；首创**城堡 Fortress 物理隔离**（智驾域 ASIL-D）；打破智驾/智舱分立架构，宣称 15 万级成本带来 50 万级整车智能体验
+- 判断：舱驾融合「发布→量产首搭」闭环以 8 个月节奏兑现——与高通 8797（[[snapdragon-8797]]）、黑芝麻 C1296（[[wudang-c1296]]）的竞争从纸面进入装机（[[cabin-drive-integration]]）

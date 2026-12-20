@@ -1,10 +1,10 @@
 ---
 title: 先进制程产能被AI芯片预订至2027
 created: 2026-09-22
-updated: 2026-11-25
+updated: 2026-12-20
 type: concept
 tags: [chip, supply-chain, trend, strategy]
-sources: [raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md]
+sources: [raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, daily-news/2026-11-25-gasgoo-evening.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 先进制程产能被AI芯片预订至2027
@@ -54,3 +54,9 @@ sources: [raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-09-26-daily
 - 2027 后先进产能是否随 AI 资本开支周期回落
 - 汽车芯片能否拿到 3nm/2nm 产能
 - 成熟制程国产替代的进度
+
+## 2026-12-20 补充：台积电车规工艺家族揭晓（AI日报/晚报）
+
+- **台积电车规工艺全景**：N7A/N5A 已大规模量产（DPPM < 50）、N3A（3nm 车规）2026 启动风险量产/2027 上车、**N4A 年底就绪**、N6A 纳入车规家族；中国汽车电子业务四年复合增速超 50%
+- 罗镇球「合规框架内稳定供给」表态——对冲 11 月美国收紧先进制程审查的供给恐慌（[[tsmc-auto-business]] 新建实体页）
+- 判断：先进制程恐慌被台积电侧对冲——车规产能窗口 = 2027 L3 量产（征程7系/车企自研芯片）的关键外部变量；「剩余产能里抢」的结构不变，但确定性边际改善

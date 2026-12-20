@@ -1,10 +1,10 @@
 ---
 title: AI自动化测试
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-12-20
 type: concept
 tags: [ai-software-engineering, ai-r-and-d, technology, quality]
-sources: [memory/2026-06-02.md]
+sources: [memory/2026-06-02.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # AI自动化测试
@@ -52,3 +52,8 @@ AI驱动的自动化测试系统，包括测试用例生成、缺陷检测、回
 - [[ai-software-engineering]] - 车企软件工程AI化
 - [[ai-testing-agent]] - AI自动化测试智能体
 - [[aidv]] - AI定义车辆范式
+## 2026-12-20 更新：工信部 48 项典型案例——座舱域控自动化测试入选（AI日报）
+
+- **座舱域控自动化测试系统入选工信部典型案例**：仿真→HIL→实车回灌闭环
+- 量化背书：**红旗 ADAS 验证周期 42 天→9.5 天、人力 -68%**
+- 判断：AI 测试从「工具提效」进入「工信部背书」——验证效率成为国家认可的竞争力维度（[[ai-in-automotive-rd]]、[[ai-testing-agent]] 语境）
