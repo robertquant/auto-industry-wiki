@@ -1,7 +1,7 @@
 ---
 title: 智能座舱供应商格局
 created: 2026-05-16
-updated: 2026-05-17
+updated: 2026-12-21
 type: concept
 tags: [cockpit, huawei-harmony, strategy, market-share]
 sources: [raw/articles/2026-05-16-cockpit-supplier.md]
@@ -88,3 +88,8 @@ sources: [raw/articles/2026-05-16-cockpit-supplier.md]
 - [[huawei-ads]] - 华为智驾方案
 - [[in-cabin-ai-agent]] - 座舱AI代理
 - [[megatronix]] - 镁佳科技，未进前十的方案商
+## 2026-12-21 补充：座舱域控渗透率破 54%——但端侧大模型标配率仅 26%（AI日报）
+
+- **2026 年 1-10 月座舱域控前装标配 799.57 万辆、渗透率 54.44%（+14.03pct）**——域控成为座舱主流架构（对照页首 Q1 供应商格局）
+- **结构性落差**：端云协同大模型标配率仅 **26%**；**7B 以上端侧大模型落地车型占比不足 1%**——瓶颈是端侧算力与成本，多数「大模型座舱」仍在云端跑（[[cockpit-llm]]）
+- 判断：域控渗透率过半 ≠ 智能化兑现——54% 与 1% 的落差 = 2027 座舱竞争主战场；谁能把 7B 端侧成本打下来谁拿话语权（[[aiva-me7]] 豆包端侧首搭、[[snapdragon-8787]] 端侧算力平台对照）

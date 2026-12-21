@@ -1,7 +1,7 @@
 ---
 title: 火山引擎
 created: 2026-06-06
-updated: 2026-12-20
+updated: 2026-12-21
 type: entity
 tags: [strategy, partnership, china, cockpit]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-06-06.md, memory/2026-06-10.md, memory/2026-06-19.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, memory/2026-11-08.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
@@ -115,3 +115,8 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily
 - **豆包座舱助手「双擎版」细节**（12/16 FORCE 大会）：端云双引擎——简单指令端侧响应 <1 秒、复杂任务云端处理；**豆包大模型首次上车端侧**
 - **首搭 AIVA ME7**（[[aiva-me7]] 新建实体页）：20万+「具身智能 SUV」、赛力斯凤凰工厂（[[seres]]）、瞭望塔激光雷达、12/21「生命进化日」盲订
 - 判断：从云端 API 供应商升级为**端侧座舱基座**——字节上车战略从「卖模型」到「定体验」；座舱 Agent 量产首搭节点（[[cockpit-llm]] 语境）
+
+## 2026-12-21 补充：ME7 首搭落地确认 + 端侧执行细节（AI日报）
+
+- **AIVA ME7 今日上海发布 + 盲订**——豆包座舱双擎版首搭量产落地（[[aiva-me7]]）；端侧细节：车端实时意图 + 云端复杂推理分端执行（「开按摩再去接孩子」）、上千整车原子能力统一调度
+- 判断：字节「不持股只供脑」模式首个整车项目兑现——端侧座舱基座从发布会叙事进入量产验证（[[cockpit-llm]] 语境）；2027.7.1 强标（GB 44721-2026）前，7B 端侧成本战（[[ai-testing-automation]] 语境）是豆包 vs 华为鸿蒙的下一个战场

@@ -1,7 +1,7 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-12-08
+updated: 2026-12-21
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
@@ -301,3 +301,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 ## 2026-12-06 更新：B10 萨拉戈萨投产 + 欧洲年底 500 家网点（晨报）
 - **B10 已在西班牙萨拉戈萨工厂投产**（[[stellantis]] 合作产线落地）；**欧洲年底网点目标 500 家**——渠道本地化与产能本地化同步完成（[[eu-hybrid-export-caps-2026]]）
 - 判断：零跑欧洲从「产品进入」转向「体系进入」——B 系三款（B10/B05/B03，12/5 已录）铺开 + 500 网点 = 2027 配额终裁前的欧洲本地化样板（[[eu-industrial-accelerator-act]]）
+
+## 2026-12-21 补充：马德里工厂拟转手零跑国际（晨报）
+
+- **马德里工厂拟转手零跑国际**（晨报口径）——Stellantis 西班牙产能向零跑体系转移（B10 萨拉戈萨 CKD 投产 12/6 已录后的产能整合第二步）；**11 月交付 11.18 万、全球累计破 200 万台**
+- **海外毛利 18-20% 验证「借船出海」模型**（[[stellantis]] 渠道语境）
+- 判断：三年毛利约定重谈判是 2027 关键变量——产能转移加深绑定后，零跑对 Stellantis 渠道依赖与议价权博弈并存（[[eu-hybrid-export-caps-2026]] 配额语境）

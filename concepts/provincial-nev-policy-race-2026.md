@@ -1,7 +1,7 @@
 ---
 title: 省市智能网联产业政策竞赛（2026）
 created: 2026-12-06
-updated: 2026-12-18
+updated: 2026-12-21
 type: concept
 tags: [policy, trend]
 sources: [raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
@@ -37,3 +37,7 @@ sources: [raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily
 - [[fifteen-five-plan]] - 行业「十五五」规划（顶层框架）
 - [[sanjin-access-management-2026]] - 中央准入制度（同一政策窗口）
 - [[l3-mass-production-2026]] - 政策受益的产业化主线
+## 2026-12-21 补充：工信部 2026 新能源安全隐患排查（晚报）
+
+- **工信部开展 2026 新能源汽车安全隐患排查**：电池系统 + 组合驾驶辅助功能安全两大专项——监管从准入（[[sanjin-access-management-2026]]）延伸到存量车辆安全（对照 [[zunjie-brake-pedal-controversy]] 召回闭环）
+- 判断：智驾功能安全纳入年度排查 = 2027.7.1 强标（GB 44721-2026）前的监管预演（[[l3-mandatory-standard]]、[[l3-mass-production-2026]] 语境）

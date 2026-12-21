@@ -1,7 +1,7 @@
 ---
 title: 元戎启行 (DeepRoute.ai)
 created: 2026-08-18
-updated: 2026-09-28
+updated: 2026-12-21
 type: entity
 tags: [tier1, adas, ai, chip]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-18.md]
@@ -70,3 +70,9 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-18.md]
 - 探索「端到端量产车跑 Robotaxi」——把智驾量产能力与 L4 运营场景打通
 - 相关：[[qualcomm-auto]]、[[weRide]]、[[pony-ai]]
 
+
+## 2026-12-21 更新：AIVA ME7 智驾供应商——客户端多元化拐点（AI日报）
+
+- **AIVA ME7（12/21 上海发布盲订）智驾方案由元戎启行供应**——AIVA 不选华为乾崑、选元戎（[[aiva-me7]]）；元戎客户从零跑（A10 月销 2.6 万+）扩至字节系新品牌
+- 判断：AIVA 智驾选型 = 「成本 + 可控性」博弈样本——字节生态自选供应商而非绑定华为全家桶；元戎 VLA 方案（[[vla-world-model]]）首次进入 20万+ 轿跑 SUV 价位，与华为乾崑（[[huawei-auto]]）正面竞争加剧
+- 风险缓解：客户集中度（零跑单一）问题实质改善——「待观察」清单第一项落地

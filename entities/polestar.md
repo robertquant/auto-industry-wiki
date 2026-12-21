@@ -1,7 +1,7 @@
 ---
 title: 极星 (Polestar)
 created: 2026-11-16
-updated: 2026-12-10
+updated: 2026-12-21
 type: entity
 tags: [oem-eu, strategy, vehicle]
 sources: [raw/articles/2026-11-16-daily-digest.md, memory/2026-11-15.md, concepts/polestar-us-ban-2026.md]
@@ -30,3 +30,7 @@ sources: [raw/articles/2026-11-16-daily-digest.md, memory/2026-11-15.md, concept
 - [[geely]] - 控股股东（吉利体系高端出海棋子）
 - [[volvo]] - 前母公司/同系品牌（吉利系双品牌对照）
 - [[porsche]] - 豪华品牌中国市场下滑对照组
+## 2026-12-21 补充：一代 P2 停产——累计交付 20 万+（晨报）
+
+- **一代极星 P2 停产**（累计交付 20 万+）——品牌首款走量车型谢幕；后续资金靠吉利输血（[[geely]]），**釜山产 P4 规避地缘风险**（[[polestar-us-ban-2026]] 美国禁令下的产能绕行）
+- 判断：P2 停产 = 极星「欧洲转身」路线（12/9-10 已录）的产品侧收尾——美国市场归零后完全押注欧洲 + 吉利体系输血（[[volvo]] 同系对照）

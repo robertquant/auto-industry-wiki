@@ -1,7 +1,7 @@
 ---
 title: 全球动力电池格局 (2026)
 created: 2026-08-06
-updated: 2026-12-09
+updated: 2026-12-21
 type: concept
 tags: [battery, supply-chain, trend, oem-cn, oem-kr]
 sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-10-12-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md]
@@ -162,3 +162,8 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, daily-news/2026-08-06-ga
 ## 2026-12-09 补充：SNE 海外口径——中国 6 企份额升至 57.2%（晚报）
 - **1-10 月海外（不含中国）动力电池装车 488.3GWh（+28.4%）**；宁德/比亚迪/国轩/蜂巢/中创新航/亿纬 6 家中企合计 279GWh、份额从 44.3% 升至 **57.2%**；亿纬 +222.2% 居增速首位；非中国 LFP 占比 16.6%→29.6%；SK On -16.8%、三星 SDI -32.3%
 - 判断：海外份额扩张 vs 建厂遇阻（[[overseas-battery-plant-headwinds-2026]]）同框——中国电池「份额在涨、产能落地在难」，韩系失守份额的同时，特朗普关税墙内 LG 北美产能是唯一反制筹码（[[lg-energy-solution]]、[[north-america-ev-trade-barriers-2026]]）
+
+## 2026-12-21 补充：11 月装车 123.3GWh——铁锂占比 88.2%（晚报）
+
+- **11 月动力电池装车 123.3GWh**；磷酸铁锂占比 **88.2%**——铁锂主导地位再强化（[[fifth-gen-lfp-battery]]、[[gen-2-blade-battery]] 语境）
+- 判断：铁锂 88% 稳态 = 成本竞争主线延续（[[battery-white-box]]）；出口破千万辆（[[chinese-oem-export]]）带动海外铁锂渗透（12/9 已录海外 LFP 16.6%→29.6%）是下一增量

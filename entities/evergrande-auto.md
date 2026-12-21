@@ -1,7 +1,7 @@
 ---
 title: 恒大汽车 (Evergrande Auto)
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-21
 type: entity
 tags: [oem-cn, strategy, controversy, trend]
 sources: [daily-news/2026-12-14-gasgoo-evening.md, memory/2026-12-14.md]
@@ -32,3 +32,7 @@ sources: [daily-news/2026-12-14-gasgoo-evening.md, memory/2026-12-14.md]
 - [[faraday-future]] - 美股退市清算对照
 - [[leapmotor]] - 头部盈利样本对照
 - [[china-ev-warring-states]] - 行业淘汰赛语境
+## 2026-12-21 补充：媒体「新能源清账」并列口径复述确认（晚报）
+
+- **12/21 晚报将恒大汽车与 FF 并列报道**：「FF 出售整车业务退出造车、恒大汽车港股上市地位同日取消」——系媒体复述 12/14 已录除牌事件，与 [[faraday-future]] 构成「清账双样本」叙事再次确认；无新事实增量
+- 后续观察：除牌后资产处置（1.82 亿资产 vs 327 亿负债）与电池/NEVS 转型路径执行

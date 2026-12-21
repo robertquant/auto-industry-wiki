@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-20
+updated: 2026-12-21
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
@@ -326,3 +326,8 @@ sources: [raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-da
 - **五方合营公示**：上海市监局 12/10 公示（至 12/19）——奇瑞 20%/蔚来 20%/江淮 19%/合肥平台公司各 13%，纯电研发+供应链+工业软件（[[cross-oem-ev-consortium-2026]]）
 - 判断：27.88 万起（BaaS 17.08 万）= 30 万级旅行车市场锚点下探；9031 芯片+NWM 3.0 确认——NT3.0 代差修复（12/15 已录判断）的产品侧兑现进入预订验证
 
+
+## 2026-12-21 补充：山东换电县县通 + 全国万站（晚报）
+
+- **蔚来山东换电「县县通」完成 + 全国换电站突破 1 万座**——换电网络从城市下沉县域（[[nev-battery-swap]]；对照 [[catl]] 巧克力换电生态）
+- 判断：万站节点 = 换电「网络密度」叙事里程碑；与 ET5T 走量（12/19-20 已录）互为支撑——换电基建是蔚来 2027 量增的配套前提（[[new-forces-landscape-2026]]）

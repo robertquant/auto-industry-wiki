@@ -1,7 +1,7 @@
 ---
 title: 车企AI研发应用
 created: 2026-06-30
-updated: 2026-12-15
+updated: 2026-12-21
 type: concept
 tags: [ai, autonomous-driving, smart-cockpit]
 sources: [memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-08-18.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -166,3 +166,9 @@ AI重塑汽车研发全链条——代码生成、测试、数据闭环。代码
 - **Vector 中国技术周（10.13-16）**：AI Agent 渗透研发全链路（测试工具链厂商视角，[[vectorcast-2026]]）
 - **法雷奥 anSWer 宣称「开发周期缩短至数月」**（见 [[valeo]]）——营销含量偏高，缺量化基线
 - **长安智能化累计投入 225 亿/7500 人/日均 330 万公里仿真**（[[changan]]）——同周多个信源印证 AI 工程化进入价值兑现期（[[ai-engineering-2026]]）
+
+## 2026-12-21 补充：AI 工程化量化数据——研发周期腰斩（AI日报）
+
+- **研发周期 36 个月+ → 约 18 个月**；虚拟试车场日仿真超百万公里；端到端验证样车数 -10%；全自动测试效率 +60%、故障诊断 +80%
+- **两大边界未破**：① 点云/毫米波仿真精度不足——感知仿真仍是短板；② 缺乏第三方统一基准——各家自证无公信刻度
+- 判断：智能化主战场从「能不能」转向「工程化与成本」（[[ai-testing-automation]] 12/20 工信部 48 例语境延续）；仿真精度与第三方基准 = 2027 年 AI 研发基建的开放命题（[[l3-mass-production-2026]] 强标窗口）

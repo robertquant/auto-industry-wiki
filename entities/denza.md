@@ -1,7 +1,7 @@
 ---
 title: 腾势（Denza）
 created: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-21
 type: entity
 tags: [oem-cn, vehicle, export, strategy]
 sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md]
@@ -40,3 +40,7 @@ sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily
 
 - **腾势 Z9GT 澳洲开启预定**：115,990 澳元（约 50.2 万人民币），仅推三电机四驱 Performance 版（三电机独立驱动 + 后轮独立转向 + 超千匹马力），预计 2027 年 2 月首批交付
 - 判断：Z9 GT 出海澳洲 = 比亚迪高端产品加速打入右舵发达国家市场（对照 [[lantu]] 梦想家9右舵香港 12/16 已录）——腾势承担比亚迪体系「海外高端定价」测试职能（[[chinese-oem-export]] 高端线出海语境）
+## 2026-12-21 补充：腾势 Z 纽北纪录——量产电车新标杆（晚报）
+
+- **腾势 Z 纽北圈速 6 分 50 秒 964，创量产电车纪录**（晚报口径）——比亚迪技术旗舰的纽北验证（对照 [[xiaomi-auto]] SU7 Ultra 纽北赛道套件 11/26 已录、[[mercedes-benz]] 纽北性能谱系）
+- 判断：纽北纪录 = 腾势从「技术堆料换量」（N8 已录语境）延伸「性能图腾」叙事——高端品牌需要赛道锚点；与 Z9 GT 澳洲预定（12/16 已录）构成腾势性能矩阵（[[fangchengbao-ti9]] 双子星扩展）
