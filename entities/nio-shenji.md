@@ -1,10 +1,10 @@
 ---
 title: 蔚来神玑NX9031芯片
 created: 2026-06-12
-updated: 2026-09-26
+updated: 2026-12-22
 type: entity
 tags: [nio, chip, autonomous-driving, world-model]
-sources: [memory/2026-06-12.md, memory/2026-06-13.md, raw/articles/2026-09-26-daily-digest.md]
+sources: [memory/2026-06-12.md, memory/2026-06-13.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 蔚来神玑NX9031芯片
@@ -73,10 +73,15 @@ sources: [memory/2026-06-12.md, memory/2026-06-13.md, raw/articles/2026-09-26-da
 | 国产供应商 | [[horizon]] 征程6P（560 TOPS） |
 | 国际供应商 | [[nvidia]] Orin X、Thor |
 
+## 2026-12-22 更新：神玑科技拆分独立外供（AI日报）
+- **神玑科技拆分独立，对外供应**——蔚来自研芯片从「自用」转「外供」，与 09/26 已录「累计交付 25 万颗」同框：自研芯片规模化后进入商业化变现阶段
+- 判断：神玑外供 = 蔚来「自研芯片从成本项转收入项」的第三业务线（对照 [[xpeng-chip-external-supply]] 图灵外供、[[yinwang]] 引望模式）——车企自研芯片「外供变现」成为 2026 年末国产智驾芯片集中量产的主线之一（[[auto-chip-competitive-landscape]]）
+
 ## 关联实体
 
 - [[nio]] - 母公司
 - [[horizon]] - 竞品
+- [[xpeng-chip-external-supply]] - 同期芯片外供模式（图灵）
 - [[li-auto-m100]] - 同期自研芯片
 - [[byd-xuanji-a3]] - 同期自研芯片
 - [[world-model]] - 蔚来世界模型NWM

@@ -1,10 +1,10 @@
 ---
 title: 地平线星空芯片
 created: 2026-06-16
-updated: 2026-12-20
+updated: 2026-12-22
 type: entity
 tags: [chip, cockpit, adas, ai, platform]
-sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
+sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 地平线星空芯片
@@ -67,4 +67,7 @@ sources: [memory/2026-06-16.md, raw/articles/2026-06-18-ai-panorama.md, raw/arti
 ## 2026-12-20 更新：星空 6P 量产上车风云T9L（晚报确认）
 
 - **风云T9L 全球首搭星空 6P**（奇瑞）：4 月技术发布→量产上车仅 **8 个月**；首创**城堡 Fortress 物理隔离**（智驾域 ASIL-D）；打破智驾/智舱分立架构，宣称 15 万级成本带来 50 万级整车智能体验
-- 判断：舱驾融合「发布→量产首搭」闭环以 8 个月节奏兑现——与高通 8797（[[snapdragon-8797]]）、黑芝麻 C1296（[[wudang-c1296]]）的竞争从纸面进入装机（[[cabin-drive-integration]]）
+
+## 2026-12-22 更新：星空获比亚迪定点（AI日报）
+- **「星空」舱驾融合芯片（650 TOPS/5nm/首创安全物理隔离）获比亚迪定点**——继 12/20 风云 T9L 首搭后，旗舰舱驾融合方案再获比亚迪这一最强自主客户（[[byd]]）；比亚迪自研璇玑（[[byd-xuanji-a3]]）与外购地平线星空/征程双供应并行走量（[[auto-chip-competitive-landscape]]）
+- 判断：星空「首个量产（风云T9L）+ 最强客户（比亚迪）」双定点落地，舱驾融合竞争（对照 [[snapdragon-8797]]、[[wudang-c1296]]）从方案端进入客户兑现端（[[cabin-driving-fusion]]、[[cabin-drive-integration]]）

@@ -1,7 +1,7 @@
 ---
 title: 小鹏汽车 (XPeng)
 created: 2026-08-09
-updated: 2026-10-20
+updated: 2026-12-22
 type: entity
 tags: [oem-cn, ev-tech, adas, ai, vehicle]
 sources: [daily-news/2026-08-09-gasgoo-evening.md, memory/2026-08-09.md, auto-industry/forecast-tracker.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md]
@@ -189,3 +189,7 @@ sources: [daily-news/2026-08-09-gasgoo-evening.md, memory/2026-08-09.md, auto-in
 - **当选 UNECE TF-ESRI 秘书长（首家中国企业）**：小鹏从「智驾出海」跨入「标准制定」——联合国欧洲经济委员会智驾法规话语权一步（[[un-autonomous-driving-regulation-2026]]）
 - **发布 XPENG AI ENGINEERING 开放平台**：AI 工程能力对外输出——与大众合作（[[volkswagen]]）之后的平台化变现延伸
 - **分体式飞行汽车年内批量交付、全球订单超 7,000**（[[flying-car-race-2026]]）
+
+## 2026-12-22 更新：图灵获大众量产定点——双图灵 1500 TOPS（AI日报）
+- **图灵芯片获大众量产定点**（大众行云智行「双图灵」1500 TOPS）——从 09/26 已录「获大众定点」升级为**量产定点**，外供兑现路线进一步坐实（[[xpeng-chip-external-supply]]）
+- 判断：双图灵 1500TOPS 的量产定点 = 小鹏「芯片+AI+智驾」整包外供模式（12/02 已录顾宏地图灵外供，[[xpeng-chip-external-supply]]）进入大众量产通道；与蔚来神玑外供（[[nio-shenji]]）、比亚迪璇玑量产（[[byd-xuanji-a3]]）共同细化国产智驾芯片「外供变现」主线（[[auto-chip-competitive-landscape]]）

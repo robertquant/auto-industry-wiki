@@ -1,10 +1,10 @@
 ---
 title: 璇玑A3芯片
 created: 2026-06-04
-updated: 2026-12-03
+updated: 2026-12-22
 type: entity
 tags: [byd, chip, adas, self-develop]
-sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory/2026-07-05.md, raw/articles/2026-10-31-daily-digest.md]
+sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory/2026-07-05.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 璇玑A3芯片
@@ -90,3 +90,7 @@ sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory
 ## 2026-12-03 更新：120km/h L3 批量路测核心算力（AI日报）
 - **比亚迪 12/2 启动 120km/h L3 批量路测，璇玑 A3 为核心算力**（腾势 N9 天神之眼方案，[[byd]]）——「国产 4nm + 全栈自研算法 + 整车架构」组合首次批量实测，十重冗余覆盖感知/算力/控制/执行
 - 判断：「自研芯片不是 PPT」进入验证里程竞赛（[[l3-mass-production-2026]]）；对照 Waymo 自研 5nm ASIC（[[waymo]]），中美头部玩家同周把「自研算力」摆上桌（[[autonomous-driving-chips]]）
+
+## 2026-12-22 更新：璇玑A3 量产确认（AI日报）
+- **璇玑A3（4nm）量产**——继 12/03 已录「120km/h L3 批量路测核心算力」后，量产状态坐实，自研智驾芯片进入规模装车阶段（[[byd]]、[[auto-chip-self-develop]]）
+- 判断：璇玑A3 量产 + 12 月 L3 路测 = 比亚迪「自研芯片 + 全栈算法 + 整车架构」闭环进入量产验证期，与蔚来神玑（[[nio-shenji]]）、小鹏图灵（[[xpeng-chip-external-supply]]）共同构成 2026 年末国产智驾芯片集中量产浪潮（[[auto-chip-competitive-landscape]]）

@@ -1,10 +1,10 @@
 ---
 title: 城市 NOA 渗透率突破 15%
 created: 2026-05-30
-updated: 2026-12-16
+updated: 2026-12-22
 type: concept
 tags: [adas, city-noa, penetration-rate, data]
-sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-12-01-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-panorama.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 城市 NOA 渗透率突破 15%
@@ -79,3 +79,7 @@ sources: [raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-05-30-ai-pa
 - **2026前三季城市 NOA 第三方方案合计占 51.9%，反超车企自研的 48.1%**——第三方从「补充选项」（12/1 已录 31.6% 升至第二）到「过半主力」，一个季度内完成质变
 - **第三方内部格局**：Momenta 累计份额 27.8%（第一名）、[[qingzhou]] 轻舟 26.3%（第二）——轻舟小时级开城 L4 无图方案（12/16 已录）是份额跃升的技术支撑
 - 判断：第三方过半是分水岭——「车企自研叙事」含金量是明年估值最大的雷（[[adas-self-develop]] 分层评估）：自研口径 vs 供应商交付的差异将经受财报与事故责任双重检验（[[adas-liability-guarantee]]）；第三方头部（Momenta/轻舟）确定性受益（[[momenta]]/[[qingzhou]]）
+
+## 2026-12-22 更新：城市 NOA 渗透破 25%、单月装配率 5 月 25.7%（AI日报）
+- **城市 NOA 渗透破 25%、单月装配率 5 月 25.7%**——与既有口径（08 月 27.9% 装机渗透、09 月 18%+ 城区、蓝皮书 H1 37.4%）并存：25.7% 为「单月装配率」口径（5 月），属不同统计维度，需按口径对账（[[city-noa]]）
+- 判断：单月装配率趋近 25% + 渗透突破 = 城市 NOA 从「15% 门槛」（页首）进入「四分之一车主」规模带；为 L3 量产元年（[[l3-mass-production-2026]]）提供用户规模的实证基础（[[adas-self-develop]]、[[auto-chip-competitive-landscape]]）

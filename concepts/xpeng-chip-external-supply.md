@@ -1,10 +1,10 @@
 ---
 title: 小鹏图灵芯片对外供应（智驾技术外供模式）
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-22
 type: concept
 tags: [chip, strategy, adas, ecosystem, trend]
-sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-daily.md]
+sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-daily.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 小鹏图灵芯片对外供应
@@ -24,9 +24,13 @@ sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-dai
 3. **大众的双重身份**：既采用小鹏芯片、又是小鹏合资出海对象（反补贴关税语境，[[china-tech-reverse-export]]）——外资车企成为中国智驾技术栈的确定性买家，反向输出从智驾方案（[[momenta]]/[[huawei-ads]]）延伸到自研芯片
 4. **观察点**：对外供应交易披露节奏、非车企客户（机器人）落地案例、与英伟达域控份额（[[auto-chip-competitive-landscape]]）的挤压关系
 
+## 2026-12-22 更新：图灵获大众**量产**定点——双图灵 1500 TOPS（AI日报）
+- **大众量产定点**落地（大众行云智行「双图灵」1500 TOPS）——从 12/02「大众已采用小鹏芯片」升级为**量产定点**，外供模式从「定点/采用」进入「量产通道」
+- 判断：双图灵 1500TOPS 量产定点 = 小鹏「芯片+AI+智驾」整包外供的首个规模化兑现样本；「客户=竞争对手」先天矛盾在非直接竞争方（大众）身上被消化，验证 12/02 本页判断一的落地路径（对照 [[nio-shenji]] 神玑拆分外供、[[byd-xuanji-a3]] 璇玑量产）
+
 ## 相关概念
 - [[xiaopeng]] - 小鹏实体页（芯片外供的供应方）
 - [[yinwang]] - 华为引望（模式对标）
 - [[auto-chip-self-develop]] - 车企自研芯片全景
-- [[volkswagen]] - 首个外部客户
+- [[volkswagen]] - 首个外部客户（量产定点）
 - [[china-tech-reverse-export]] - 中国技术反向输出（宏观框架）

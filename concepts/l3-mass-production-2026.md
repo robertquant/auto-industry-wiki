@@ -1,10 +1,10 @@
 ---
 title: 2026年L3量产元年
 created: 2026-06-01
-updated: 2026-12-09
+updated: 2026-12-22
 type: concept
 tags: [policy, adas, trend, prediction]
-sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
+sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-panorama.md, memory/2026-06-09.md, memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-06-18-ai-panorama.md, raw/articles/2026-07-07-daily-topics.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-22-daily-digest.md]
 ---
 
 # 2026年L3量产元年
@@ -135,3 +135,7 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-06-01-ai-pa
 ## 2026-12-09 补充：外资退、中国进——L3 竞速的路线分化定局（AI日报）
 - **奔驰收缩**：美版 S 级砍 Drive Pilot L3、CTO 认错、跳过 L3 转 L4（[[mercedes-benz]]）——L3 量产先行者自我否定，外资 L3 商业化短期退场
 - 中国侧本周继续加注：奥迪 E7X 上海 L3 路测牌照（12/7 已录）+ GB 47955 生效路径落定（12/8 已录）+ 高工口径 NOA 渗透率 34.2%——「外资退中国进」从叙事变格局（[[eu-cn-l3-divergence-2026]]）
+
+## 2026-12-22 更新：首批准入 + 六城试点——「L3 量产元年」进入规模化验证（AI日报）
+- **L3 量产元年**确认：深蓝 SL03（[[deepal]]）/ 极狐阿尔法 S6（[[baic]]）**首批准入** + **六城试点**——从 06 月「首批准入许可」细化到「准入车企+试点城市」双落地（[[changan]]）
+- 判断：首批准入 + 六城试点 = L3 从「牌照竞速」（09 月已录）进入「区域规模化验证」，直接衔接 2027.7.1 强制国标（[[l3-mandatory-standard]]、[[sanjin-access-management-2026]]）；城市 NOA 渗透破 25%（[[city-noa-penetration]]）为其提供规模前提
