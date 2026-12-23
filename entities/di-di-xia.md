@@ -1,7 +1,7 @@
 ---
 title: 迪迪虾 (BYD Super Agent)
 created: 2026-09-24
-updated: 2026-09-24
+updated: 2026-12-23
 type: entity
 tags: [oem-cn, cockpit, ai, system, ecosystem]
 sources: [raw/articles/2026-09-24-daily-digest.md]
@@ -21,6 +21,12 @@ sources: [raw/articles/2026-09-24-daily-digest.md]
 | 代表能力 | 跨应用自动执行（如「订酒店 + 导航」一次指令闭环） |
 | 首发车型 | 腾势 N8L |
 | 发布时间 | 2026-09-14 |
+
+## 2026-12-23 补充：升级为整车级 Agent——打通座舱+驾驶域（汽车AI日报）
+
+- **腾势 N8L 首搭「迪迪虾」整车级 Agent（打通座舱+驾驶域去执行）**——从 9/14 已录的「跨应用（阿里生态 App）」升级为「**跨域（座舱+驾驶）**」执行：Agent 不再只调 App，而是能调动整车驾驶域能力（[[cabin-drive-integration]]、[[vehicle-computing-agent]]）
+- 座舱 Agent 量产同期多点开花：魏牌 V9X 双 VLA 舱驾一体自然语言控车（[[wey]]）、火山豆包座舱双擎版（[[volcengine]]/[[aiva-me7]]）——**争夺从「大模型上车」转向「Agent 创造真实价值」**（[[in-cabin-ai-agent]]、[[cockpit-ai-evolution]]）
+- 判断：迪迪虾跨域执行 = 比亚迪「整车智能体」叙事的关键一步——与 [[dicore]]（迪迪虾执行层/中间件）呼应：真正护城河在整车总线控制权，跨域 Agent 才能兑现（[[cockpit-ai-barrier-layering]]）
 
 ## 判断
 - **从「聊天」到「执行」**：迪迪虾的关键不是语音交互，而是 Agent 直驱 App 完成任务——把座舱 AI 从问答升级为「数字员工」，与 [[cockpit-llm]] 的「Agent 终局 = 可信执行」判断一致。

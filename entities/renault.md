@@ -536,6 +536,13 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **雷诺 CEO 与法国政府就「欧洲制造」正面交锋公开化**：产业政策 vs 成本竞争力（12/6 致函欧盟已录；今日口径升级为公开交锋）——政策博弈进入二阶段（[[eu-industrial-accelerator-act]]）
 - 判断：futuREady 最务实一步 = 把空置产能与渠道租给吉利——渠道复用 + 平台共享成为中国车企出海第三路径（[[chinese-oem-export]]）
 
+## 2026-12-23 补充：Clio Rally5 开放订购 + R5 Turbo 3E×Protean 轮毂电机（晨报）
+
+- **Clio Rally5 12/17 宣布 2027 年 1 月开放订购**、按法国锦标赛节奏交付——雷诺赛车民用化/赛事入门矩阵动作
+- **R5 Turbo 3E 与 Protean Electric 轮毂电机合作**（Vienna Motor Symposium 披露，Alpine CEO 确认）——量产性能图腾采用轮毂电机方案，卡位电驱差异化技术路线（[[dual-rotor-motor]]）
+- 电动化双支柱策略重申：**100% 混动 + 100% 纯电**（对照 [[horse-powertrain]] 吉利合资语境）
+- 判断：R5 Turbo 3E（性能图腾+轮毂电机）与 Clio Rally5（赛事走量）= 雷诺在平价矩阵之外的「性能/赛事」双延伸——用技术叙事补成本竞争短板（[[entry-ev-profit-crisis]]、[[renault]] 双支柱战略）
+
 ## 2026-12-14 更新：5 Turbo 3E 量产官宣 + R5 获英国年度电动车（晨报）
 
 - **雷诺官宣量产 5 Turbo 3E**（12/13）：性能图腾从概念走向量产——情怀 IP 电动化收尾动作（巴黎车展首秀后定档，[[2026-paris-auto-show]]）
