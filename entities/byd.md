@@ -1,10 +1,10 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-18
+updated: 2026-12-26
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
@@ -20,6 +20,12 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily
 - **投资者关系活动记录：欧洲闪充网络提速**——目标 **2027 年底前在 30 多个国家建成闪充网络**，配「闪充中国」2026 年底 2 万座（[[ultra-fast-charging]]）——充电基建从国内（漠河 12/8 已录）向海外复制，出海卖车与补能基建同步落地（[[chinese-oem-export]]）
 - 晨报口径：汉 DM-i 新款推出——王朝网走量基盘季度性刷新（[[byd-han]]）
 - 判断：闪充网络海外化 = 比亚迪把补能基建做成出海软实力（对照 [[yianqi]] 豪华超充网、[[catl]] 巧克力换电出海）——欧洲反攻不只靠塞格德产能（[[byd-hungary-factory]]），充电体验是第二战场
+
+## 2026-12-26 补充：「闪充中国」第 3000 座高速闪充站落成——正面对垒宁德超换一体（晚报）
+
+- **12/26 吉林落成「闪充中国」第 3000 座高速闪充站**——借**自身储能业务**在高速服务区骨干站点配置**双枪闪充桩**，在加速国内高速网建设的同时，与**宁德时代超换一体站**正面竞争（[[catl]]、[[battery-swap-vs-ultra-fast-charging]]）
+- 补能网络进入「**双雄肉搏**」：比亚迪闪充（储能+双枪）vs 宁德超换一体站——闪充/换电路线之争在高速干线加速定型（[[ultra-fast-charging]]）；基调从「建站」转向「在特定场景（高速/干线）正面碰撞」
+- 判断：3000 座高速站 = 比亚迪把「储能业务」复用为补能基建技术底座，成本摊薄路径领先（对照宁德超换一体站以换电标准为主轴）；高速对称场景是闪充 vs 换电的决胜战场
 
 ## 2026-12-08 更新：漠河极寒闪充实测 + 11 月双口径战报（晨报 + 晚报）
 - **漠河闪充站投运（中国最北）**：-30℃ 实测 4 款二代刀片车型 **20%→97% 约 12 分钟**——极寒环境闪充可信度背书，年底 2 万座闪充站目标推进（[[ultra-fast-charging]]、[[fangchengbao-ti9]] 语境）

@@ -3,8 +3,8 @@ title: 小鹏汽车 (XPeng)
 created: 2026-05-11
 type: entity
 tags: [oem-cn, adas, vehicle]
-updated: 2026-12-20
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
+updated: 2026-12-26
+sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 小鹏汽车
@@ -342,3 +342,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 
 - **12/16 落地香港科学园**：聚焦机器人与通用智能两大方向；**全球九大研发中心网络就此成形**（12/15 已录「物理AI实验室迁港」细节落地）
 - 判断：物理AI 技术体系统筹智能汽车/人形机器人/飞行汽车跨场景研发——香港作为海外 IPO 与人才双重接口的定位坐实（[[physical-ai]]、[[chinese-oem-export]] 研发侧延伸）
+
+## 2026-12-26 补充：XOS 6.4.0 推送图灵芯片车型（晚报）
+
+- **12/23 XOS 6.4.0 面向搭载图灵芯片的车型分批推送**——本次聚焦**智能驾驶 + 人机共驾**升级（12/25「图灵AI共驾」发布后首个 OTA 落地）
+- 小鹏此前已将高阶辅助驾驶在 **P7+ 上全系标配**——图灵车型 OTA 常态化（[[ai-co-driving]]、[[xpeng-chip-external-supply]]）
+- 判断：OTA 节奏 = 图灵 AI 共驾功能（11/25 发布）的兑现期信号；订阅收费（2027Q2 官宣，12/12 已录）前需要「免费升级攒口碑+验证」双线跑（[[adas-pricing-models-2026]]）

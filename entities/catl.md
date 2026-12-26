@@ -1,10 +1,10 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-17
+updated: 2026-12-26
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
+sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
 ---
 
 # 宁德时代 (CATL)
@@ -251,3 +251,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 
 - **宁德预计储能业务 2030 年占全球销售额一半**——储能从第二曲线升级为半壁江山战略（232 调查语境下「中国产全球约 80% 电池、60-90% 精炼材料」的产能事实背书）（[[north-america-ev-trade-barriers-2026]]）
 - 同框：美国启动 232 条款电池/储能国安调查（12/11 商务部长）——正负极/电解液/电芯/逆变器/BMS 全覆盖，或成加税依据——宁德储能叙事与美国贸易工具直接对冲（[[overseas-battery-plant-headwinds-2026]]）
+
+## 2026-12-26 补充：×蔚来深化合作——大圆柱电芯联合开发（晚报）
+
+- **蔚来×宁德全面深化战略合作签约（12/22）**：在整车研发制造基础上，**重点围绕大圆柱电芯联合开发**——宁德从「方壳/巧克力换电站主」向大圆柱路线延伸，蔚来换电体系再获电芯端深度绑定（[[nio]]）
+- 垂直整合信号：蔚来传出与**光谷洽谈新能源零部件制造基地**——换电网络之外向上游电芯/零部件延伸（[[nev-battery-swap]]、[[battery-white-box]] 语境）
+- 对照：大圆柱 vs 方壳产能路线分歧持续（[[powertrain-tech-routes-2027]] 云山 2030 大圆柱 834GWh 预测，[[global-battery-market-2026]]）；宁德此时入局大圆柱=在路线之争中同时押注换电标准与电芯标准双线（[[battery-swap-vs-ultra-fast-charging]]）

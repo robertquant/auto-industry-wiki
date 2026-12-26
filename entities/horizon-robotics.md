@@ -1,10 +1,10 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-12-22
+updated: 2026-12-26
 type: entity
 tags: [chip, adas, ai, tier1]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md, raw/articles/2026-12-22-daily-digest.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md, raw/articles/2026-12-22-daily-digest.md, raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md]
 ---
 
 # 地平线 (Horizon Robotics)
@@ -152,6 +152,13 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 - **风云T9L 全球首搭星空 6P 舱驾融合芯片+咖咖虾整车智能体 OS**：4 月技术发布→量产上车仅 8 个月（12/18 大会已录 KKClaw OS 首发，今日确认星空 6P 上车细节，[[starry-sky-chip]]）
 - **2026 年交付车规芯片超 500 万颗、累计出货破 1700 万套**（12/19 已录 1500 万套口径——更新为累计 1700 万套）；中高阶智驾芯片出货同比 **+5 倍**（台积电口径）
 - 判断：星途 ET5/深蓝 L06 激活（12/18 已录）+风云 T9L 首搭 = 舱驾融合走量落地；500 万颗交付坐实国产智驾芯片第一梯队产能（[[tsmc-auto-business]]、[[advanced-node-capacity-2027]]）
+
+## 2026-12-26 补充：征程7P 确认 L4 口径 + 全年出货 1700 万套（晚报）
+
+- **征程7P（12/22 已录发布，今日数字落地）**：L4 超级计算平台（BPU 黎曼架构+原生 CV ISP），2027 年推向市场——上月已录的口径今日获供应链量纲佐证（[[physical-ai]]）
+- **放量确认**：车规芯片累计出货破 **1700 万套**、**2026 交付超 500 万颗**、10 月中国乘用车智驾域控装机份额 **26.3%**（对照 12/20 已录 500 万颗口径，今日给出赛季总量）
+- **余凯观点**：智驾竞争**尚未转向价格战**，「更大算力、更大参数模型的 Scaling Law 才刚开启」——与 12/23 征程7P 物理 AI 叙事互相印证（[[auto-chip-competitive-landscape]]）
+- 判断：1700 万套+26.3% 把地平线从「征程走量」推向「中国智驾域控事实第二极」；2027 征程7P 量产爬坡仍是对英伟达反超的关键变量（[[nvidia]]、[[city-noa-penetration]]）
 
 ## 2026-12-23 补充：L4 征程7P 正式发布——国内首款物理 AI 架构智驾芯片（AI日报）
 

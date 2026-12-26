@@ -1,10 +1,10 @@
 ---
 title: 中国车企出海 (Chinese OEM Export)
 created: 2026-09-09
-updated: 2026-12-21
+updated: 2026-12-26
 type: concept
 tags: [export, strategy, trend, oem-cn]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
+sources: [daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-12-26-daily-digest.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, daily-news/2026-10-30-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
 ---
 
 # 
@@ -160,3 +160,9 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily
 
 - **12/21 晚报再报「出口破千万辆 + 新能源占比过半」**——系复述 12/13 已录口径（1-11 月出口 1030.3 万辆首破千万、新能源出口 517.4 万占比 50.2% 首次过半）；无新事实增量
 - 判断延续：千万辆规模叙事（11/28 已录）兑现后的常态化报道——出口已从「增量叙事」变为行业基准线（[[eu-ev-market-2026]]、[[2026-11-china-sales-battle]] 对照）；合规风险（[[eu-hybrid-export-caps-2026]]、[[north-america-ev-trade-barriers-2026]]）随时间推移更显刚性
+
+## 2026-12-26 补充：11月欧洲注册量 160,311 辆 + 市占 14%——历史第二高（晚报）
+
+- **中国品牌 11 月欧洲注册量 160,311 辆、市场份额接近 14%**——有记录以来**第二高**（仅次于此前峰值）——欧洲渗透叙事再确认（[[tesla-tad-europe-2026]]、[[eu-ev-market-2026]]）
+- 同框：**欧盟与英国就电池原产地规则达成过渡安排**（2027/1/1 新规前缓冲，[[eu-70x70-rule]]）——供应格局短期缓冲，但本地化约朇中长线不变
+- 判断：16 万辆高注册 + 14% 市占 = 中国品牌「量份额」在欧洲站稳；欧盟电池原产地过渡是其近期合规变量的软着陆（[[eu-hybrid-export-caps-2026]]；对照英国 18.7% 更高渗透 [[china-oem-europe-top10-2026]]）

@@ -1,13 +1,19 @@
 ---
 title: 新能源渗透率60%里程碑 (2026年)
 created: 2026-05-13
-updated: 2026-11-12
+updated: 2026-12-26
 type: concept
 tags: [nev, penetration, milestone, 2026, china, sales]
-sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-13.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md]
+sources: [daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-12-26-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-13.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md]
 ---
 
 # 新能源渗透率60%里程碑 (2026年)
+
+## 2026-12-26 补充：纯电渗透率破五成——电驱动进入成本约束下半场（晚报）
+
+- **11月中国乘用车纯电渗透率 52.4%**——纯电单一动力口径首次稳定破五成，超越整体新能源渗透率（约六成，[[nev-penetration-may-2026]]）的「增量放缓」语境，进入**成本约束下半场**：性价比成为核心考量（盖世研究院）
+- 配套指标：主驱电机扁线占比 **95.6%**、油冷近 **60%**、**SiC 渗透率超 30%**、**3 万转电机成行业新标杆**（[[powertrain-tech-routes-2027]]）——竞争维度从电驱总成转向整车运动能力
+- 判例：渗透率破五成 ≠ 技术翻篇，而是**成本方程重估**——部件红利见顶（扁线 95.6% 近饱和），系统级价值（运动学/能耗/体验）成为下一轮差异点（[[hybrid-efficiency-principle]]、[[ultra-fast-charging]]）
 
 ## 里程碑演进
 

@@ -1,10 +1,10 @@
 ---
 title: 动力总成技术路线窗口（2027-28）
 created: 2026-11-20
-updated: 2026-12-06
+updated: 2026-12-26
 type: concept
-tags: [ev-tech, battery-tech, trend, supply-chain]
-sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
+tags: [ev-tech, battery-tech, supply-chain, trend]
+sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
 ---
 ## 2026-12-04 补充：马威 W-pin 铝线电机量产实践确认（晚报）
 - **马威科技披露 W-pin 铝线电机量产实践**：**170+ 专利**，铝线低成本替代铜线——从 11/20 峰会「铝线电机验证」口径升级为量产实践 = 电驱下一个降本拐点坐实（[[battery-electrode-stacking]] 工艺降本同向叙事）
@@ -45,6 +45,11 @@ sources: [daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily
 
 ## 相关
 - [[solid-state-battery]] · [[global-battery-market-2026]] · [[800v-platform]] · [[ternary-vs-lfp-2026]] · [[dmi-technology]] · [[changan]]
+
+## 2026-12-26 补充：电驱边际指标集中兑现——SiC>30% + 3 万转标杆（晚报）
+
+- **11 月纯电渗透率 52.4%**、主驱扁线 **95.6%**、油冷近 **60%**、**SiC 渗透率超 30%**、**3 万转电机成新标杆**（盖世研究院）——11/29 已录的部件红利数据获得 52.4% 渗透率语境下的再确认（[[nev-penetration-60-percent]]）
+- 判断：纯电破五成后，电驱竞争维度从「总成参数（扁线/油冷/SiC）」转向**整车运动能力（3 万转/操控/能耗）**——部件见顶、系统重估（[[hybrid-efficiency-principle]]、[[ultra-fast-charging]] 补能同步）
 
 ## 2026-12-06 补充：马威 W-pin 铝线电机进入客户验证（晚报）
 - **马威 W-pin 铝线电机进入客户验证阶段**（12/4 已录 170+ 专利量产实践确认）——铝代铜降本（成本+轻量化）从「路线判断」进入「客户验证」，盖世定性「铝战铝胜」拐点
