@@ -4,7 +4,7 @@ created: 2026-06-03
 updated: 2026-06-03
 type: concept
 tags: [ai-software-engineering, ai-r-and-d, strategy, technology]
-sources: [memory/2026-06-02.md]
+sources: [memory/2026-06-02.md, raw/articles/2026-12-27-daily-digest.md]
 ---
 
 # AI代码渗透率
@@ -38,6 +38,16 @@ AI辅助编程工具在车企软件开发中的应用比例，反映软件工程
 - 自动化测试替代人工测试成为主流
 - 代码审查效率大幅提升
 - 新功能开发周期显著缩短
+
+## 2026-12-27 更新：火山引擎 TRAE——AI Coding → AI Development 组织交付 + 指标之争
+
+- **火山引擎 TRAE 将「AI Coding」升级为「AI Development」组织级交付**（12/17-18 发布背景，[[volcengine]] 语境）
+- **量化标杆同框**：
+  - **吉利（[[geely]]）**：2300 人参与，代码生成率 **60%**、整体提效 **30%**（与 11/05 Qoder×吉利 60% 口径一致，双信源印证）
+  - **地平线（[[horizon-robotics]]）**：采纳率 **40%**、提效 **30%**
+  - **蔚来（[[nio]]）**：AI 代码占比 30%+（增量 70-80%的增量代码口径）
+- **指标之争**：阿里提醒「代码生成率」失真——转向**人均有效代码 / 千行缺陷率 / 交付周期**三个更可比的工程度量（呼应 [[ai-productivity-verification-gap]]、[[ai-in-automotive-rd]] 12/21 已录「缺第三方统一基准」）
+- 判断：从「代码生成率 60%」营销口径转向「有效代码 + 缺陷率 + 交付周期」工程口径，标志 AI 编码度量从**产出量**滑向**质量与可持续性**——验证效率叙事的公允刻度仍未统一，恰是 2027 车企研发效率评估的开放命题（[[agentic-coding-capability-2026]]）
 
 ## 相关页面
 - [[ai-software-engineering]] - 车企软件工程AI化全景

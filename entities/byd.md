@@ -1,10 +1,10 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-26
+updated: 2026-12-27
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
-sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
+sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-27-daily-digest.md]
 ---
 
 # 比亚迪 (BYD)
@@ -433,3 +433,10 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 - **第三代秦PLUS EV今日（12/16）上市**：CLTC统一505km、电机峰值功率100kW、**前驱改后驱**、刀片电池、轴距增至2800mm、智驾天神之眼B激光版、座舱DiLink 150——售价压10万级（[[byd-qin-plus-dmi]] DM-i兄弟车，12/15已录预告今日兑现）
 - **2026款比亚迪夏上市**：限时19.68万起——王朝首款四屏（副驾屏+后排吸顶屏）、第五代DM（1.5T+200kW电机）、纯电100/218km（[[byd-xia]] 新建页）
 - 判断：西安百万产能 + 秦PLUS EV后驱下放 + 夏四屏MPV = 年底三连击锁销冠、智能化价格锚打到10万级（[[2026-11-china-sales-battle]]）——后驱+激光雷达组合抬升10万级纯电家轿配置水位
+
+## 2026-12-26/27 补充：合肥智能化发布会——天神之眼C OTA + 每日 2.7 亿公里数据（今日事件）
+
+- **比亚迪智能化发布会·合肥 12/26 19:00**（财联社今日 10:57 确认）：**天神之眼C 批量 OTA**——搭载车型超 **300 万辆**，推送无图端到端 4.0「准城市领航」；预热披露 **120km/h L3 批量高速实测**（2023-07 全国首张 L3 牌照背景）
+- **辅助驾驶保有量 441 万辆**（12/18 杨冬生口径再确认）+ **天神之眼每日 2.7 亿公里**数据（12/18 日数据口径一致）——「存量装机量 × 日增数据里程」的双飞轮叙事（[[data-moat]]）
+- **自研 4nm 璇玑 A3 新口径：254 TOPS×3 ＞ 2100 TOPS**、支持 L3/L4（[[byd-xuanji-a3]]）——与 11/26 鼎曜 700TOPS×3 口径并存待核
+- 判断：天神之眼 C 批量 OTA 把端到端城市领航一次性下放至 300 万存量车 = 免费派（12/13 官宣永久免费）的兑现动作，直接压缩订阅派增量空间（[[adas-pricing-models-2026]]）；每日 2.7 亿公里数据反哺无图端到端模型（[[data-loop]]），装机规模成为智驾攻防核心资产

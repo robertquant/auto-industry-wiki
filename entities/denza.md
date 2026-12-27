@@ -1,10 +1,10 @@
 ---
 title: 腾势（Denza）
 created: 2026-11-17
-updated: 2026-12-21
+updated: 2026-12-27
 type: entity
 tags: [oem-cn, vehicle, export, strategy]
-sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md]
+sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-12-27-daily-digest.md]
 ---
 
 # 腾势（Denza）
@@ -44,3 +44,8 @@ sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily
 
 - **腾势 Z 纽北圈速 6 分 50 秒 964，创量产电车纪录**（晚报口径）——比亚迪技术旗舰的纽北验证（对照 [[xiaomi-auto]] SU7 Ultra 纽北赛道套件 11/26 已录、[[mercedes-benz]] 纽北性能谱系）
 - 判断：纽北纪录 = 腾势从「技术堆料换量」（N8 已录语境）延伸「性能图腾」叙事——高端品牌需要赛道锚点；与 Z9 GT 澳洲预定（12/16 已录）构成腾势性能矩阵（[[fangchengbao-ti9]] 双子星扩展）
+
+## 2026-12-27 更新：腾势 Z 12/29 深圳上市——标配天神之眼 5.0（AI日报）
+
+- **腾势 Z 定档 12/29 深圳上市**，**标配天神之眼 5.0（强化学习端到端）**——纽北纪录（12/21 已录）后的市场落地节点，强化学习端到端成为天神之眼 5.0 技术标签（[[vla-model]] / [[ai-co-driving]] 语境）
+- 判断：腾势 Z = 比亚迪「性能图腾（纽北）→ 技术旗舰（强化学习端到端）→ 走量」闭环的首款量产承载，强化学习端到端在旗舰上首个落地（对照 [[dongfeng]] 甲方 2027 一段式端到端+强化学习定调）——比亚迪智驾从「规则/学习端到端」向「强化学习端到端」迭代

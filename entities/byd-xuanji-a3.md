@@ -1,10 +1,10 @@
 ---
 title: 璇玑A3芯片
 created: 2026-06-04
-updated: 2026-12-22
+updated: 2026-12-27
 type: entity
 tags: [byd, chip, adas, self-develop]
-sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory/2026-07-05.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-22-daily-digest.md]
+sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory/2026-07-05.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-22-daily-digest.md, raw/articles/2026-12-27-daily-digest.md]
 ---
 
 # 璇玑A3芯片
@@ -14,8 +14,8 @@ sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory
 ## 关键参数
 
 - **制程工艺**：4nm车规级
-- **算力**：单颗700 TOPS，3颗并联可达2100 TOPS
-- **定位**：高阶智驾计算平台
+- **算力**：早前披露单颗 700 TOPS、3 颗并联 2100 TOPS+；**12/27 发布会新口径为 254 TOPS×3 ＞ 2100 TOPS**（≥2100 为集群总有效算力，单体标定口径与 11/26 并存待核——见 [[tops-spec-war-2026]]）
+- **定位**：高阶智驾计算平台，支持 L3/L4（12/27 披露）
 
 ## 研发背景
 
@@ -94,3 +94,9 @@ sources: [raw/articles/2026-06-04-daily-summary.md, memory/2026-06-16.md, memory
 ## 2026-12-22 更新：璇玑A3 量产确认（AI日报）
 - **璇玑A3（4nm）量产**——继 12/03 已录「120km/h L3 批量路测核心算力」后，量产状态坐实，自研智驾芯片进入规模装车阶段（[[byd]]、[[auto-chip-self-develop]]）
 - 判断：璇玑A3 量产 + 12 月 L3 路测 = 比亚迪「自研芯片 + 全栈算法 + 整车架构」闭环进入量产验证期，与蔚来神玑（[[nio-shenji]]）、小鹏图灵（[[xpeng-chip-external-supply]]）共同构成 2026 年末国产智驾芯片集中量产浪潮（[[auto-chip-competitive-landscape]]）
+
+## 2026-12-27 更新：合肥智能化发布会——天神之眼C OTA + 254TOPS×3 新口径
+- **天神之眼C 批量 OTA**：搭载车型超 **300 万辆**，推送无图端到端 4.0「准城市领航」（[[byd]]）——存量装机量兑现为验证里程（[[data-moat]]、[[l3-autonomous-driving]]）
+- **璇玑A3 新披露口径：254 TOPS×3 ＞ 2100 TOPS**，支持 **L3/L4**——与 11/26 鼎曜「单芯 700TOPS×3=2100+」口径并存：254 或为算力集群等效标定的另一种口径（对照 [[xiaopeng]] 图灵、[[li-auto-m100]] 的 TOPS 口径战，[[tops-spec-war-2026]] 语境）
+- **120km/h L3 批量高速实测**（2023-07 全国首张 L3 牌照背景）+ 天神之眼每日 **2.7 亿公里**数据——验证里程与数据双飞轮
+- 判断：旋玑A3「254×3」口径若坐实，则单芯 254TOPS 落在英伟达 Orin-X（254TOPS）同级、但 4nm 制程占优——「等效算力 > 标称算力」的品牌锚再次被比亚迪用于自证（对照余凯炮轰，[[tops-spec-war-2026]]）；配天神之眼C OTA 把城市领航下放到 300 万存量车，订阅派增量空间再被压缩（[[adas-pricing-models-2026]]）
