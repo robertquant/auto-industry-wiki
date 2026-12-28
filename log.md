@@ -2275,3 +2275,14 @@
 - 完整性校验：见下方 comm 输出（需确认空）；今日修改 4 页 wikilink 全覆盖自查——璇玑A3/denza/byd 新增链（tops-spec-war-2026、data-moat、vla-model、data-loop、adas-pricing-models-2026、l3-autonomous-driving）全部指向存在页面 ✅
 - 未建页（单次提及未达阈值/已覆盖）：天神之眼C OTA（并入 byd/byd-xuanji-a3 语境）、腾势Z性能细节（并入 denza，12/27上市后细节待核）、火山引擎TRAE（并入 ai-code-penetration）
 - 遗留：璇玑A3 254TOPS vs 700TOPS 口径对账验证、腾势Z 12/29上市定价/配置细节、天神之眼C OTA 实际推送节奏与用户感知
+
+## [2026-12-28 22:05] ingest | 每日整理（今日会话：汽车AI日报三合一——小鹏分拆极睿智芯 + 车企自建AI算力工厂 + 比亚迪L3划死2028准入 + AI研发工程化量化）
+- 新建 raw/articles/2026-12-28-daily-digest.md（AI日报三合一要点素材——4 主线原始记录）
+- 新建页面 1：concepts/ai-compute-factory-2026.md（**车企自建AI算力工厂**：现代新万金一期165MW/10万亿韩元/最高5万Blackwell GPU、特斯拉两座Cortex集群105+120MW、小鹏/吉利/长城万卡级——算力从IT成本升级为战略生产资料；自建vs租云两条路线并存 [对照 auto-ai-cloud-market]；GPU 9个月一代折旧是2027资产表风险）
+- 更新概念页 2：l3-mandatory-standard.md（**比亚迪L3划死2028准入**：2027.7.1国标合规测试 = GB44721强标实施日 / 上牌+保险2028才齐；在售L3架构车无法OTA解锁L3、仅2028后新车可申报——封死「硬件预埋+OTA解锁」话术，行业首个公开全链路时间标尺）、ai-engineering-2026.md（**AI研发工程化量化**：IDC 50%研发已部署AI智能体 / 麦肯锡中国65%测试用仿真+虚拟原型 / 测试用例生成提效75% / 长安无人测试入选工信部案例效×3——工程化从代码生成率深化到验证/测试环节）
+- 更新概念页（修复重复）1：concepts/xpeng-chip-external-supply.md（**小鹏分拆「极睿智芯」**：三方协议斯年智驾+均联智行/均胜做L4重载物理AI域控750TOPS、实体2025.7已注册3000万美元——图灵芯片从打包外供升级为独立实体商业化，卡位非乘用车L4物流规避「客户=竞争对手」矛盾；原误建 entities/xpeng-chip-external-supply.md 重复页已删除，并入既有概念页）
+- 未更新：byd（L3 2028口径并入了 l3-mandatory-standard 概念层，byd 实体页 12/18 已有「2028限定场景落地」口径，无新增冲突）、hyundai（新万金算力并入 ai-compute-factory 概念层，hyundai 实体页未单列）
+- 导航更新：index.md Last updated 2026-12-27→**2026-12-28**；Total **446→447**（+1 新增 ai-compute-factory）；blurb 更新 4 条（新增 ai-compute-factory-2026、更新 xiaopeng/l3-mandatory-standard/ai-engineering-2026）
+- 完整性校验：comm 输出为空 ✅（447 文件 = 447 注册，0 缺失）；今日修改 4 页 wikilink 全覆盖自查——全部指向存在页面 ✅（修复：原 entities 重复页删除后统一到 concepts/xpeng-chip-external-supply）
+- 未建页（单次提及未达阈值/已覆盖）：现代新万金算力集群（并入 ai-compute-factory 概念层）、斯年智驾/均联智行合作细节（并入 xpeng-chip-external-supply）、特斯拉Cortex算力（并入 ai-compute-factory，tesla 实体页已有 AI 芯片叙事）
+- 遗留：极睿智芯融资/估值与首个L4重载域控客户落地、比亚迪L3 2028准入细则配套细则、现代Blackwell集群后续扩容规模、车企「自建vs租云」算力实际利用率与成本账

@@ -1,7 +1,7 @@
 ---
 title: 2026年汽车行业AI工程化
 created: 2026-09-19
-updated: 2026-12-10
+updated: 2026-12-28
 type: concept
 tags: [ai, trend, oem-cn, sw, strategy]
 sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md]
@@ -99,3 +99,9 @@ AI在汽车行业正经历类似于2020-2021年「电动化从概念到量产」
 ## 2026-12-10 补充：智己 AI Coding 进底盘研发——验证环节前置（AI日报）
 - **智己把 AI Coding 应用到底盘研发**（12/8 车家号线索）：信号设计/状态机/标定多源数据处理/多工况仿真——AI 生成代码进入「安全关键域」（底盘），**验证环节前置**是落地前提（[[ai-in-automotive-rd]]、[[vectorcast-ai-testing]]）
 - 判断：AI Coding 从座舱/中控等「非安全域」（11/1 浅水区警示已录）向底盘等安全关键域渗透——验证前置（而非生成率）决定能否跨越 ISO 26262 门槛（[[iso-26262]]）
+
+## 2026-12-28 补充：AI 研发工程化的量化拐点（IDC/麦肯锡/工信部口径）
+- **IDC：50% 车企研发已部署 AI 智能体**——AI 从「工具」升级为「研发流水线的常驻成员」（Agent 化，[[ai-r-and-d-toolchain]]）
+- **麦肯锡：中国 65% 测试用仿真 + 虚拟原型**（对照早期实车测试为主），测试用例生成提效约 **75%**——测试环节的「数字优先」成为主流（[[ai-testing-automation]]、[[ai-simulation-market]]）
+- **长安数实融合无人测试入选工信部案例**，效率提升约 **3 倍**——央企/头部车企把「无人测试」作为可申报的合规样板（[[ai-testing-agent]]）
+- 判断：三条独立信源（咨询/IDC/工信部案例）同时指向**测试验证环节的工程化兑现**——AI 研发工程化从「代码生成率」（12/6 阿里云口径已录）深化到**验证/仿真/测试**，与 [[ai-in-automotive-rd]]（97.3% 虚拟测试覆盖率）互证闭环；「仿真优先」比例的行业化意味着实车路测成本结构被重构（[[training-loop]]）

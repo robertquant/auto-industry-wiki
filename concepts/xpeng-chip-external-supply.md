@@ -1,10 +1,10 @@
 ---
 title: 小鹏图灵芯片对外供应（智驾技术外供模式）
 created: 2026-12-02
-updated: 2026-12-22
+updated: 2026-12-28
 type: concept
 tags: [chip, strategy, adas, ecosystem, trend]
-sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-daily.md, raw/articles/2026-12-22-daily-digest.md]
+sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-daily.md, raw/articles/2026-12-22-daily-digest.md, raw/articles/2026-12-28-daily-digest.md, memory/2026-12-28.md]
 ---
 
 # 小鹏图灵芯片对外供应
@@ -28,9 +28,14 @@ sources: [raw/articles/2026-12-02-daily-digest.md, memory/2026-12-02-auto-ai-dai
 - **大众量产定点**落地（大众行云智行「双图灵」1500 TOPS）——从 12/02「大众已采用小鹏芯片」升级为**量产定点**，外供模式从「定点/采用」进入「量产通道」
 - 判断：双图灵 1500TOPS 量产定点 = 小鹏「芯片+AI+智驾」整包外供的首个规模化兑现样本；「客户=竞争对手」先天矛盾在非直接竞争方（大众）身上被消化，验证 12/02 本页判断一的落地路径（对照 [[nio-shenji]] 神玑拆分外供、[[byd-xuanji-a3]] 璇玑量产）
 
+## 2026-12-28 更新：分拆「极睿智芯」——图灵芯片实体化商业化（AI日报）
+- **小鹏宣布分拆「极睿智芯」（Turing-x）**，将图灵芯片对外商业化**独立运作**：三方协议（**斯年智驾 + 均联智行/均胜**）做 **L4 重载物理 AI 域控，750 TOPS**；实体 **2025年7月已注册（3000万美元）**
+- 判断：图灵芯片从「打包外供」（12/02 本页）升级为**独立实体商业化**——小鹏把 AI 芯片业务从「整车厂内部部门」剥离为可独立融资/估值的算力公司，对标华为车 BU 分拆逻辑（[[huawei-auto]]）；L4 重载（干线物流/无人重卡，[[autonomous-logistics-vehicle]]）非小鹏直接竞争盘，卡位非乘用车领域**规避「客户=竞争对手」先天矛盾**（呼应本页判断一）——外供商业化的可信落地域从「大众/机器人」扩展到「L4 物流基础设施」
+
 ## 相关概念
 - [[xiaopeng]] - 小鹏实体页（芯片外供的供应方）
 - [[yinwang]] - 华为引望（模式对标）
 - [[auto-chip-self-develop]] - 车企自研芯片全景
 - [[volkswagen]] - 首个外部客户（量产定点）
 - [[china-tech-reverse-export]] - 中国技术反向输出（宏观框架）
+- [[ai-compute-factory-2026]] - 车企自建 AI 算力工厂（算力生产资料语境）

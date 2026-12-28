@@ -1,7 +1,7 @@
 ---
 title: L3强制国标 (GB 44721—2026)
 created: 2026-08-06
-updated: 2026-12-01
+updated: 2026-12-28
 type: concept
 tags: [adas, policy, regulation, oem-cn]
 sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-12-01-daily-digest.md]
@@ -165,3 +165,10 @@ sources: [daily-news/2026-10-01-gasgoo-evening.md, raw/articles/2026-09-28-daily
 ## 2026-12-01 补充：冯兴亚三点建议——L3 专项立法 + 试点提速（AI 日报）
 - **广汽冯兴亚（11.30 中国经济论坛）三点建议**：L3 专项立法 + 上路试点提速（第三点口径未展开）——车企一把手公开呼吁立法节奏，与监管部门 2027.7.1 强制实施时间表（页首）形成「试点先行、立法护航」呼应
 - 判断：头部车企（[[gac]]）开始主动推动 L3 商业化制度供给——监管三连（准入/标准/强制国标）后的「立法供给」成为下一热点（[[l3-architecture-preemption-2026]] 配置预埋语境）
+
+## 2026-12-28 补充：比亚迪 L3 划死 2028 准入——给全行业递时间标尺（AI日报）
+- **[[byd]] L3 商业化口径划死 2028 年准入**，拆成两个清晰时点：
+  - **2027.7.1 国标合规测试**（GB 44721-2026 强制国标实施日，即页首强标）
+  - **上牌 + 保险 2028 年才齐**——准入（测试）≠落地（上牌/承保）
+- **关键约束：在售 L3 架构车型无法通过 OTA 解锁 L3**，只有 **2028 后新车** 能申报——直接**封死「硬件预埋 + OTA 解锁」话术**（页首 10/19 已录 OTA 伪装禁令，此处给出明确执行口径）
+- 判断：这是行业首个把「强标测试 → 上牌/保险落地」全链路时间表公开划定的头部车企——给全行业（尤其 L3 架构预埋派，[[l3-architecture-preemption-2026]]、[[denza]]、[[wenjie]]）递了一把**商业化标尺**；对照何小鹏跳过 L3 直冲 L4（[[xiaopeng]]）、蔚来 2027.7.1 下半场（[[nio]]）——三种节奏同日三分后，比亚迪把「限定场景 2028」钉死为可排产/可申报的时间锚

@@ -3,11 +3,15 @@ title: 小鹏汽车 (XPeng)
 created: 2026-05-11
 type: entity
 tags: [oem-cn, adas, vehicle]
-updated: 2026-12-26
+updated: 2026-12-28
 sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-11.md, memory/2026-05-14.md, memory/2026-05-21.md, memory/2026-05-24.md, memory/2026-05-31.md, memory/2026-06-01.md, memory/2026-06-07.md, memory/2026-06-21.md, memory/2026-06-27.md, memory/2026-06-28.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-01-daily-digest.md, raw/articles/2026-11-10-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
 
 # 小鹏汽车
+
+## 2026-12-28 更新：分拆「极睿智芯」——图灵芯片实体化商业化（AI日报）
+- **小鹏宣布分拆「极睿智芯」（Turing-x）**，将图灵芯片对外商业化**独立运作**：三方协议（**斯年智驾 + 均联智行/均胜**）做 **L4 重载物理 AI 域控，750 TOPS**；实体 **2025年7月已注册（3000万美元）**（[[xpeng-chip-external-supply]]）
+- **判断**：图灵芯片从「打包外供」（12/2 已录）升级为**独立实体商业化**——把小鹏 AI 芯片业务从「整车厂内部部门」剥离为可独立融资/估值的算力公司，对标华为车 BU 分拆逻辑（[[huawei-auto]]）；L4 重载（干线物流/无人重卡，[[autonomous-logistics-vehicle]]）非小鹏直接竞争盘，卡位非乘用车规避「客户=竞争对手」矛盾
 
 ## 2026-12-10 更新：9代高尔夫采用小鹏 CEA 架构——从芯片到架构（晚报）
 - **大众启动第 9 代燃油版高尔夫开发，大范围引入与小鹏联合开发的 CEA 电子电气架构**（减少约 30% ECU，支持 OTA 与多动力形式）+ 国内开发的脱手辅助驾驶功能（[[volkswagen]]）——CEA 从新能源车（ID. 系列）延伸到燃油基盘
