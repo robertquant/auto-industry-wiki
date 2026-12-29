@@ -1,7 +1,7 @@
 ---
 title: 韩国物理AI战略 2026-2030
 created: 2026-10-29
-updated: 2026-12-05
+updated: 2026-12-29
 type: concept
 tags: [policy, ai, trend, ecosystem]
 sources: [raw/articles/2026-10-29-daily-digest.md]
@@ -43,3 +43,9 @@ sources: [raw/articles/2026-10-29-daily-digest.md]
 - [[ai-manufacturing]] - 智能制造承接场景
 - [[hyundai]] - 韩国车企承接主体
 - [[humanoid-robot]] - 物理 AI 的具身终端
+
+
+## 2026-12-29 补充：首尔夜间 L4 扩容 + 麻浦完全无人化（盖世晚间）
+- **首尔江南夜间无人出租车接入 Kakao T、Shucle、Tmoney Go 三平台**（车队 19 辆）；**2026 1-11 月订单 2.26 万次 ≈ 2024 全年 13 倍**
+- **麻浦上岩 12/15 启动驾驶座无人的完全无人化**（RideFlux 运营、现代起亚供平台）——韩国自称 L4「第三国」
+- 判断：与 [[native-robotaxi-2026]] 中国原生 Robotaxi 对比——韩国走「运营扩容 + 完全无人试点」路线，验证 L4 商业化在特定区域（夜间/封闭）先落地（[[l3-national-standard]] 对照）

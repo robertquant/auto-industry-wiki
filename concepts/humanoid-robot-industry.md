@@ -1,7 +1,7 @@
 ---
 title: 人形机器人产业 (Humanoid Robot Industry)
 created: 2026-08-09
-updated: 2026-12-20
+updated: 2026-12-29
 type: concept
 tags: [ai, trend, ecosystem]
 sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
@@ -171,3 +171,10 @@ sources: [raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-
 - **Counterpoint：Q3 全球人形机器人出货 1.6 万台、前三季度累计超 3.8 万台**——增量主要来自乐园/门店导览；工业现场落地集中上下料/搬运，多数项目处于「产训结合」小批量验证（一半干活、一半采数据）
 - **融资**：12/12-18 产业链披露 10 起融资，**Physical Intelligence 单轮 101 亿元领跑**——资金加速向头部集中
 - 判断：出货数字 ≠ 工业替代——「进厂未接班」验证具身商业化仍处数据采集期；资本向头部聚拢 = 赛道从「百花齐放」进入「头部淘汰」（[[physical-ai]] 语境）
+
+
+## 2026-12-29 补充：具身智能三连——智元 NORA + 蚂蚁灵波 60 亿 + CES 2027（盖世晚间）
+- **智元发布 103 自由度「具身偶像」NORA**，商用版预计 2027（智元为国内具身头部）
+- **蚂蚁灵波完成 60 亿元 A 轮**，投向具身原生基础模型——互联网大厂押注具身大模型
+- **三星/LG/现代备战 CES 2027 展人形机器人**——韩系家电/整车集体入场
+- 判断：具身智能从「发布会叙事」转入**产线验证 + 资本密集期**；60 亿级 A 轮 + 跨国 CES 军备 = 头部资本壁垒快速抬升（[[physical-ai]]、[[humanoid-robot]]）

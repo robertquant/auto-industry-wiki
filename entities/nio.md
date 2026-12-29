@@ -1,7 +1,7 @@
 ---
 title: 蔚来 (NIO)
 created: 2026-08-09
-updated: 2026-12-26
+updated: 2026-12-29
 type: entity
 tags: [oem-cn, ev-tech, adas, battery, vehicle]
 sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-14-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
@@ -337,3 +337,8 @@ sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-
 - **蔚来×宁德全面深化战略合作（12/22）**：重点围绕**大圆柱电芯联合开发**（整车研发制造基础上）——高端换电网的电池供应从方壳向大圆柱延伸（[[catl]]）
 - **垂直整合最新信号**：蔚来传出与**光谷洽谈新能源零部件制造基地**——除换电网络与整车外，向上游零部件制造延伸（[[nev-battery-swap]]、[[battery-white-box]]）
 - 判断：大圆柱电芯+光谷基地 = 蔚来从「换电经销商」向「电池-零部件一体化」上探；宁德入局大圆柱也补强了蔚来换电线在上游电芯层面的确定性（[[global-battery-market-2026]]、[[powertrain-tech-routes-2027]]）
+
+## 2026-12-29 补充：firefly萤火虫第 11 万台交付——基本盘第二支柱（盖世晚间）
+- **firefly萤火虫第 11 万台交付**，**第 10 万→11 万仅隔 29 天**（爬坡仍在加速）
+- 11月单月 10,430 辆，**占蔚来集团交付 30.4%**，**连续 18 个月高端小车市占第一**
+- 判断：萤火虫从「入门补充」成长为蔚来基本盘的第二支柱——与乐道共同支撑集团销量结构（[[new-forces-landscape-2026]]）

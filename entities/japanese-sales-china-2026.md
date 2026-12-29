@@ -1,7 +1,7 @@
 ---
 title: 日系在华销量暴跌2026
 created: 2026-07-07
-updated: 2026-12-08
+updated: 2026-12-29
 type: concept
 tags: [sales, japan, china, trend]
 sources: [raw/articles/2026-07-07-daily-topics.md]
@@ -57,3 +57,9 @@ sources: [raw/articles/2026-07-07-daily-topics.md]
 - [[japanese-india-strategy]] - 日系印度战略，押注"中国进不来"
 - [[honda-china]] - 本田中国详细分析
 - [[nissan]] - 日产中国Q1逆势增长
+
+
+## 2026-12-29 补充：日系在华投资最大半年净流出——478 亿日元（盖世晚间）
+- **日经亚洲据日银国际收支数据：2026 上半年日系交通运输设备行业在华净流出 478 亿日元（约 2.95 亿美元）**，为 2005 年以来有记录最大半年，**已达 2024 全年量级**
+- 销量低迷 + 电动转型落后 → 日资重心从「加码中国」转向「收缩重组」（[[japanese-automaker-crisis-2026]]）
+- 判断：与 12/8「产能向最小必要规模收敛」一脉相承；资金面净流出坐实产能撤退，对接盘方（[[gac]] 收购一汽丰田股权语境）构成机会

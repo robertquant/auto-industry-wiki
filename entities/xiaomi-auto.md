@@ -1,7 +1,7 @@
 ---
 title: 小米汽车 (Xiaomi Auto)
 created: 2026-08-19
-updated: 2026-12-07
+updated: 2026-12-29
 type: entity
 tags: [oem-cn, vehicle, sales, export]
 sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-09-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md]
@@ -155,3 +155,9 @@ sources: [raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-11-daily
 - **11 月交付超 5 万台、连续第二个月破 5 万**（对照 11/29 晨报「预计 6 万+」口径——最终口径 5 万+，两口径并存，总量站稳 5 万台阶）
 - **YU7 GT 起售价 38.99 万 → 40.99 万（+2 万）**：2027/1/1 生效，12/31 前下定仍享原价——高性能旗舰涨价 + 走量车型金融攻势（11/15 已录）并存 = 「旗舰溢价上探、基盘以价换量」双轨定价
 - 判断：连续两个月破 5 万 = 年底百万目标（约 11.6 万缺口，11/29 已录）仍需 12 月暴量；YU7 GT 涨价验证高性能细分定价权改善（对照 [[li-auto]] 取消年度改款——头部新势力定价策略集体从「冲量降价」转向「分层定价」）
+
+
+## 2026-12-29 补充：小米智造 3 亿元入股中车电驱·三电合联营再落一子（盖世晚间）
+- **小米智造 3 亿元入股中车电驱，增资后持 9.68%（第二大股东）**；时代电气保持 79.55% 控股
+- 中车电驱主营**电机电控**——小米三电「自研 + 合联营」棋盘再落一子（电池端已扩至四供，电驱端锁定中车系）
+- 判断：三电关键部件选择性绑定国资/头部供应商 = 保供与降本双保险，与自研 V8s 电机并行（[[xiaomi-pengcheng]] 增程尊承）

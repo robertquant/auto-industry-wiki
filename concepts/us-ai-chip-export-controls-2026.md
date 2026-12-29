@@ -1,7 +1,7 @@
 ---
 title: 美国对华AI芯片出口管制（2026升级）
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-29
 type: concept
 tags: [policy, chip, trend]
 sources: [raw/articles/2026-11-17-daily-digest.md]
@@ -28,3 +28,9 @@ sources: [raw/articles/2026-11-17-daily-digest.md]
 - [[advanced-node-capacity-2027]] — 供给端约束的另一半
 - [[china-india-tech-blockade]] — 中国侧镜像政策
 - [[autonomous-chip-localization]] — 国产替代受益主线
+
+
+## 2026-12-29 补充：特朗普改口不签，但法案或自动成法（盖世晚间）
+- **特朗普 12/27 称《2026 年出口管制现代化法案》「不必要」**，称其损害美中关系与农产品采购计划
+- 但其「allow it to proceed」表态意味**法案仍可能自动成法**——改口不彻底，剧情反复
+- 判断：跨界芯片管制的政策不确定性为国产替代/供应链对策继续添变量（[[autonomous-chip-localization]]、[[china-india-tech-blockade]]）——企业不能把「特朗普停止执法」当作确定性利好来规划

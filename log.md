@@ -2286,3 +2286,20 @@
 - 完整性校验：comm 输出为空 ✅（447 文件 = 447 注册，0 缺失）；今日修改 4 页 wikilink 全覆盖自查——全部指向存在页面 ✅（修复：原 entities 重复页删除后统一到 concepts/xpeng-chip-external-supply）
 - 未建页（单次提及未达阈值/已覆盖）：现代新万金算力集群（并入 ai-compute-factory 概念层）、斯年智驾/均联智行合作细节（并入 xpeng-chip-external-supply）、特斯拉Cortex算力（并入 ai-compute-factory，tesla 实体页已有 AI 芯片叙事）
 - 遗留：极睿智芯融资/估值与首个L4重载域控客户落地、比亚迪L3 2028准入细则配套细则、现代Blackwell集群后续扩容规模、车企「自建vs租云」算力实际利用率与成本账
+
+## [2026-12-29 22:10] ingest | 每日整理（今日会话：汽车AI日报三合一 + 盖世晚间16条）
+- 新建 raw/articles/2026-12-29-daily-digest.md（日报三合一 + 盖世晚间要点素材——2主线 + 16条原始记录）
+- 新建页面 5：
+  - concepts/vision-pure-adas-2026.md（**纯视觉智驾路线**：比亚迪天神之眼C纯视觉城市领航 300 万用户终身免费 OTA——MoE-B6 基座模型+璇玑架构<200ms、硬件差价少赚150亿；与 lidar-penetration 路线对照，纯视觉从技术主张升级为规模化商业表态）
+  - concepts/automotive-standard-system-15th-fyp.md（**汽车「十五五」标准体系**：工信部超1000项标准/不少于100项强制国标/国际转化率90%+、安全类推荐性国标转强制——智驾、动力电池监管标准化收口，衔接 l3-mandatory-standard 强标死线）
+  - entities/fuyao.md（**福耀玻璃**：Chrolight·流光车载全彩光交互 AM Mini LED（0.5×0.5×0.4mm单元/每平6万+颗/峰值3000nit），贴装100%国产——玻璃定位「第四种人车交互载体」，未披露定点）
+  - entities/neta.md（**哪吒汽车**：新增被执行1.1亿累计超1.6亿、太乙圣莲30亿重整僵局——尾部出清样本）
+  - concepts/solid-state-hydrogen-heavy-truck.md（**固态储氢重卡**：一汽解放样车下线2027示范、钛基合金/5MPa低压快充/储氢43kg——固态vs气态/液态并行，与solid-state-battery储电路线勿混淆）
+- 更新实体页 7：byd（天神之眼C纯视觉城市领航300万免费OTA细化落地）、leapmotor（**2026全球交付破100万=新势力首个年销百万、2027剑指140万**、用户结构证明非下沉）、catl（**再设50亿「时代乾行」12/24注册**、储能/零碳/电服/乾行矩阵成型）、nio（firefly萤火虫第11万台、占集团30.4%、连续18个月高端小车市占第一）、xiaomi-auto（**小米智造3亿入股中车电驱持9.68%**、时代电气79.55%控股、三电合联营落子）、japanese-sales-china-2026（**日系在华2026H1净流出478亿日元=2005年以来最大半年**）、neta（新建）
+- 更新概念页 5：us-ai-chip-export-controls-2026（特朗普改口称法案「不必要」但或自动成法）、tier1-mna-consolidation-2026（马瑞利Ch11重组获法院确认：97%优先债赞成/消除40亿欧债务/获13亿欧流动性/SVP约58%/Bram Schot任董事长/2027初走出——百亿级Tier1债务重组收官）、humanoid-robot-industry（具身三连：智元NORA 103自由度+蚂蚁灵波60亿A轮+CES2027韩系）、korea-physical-ai-strategy-2026（首尔夜间L4扩容三平台+麻浦完全无人化）、lidar-penetration（纯视觉路线反扑对照）
+- 导航更新：index.md Last updated 2026-12-28→**2026-12-29**；Total **447→452**（+5新增）；统计更新（entities 204→206、concepts 216→219）；blurb 新增 5 条（vision-pure-adas-2026、automotive-standard-system-15th-fyp、fuyao、neta、solid-state-hydrogen-heavy-truck）
+- 完整性校验：comm 输出为空 ✅（452 文件 = 452 注册，0 缺失）
+- 今日新增 wikilink 全覆盖自查：5 新建页 + 12 更新页，今日新增链全部指向存在页面 ✅
+- 遗留（今日新增内容之外，先于今日存在）：entities/nio.md 内 china-ev-warring-states、entities/leapmotor.md 内 forecast-tracker / leapmotor-stellantis 为**历史遗留断链**（非今日引入），留待后续清理；今日管线别名链（xiaomi-pengcheng|N70/N90、nissan|东风日产）均指向已存在文件 ✅
+- 未建页（单次提及未达阈值/已并列并入）：零跑百万（并入 leapmotor，页首已有专项更新段）、中车电驱（并入 xiaomi-auto blurb+更新段）、印度古吉拉特邦2000亿卢比投资管线（并入 india-auto-market 语境，未单列）、立讯摩托车资质（并入 tier1-mna 立讯现有叙事，未单列）、首尔L4（并入 korea-physical-ai-strategy 概念层）
+- 遗留（今日线索需跟进）：天神之眼C OTA 实际推送节奏与用户感知（纯视觉体验 vs 激光雷达版）、零跑2027年140万执行与海外毛利、中车电驱合作后小米电驱/电控自供比例、福耀Chrolight定点车型、哪吒重整方案表决结果

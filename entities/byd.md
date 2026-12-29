@@ -1,7 +1,7 @@
 ---
 title: 比亚迪 (BYD)
 created: 2026-06-30
-updated: 2026-12-27
+updated: 2026-12-29
 type: entity
 tags: [oem-cn, new-energy, battery, phev, ev, overseas]
 sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, memory/2026-07-31.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-09-25-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-11-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, raw/articles/2026-12-27-daily-digest.md]
@@ -440,3 +440,10 @@ APEC 工商领导人峰会（深圳）披露：比亚迪累计产销新能源车
 - **辅助驾驶保有量 441 万辆**（12/18 杨冬生口径再确认）+ **天神之眼每日 2.7 亿公里**数据（12/18 日数据口径一致）——「存量装机量 × 日增数据里程」的双飞轮叙事（[[data-moat]]）
 - **自研 4nm 璇玑 A3 新口径：254 TOPS×3 ＞ 2100 TOPS**、支持 L3/L4（[[byd-xuanji-a3]]）——与 11/26 鼎曜 700TOPS×3 口径并存待核
 - 判断：天神之眼 C 批量 OTA 把端到端城市领航一次性下放至 300 万存量车 = 免费派（12/13 官宣永久免费）的兑现动作，直接压缩订阅派增量空间（[[adas-pricing-models-2026]]）；每日 2.7 亿公里数据反哺无图端到端模型（[[data-loop]]），装机规模成为智驾攻防核心资产
+
+
+## 2026-12-29 补充：天神之眼C纯视觉城市领航·300万免费OTA（盖世晚间）
+
+- **12/27具体口径落地**：海洋网宋Pro DM-i率先推送，「新老同享、终身免费」；底座 **MoE-B6 混合专家基座模型 + 璇玑电子架构**（端到端延时<200ms，[[byd-xuanji-a3]]）
+- **「硬件差价少赚 150 亿」换智驾平权纯视觉落地**——纯视觉路线从技术主张升级为规模化商业表态（详见 [[vision-pure-adas-2026]]，与 [[lidar-penetration]] 路线对照）
+- 数据面 441 万辆智驾车 / 日均 2.7 亿公里与 12/26-27 口径一致，作为 [[data-moat]] 的纯视觉武器化

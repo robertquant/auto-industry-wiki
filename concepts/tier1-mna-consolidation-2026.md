@@ -1,7 +1,7 @@
 ---
 title: 外资Tier1并购整合潮（2026-10）
 created: 2026-10-11
-updated: 2026-12-18
+updated: 2026-12-29
 type: concept
 tags: [supply-chain, trend, tier1]
 sources: [raw/articles/2026-10-11-daily-digest.md, daily-news/2026-10-11-gasgoo-evening.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-12-18-daily-digest.md]
@@ -65,3 +65,9 @@ sources: [raw/articles/2026-10-11-daily-digest.md, daily-news/2026-10-11-gasgoo-
 ## 2026-11-06 更新：马瑞利新 CEO + Chapter 11 重组
 - **马瑞利官宣 Laurent Favre 即日起任 CEO**（前彼欧集团 CEO，历任蒂森克虏伯、采埃孚、本特勒高管）——**首要任务是完成美国《破产法》第 11 章重组**；重组完成后拟由前奥迪 CEO **Bram Schot 出任董事会主席**
 - 判断：2026-10 并购潮（页首交易清单）之外的**第二种整合形态——破产重组中换帅**：欧洲 Tier1 的资本重组与权力交接从「并购换手」深化到「司法重组 + 管理层大换血」；全球 Tier1 洗牌不止于资产易主，管理权也在向「扭亏职业经理人」集中（对照 [[aptiv]] 第二曲线转型与 [[ice-supplier-divergence]] 的分化命题）
+
+## 2026-12-29 补充：马瑞利 Ch11 重组计划获法院确认——百亿级 Tier1 债务重组收官（盖世晚间）
+- **特拉华州破产法院 12/28 确认方案**：**97% 优先贷款债权赞成**，**消除超 40 亿欧债务**、获**超 13 亿欧新增流动性**
+- 重组后股权：**SVP 系基金约 58%**；前奥迪 CEO **Bram Schot 出任董事长**（与 11/6 预案一致）
+- 预计 **2027 年初走出程序**——从 2026-11 的「重组中换帅」走到「司法确认收官」
+- 判断：马瑞利是「破产重组—而非并购」整合形态的完整样本；对标中国三电/底盘 Tier1 的扩张节奏，欧洲百亿级 Tier1 正在债务出清后重新轻装竞标（[[china-tech-reverse-export]] 接收方语境）

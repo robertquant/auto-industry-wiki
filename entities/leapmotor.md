@@ -1,13 +1,19 @@
 ---
 title: 零跑汽车 (Leapmotor)
 created: 2026-06-30
-updated: 2026-12-21
+updated: 2026-12-29
 type: entity
 tags: [oem-cn, new-energy, overseas, vehicle]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, memory/2026-06-30.md, daily-news/2026-06-30-gasgoo-evening.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-27-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, raw/articles/2026-12-08-daily-digest.md]
 ---
 
 # 零跑汽车 (Leapmotor)
+
+## 2026-12-29 更新：2026全球交付破100万·新势力首个年销百万（盖世晚间）
+- **12/28官宣提前达成年度目标，2026全球交付破 100 万辆**——新势力首个年销百万
+- **2027 剑指 140 万辆**（+40%）
+- 用户结构：浙江14.3%/广东10.6%/江苏9.9%，主力为发达地区合资燃油车增换购家庭+部分BBA增购——**「低价冲下沉」旧标签不成立**，实际吃的是合资燃油车的存量转化（[[japanese-sales-china-2026]]语境）
+- 判断：百万年销后看 2027 年 140 万的执行——从「卷销量」转向「卷规模×利润×出海」三重爬坡（[[new-forces-landscape-2026]]）
 
 ## 2026-12-08 更新：B05 萨拉戈萨投产节点确认 + 11 月战报延续（晨报）
 - **B05 明年上半年萨拉戈萨投产**（B10 量产后同厂追加）——B 系欧洲产能矩阵成型（B10/B03/B05，[[stellantis]]、[[leapmotor-stellantis]]）
