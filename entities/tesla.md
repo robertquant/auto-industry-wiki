@@ -1,7 +1,7 @@
 ---
 title: 特斯拉 (Tesla)
 created: 2026-09-09
-updated: 2026-12-19
+updated: 2026-12-30
 type: entity
 tags: [oem-us, adas, ai, vehicle, trend]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-17-gasgoo-evening.md, raw/articles/2026-09-20-daily-digest.md, raw/articles/2026-09-22-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, raw/articles/2026-11-16-daily-digest.md, memory/2026-11-16.md, daily-news/2026-11-20-ai-daily.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
@@ -231,3 +231,7 @@ Cybercab投运后，MPCI（平均关键安全介入里程）成为行业关注�
 
 - **欧盟委员会专业委员会支持特斯拉驾驶辅助系统（TAD）推进欧盟型式批准**，下一步授权荷兰主管机构 RDW 完成程序——批准公布后特斯拉将启动推出；目前司机仍须对行车全程负责，距「欧盟全面适用」仍有程序性距离（[[tesla-tad-europe-2026]] 意大利首例后的欧盟层面推进）
 - 判断：欧盟层面背书 = 意大利样板（11/21 已录）向委员会级推广——TAD 欧洲准入从「小国试水」进入「委员会背书+成员国执行」通道（[[un-autonomous-driving-regulation-2026]]）
+
+## 2026-12-30 更新：中国促销延至 2027 年 1 月底（盖世晚间）
+- **特斯拉中国更新购车政策（12/30 生效）至 2027.1.31**：Model Y 尾款立减 4000 元、**Model 3 尾款立减 1 万元**，另有最高 8000 元车漆选装优惠及 **5 年 0 息弹性金融**（首付 3.99 万起）——组合优惠跨年延续，瞄准年末抢量（[[byd]] / [[xiaomi-auto]] 同期促销的年末价格战语境）
+- 判断：连续促销展期 = 特斯拉中国市场在无新鲜感产品周期下的**价格换量策略**延续（对照 12/3 上海 11 月交付转负）；年末红包战的参与者从国产自主扩展到降价合资，价格竞争烈度跨年升温

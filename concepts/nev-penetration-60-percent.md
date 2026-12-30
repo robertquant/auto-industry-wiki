@@ -1,10 +1,10 @@
 ---
 title: 新能源渗透率60%里程碑 (2026年)
 created: 2026-05-13
-updated: 2026-12-26
+updated: 2026-12-30
 type: concept
 tags: [nev, penetration, milestone, 2026, china, sales]
-sources: [daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-12-26-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-13.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md]
+sources: [daily-news/2026-12-30-gasgoo-evening.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-12-26-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-05-13.md, daily-news/2026-08-15-gasgoo-evening.md, daily-news/2026-08-17-gasgoo-evening.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-11-gasgoo-evening.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-18-gasgoo-evening.md]
 ---
 
 # 新能源渗透率60%里程碑 (2026年)
@@ -14,6 +14,11 @@ sources: [daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-12-26-daily
 - **11月中国乘用车纯电渗透率 52.4%**——纯电单一动力口径首次稳定破五成，超越整体新能源渗透率（约六成，[[nev-penetration-may-2026]]）的「增量放缓」语境，进入**成本约束下半场**：性价比成为核心考量（盖世研究院）
 - 配套指标：主驱电机扁线占比 **95.6%**、油冷近 **60%**、**SiC 渗透率超 30%**、**3 万转电机成行业新标杆**（[[powertrain-tech-routes-2027]]）——竞争维度从电驱总成转向整车运动能力
 - 判例：渗透率破五成 ≠ 技术翻篇，而是**成本方程重估**——部件红利见顶（扁线 95.6% 近饱和），系统级价值（运动学/能耗/体验）成为下一轮差异点（[[hybrid-efficiency-principle]]、[[ultra-fast-charging]]）
+
+## 2026-12-30 补充：11 月新能源零售渗透率 72.6%——首次站上 70%（盖世晚间）
+- **乘联会 11 月新能源零售渗透率 72.6%，首次突破 70%**（小幅超越此前约六成口径，[[nev-penetration-may-2026]]）——纯电占比 70.1%、狭义插混 21.6%、增程 8.3%，经济型 A0 级电动车成增量核心（[[entry-ev-profit-crisis]] 语境）
+- **2026 十大热销车仅 1 款燃油车（博越L）上榜**；中汽协口径 1-11 月新能源国内销量占比 59.2%、燃油车同比减少 500 多万辆
+- 判断：渗透率破七成 + 热销榜只剩 1 款燃油车 = 油电分化从「量变」到「结构性绝对主导」；配合 2027 国补新政燃油车全面退出（[[nev-subsidy-policy-2027]]），2027 冲 75% 的斜率已政策+市场双重确认
 
 ## 里程碑演进
 

@@ -1,10 +1,10 @@
 ---
 title: 阿维塔T09
 created: 2026-10-10
-updated: 2026-11-30
+updated: 2026-12-30
 type: entity
 tags: [vehicle, oem-cn, adas, ev-tech, export]
-sources: [raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [daily-news/2026-12-30-gasgoo-evening.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-30-daily-digest.md]
 ---
 
 # 阿维塔 T09
@@ -31,6 +31,11 @@ sources: [raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-11-30-daily
 
 - 首秀时点微妙：欧洲正成为中国智驾「安全冗余」叙事的输出试验场（尊界刹车风波之后，见 [[zunjie-brake-pedal-controversy]]）——T09 的 4 激光雷达堆料既是技术卖点也是事故应对的「合规冗余」叙事
 - 插混双电机/三电机布局：欧洲市场 PHEV 仍有窗口，但中欧混动出口协议（10/9，见 [[eu-hybrid-export-caps-2026]]）将压缩该窗口——本地化生产与否决定增量空间
+
+## 2026-12-30 更新：12/29 技术发布会——太行3.0×XMC 3.0 数字底盘全域直控（盖世晚间）
+- **12/29 重庆发布会，T09**携**太行架构 3.0**、**HUAWEI XMC 3.0**、昆仑 3.0 智能混动、华为乾崑 ADS 5 及宁德骁遥/第三代麒麟电池亮相并**开启盲订**
+- 核心是行业首发的底盘**「全域直控」**技术：将动力、制动、转向、悬架、车身、热管理**六大系统从分布式升级为中央统一决策、多系统协同执行**——底盘呈可感知、可预判、可进化的**数字底盘**形态（[[chassis-domain-control]]）
+- 判断：T09 全域直控 = 华为在智驾/座舱之外开辟的**第三条收费线「数字底盘」**整包（延续 12/28 AI日报判断）；XMC3.0 与太行3.0 双架构并发，把底盘从硬件域控升级为「软件定义的数字底盘」——阿维塔旗舰承接华为智驾+底盘整包的最大化样本（[[avatr]] / [[yinwang]] 引望 OpenChassis 语境）
 
 ## 关系网络
 - [[avatr]] - 所属品牌

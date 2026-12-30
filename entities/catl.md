@@ -1,7 +1,7 @@
 ---
 title: 宁德时代 (CATL)
 created: 2026-08-09
-updated: 2026-12-29
+updated: 2026-12-30
 type: entity
 tags: [battery, oem-cn, supply-chain, ev-tech]
 sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md, raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, daily-news/2026-08-09-gasgoo-evening.md, daily-news/2026-08-06-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-24-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-19-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, daily-news/2026-11-20-gasgoo-evening.md, daily-news/2026-11-21-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-05-daily-digest.md, daily-news/2026-12-05-gasgoo-evening.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md]
@@ -255,6 +255,7 @@ sources: [raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-
 ## 2026-12-26 补充：×蔚来深化合作——大圆柱电芯联合开发（晚报）
 
 - **蔚来×宁德全面深化战略合作签约（12/22）**：在整车研发制造基础上，**重点围绕大圆柱电芯联合开发**——宁德从「方壳/巧克力换电站主」向大圆柱路线延伸，蔚来换电体系再获电芯端深度绑定（[[nio]]）
+- **12/29 官宣落地**：双方全面深化战略合作，覆盖产品联合开发、验证、导入及量产供货，在**电芯设计、热管理、BMS及系统集成**维度全面协同——宁德在方形/圆柱双线维持客户绑定，设计阶段即介入提高切换成本；蔚来换电体系之外开辟新电池规格。官宣提振宁德 A 股 12/30 午后走势（[[nio]] / [[gotion]] 圆柱路线对照）
 - 垂直整合信号：蔚来传出与**光谷洽谈新能源零部件制造基地**——换电网络之外向上游电芯/零部件延伸（[[nev-battery-swap]]、[[battery-white-box]] 语境）
 - 对照：大圆柱 vs 方壳产能路线分歧持续（[[powertrain-tech-routes-2027]] 云山 2030 大圆柱 834GWh 预测，[[global-battery-market-2026]]）；宁德此时入局大圆柱=在路线之争中同时押注换电标准与电芯标准双线（[[battery-swap-vs-ultra-fast-charging]]）
 

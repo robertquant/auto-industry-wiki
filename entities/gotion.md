@@ -1,10 +1,10 @@
 ---
 title: 国轩高科 (Gotion)
 created: 2026-10-01
-updated: 2026-12-14
+updated: 2026-12-30
 type: entity
 tags: [battery, tier1, export]
-sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
+sources: [raw/articles/2026-12-30-daily-digest.md, daily-news/2026-12-30-gasgoo-evening.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md]
 ---
 
 # 国轩高科 (Gotion)
@@ -45,3 +45,7 @@ sources: [raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-29-daily
 - **国轩 62.81 亿元增资扩产 20GWh 动力电池**（东方资产/信达领衔）——出海收缩（12/9 密歇根终止已录）的同时国内产能加码
 - **2026 前三季净利 1.002 亿元超上年全年**；业绩承诺 2027-2032 每年不低于 1.025 亿元——盈利体量与承诺对赌并存，扩产靠资本输血（对照 [[catl]] 净利率口径）
 - 判断：国轩路线 = 「欧洲产能换准入（瓦伦西亚）+ 国内扩产保份额」双轨；60 亿+ 增资显示债权资本方看好大众系绑定逻辑（[[volkswagen]]），但净利 1 亿元量级对应 20GWh 扩产，产能消化依赖大众体系订单
+
+## 2026-12-30 更新：向零跑交付第 1 亿颗电芯 + 三年 100GWh 战略协议（盖世晚间）
+- **12/29 国轩于南京基地向零跑交付第 1 亿颗动力电芯**，同步签署**三年 100GWh 动力电池战略合作协议**——国轩自 2021 年起配套零跑，从单车型做到全价格带覆盖（C16/C11/C10/B10/B01/Lafa5/A10/T03），是零跑供货体系**配套车型最多的一家**（[[leapmotor]] 百万年销的产品线广度支撑）
+- 判断：国轩路线 = LFP 基本盘 + 半固态储备 + 海外产能**三线并行**；1 亿颗电芯/100GWh 协议把零跑从「订单客户」升级为「战略绑定」，在大众系（[[volkswagen]]）之外建立第二增长极——低毛利走量客户补量、但不能替代大众系利润深度

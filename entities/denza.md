@@ -1,7 +1,7 @@
 ---
 title: 腾势（Denza）
 created: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-30
 type: entity
 tags: [oem-cn, vehicle, export, strategy]
 sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-12-27-daily-digest.md]
@@ -48,4 +48,5 @@ sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily
 ## 2026-12-27 更新：腾势 Z 12/29 深圳上市——标配天神之眼 5.0（AI日报）
 
 - **腾势 Z 定档 12/29 深圳上市**，**标配天神之眼 5.0（强化学习端到端）**——纽北纪录（12/21 已录）后的市场落地节点，强化学习端到端成为天神之眼 5.0 技术标签（[[vla-model]] / [[ai-co-driving]] 语境）
+- **12/29 上市价落地**：COUPE 硬顶 / SPIDER 敞篷 / RACING 赛道三版，售价 **53.99万 / 60.99万 / 100.99万元**，基于中国首个原生超跑平台、3万转三电机四驱、最大 **1604 马力**，RACING 版零百 1.96 秒、最高 350km/h；纽北 **6分50秒964** 量产电车圈速第一、领先保时捷电动车型近 5 秒、国内五大赛道同步第一——性能图腾（纽北）从纪录走到商品化定价，挤入百万级超跑区间（[[fangchengbao-ti9]] 双子星扩展）
 - 判断：腾势 Z = 比亚迪「性能图腾（纽北）→ 技术旗舰（强化学习端到端）→ 走量」闭环的首款量产承载，强化学习端到端在旗舰上首个落地（对照 [[dongfeng]] 甲方 2027 一段式端到端+强化学习定调）——比亚迪智驾从「规则/学习端到端」向「强化学习端到端」迭代
