@@ -1,13 +1,15 @@
 ---
 title: 长安天枢领航
 created: 2026-06-13
-updated: 2026-11-30
+updated: 2026-12-31
 type: concept
 tags: [changan, adas, vla, l3]
-sources: [memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-11-30-daily-digest.md]
+sources: [memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-31-auto-ai-daily.md]
 ---
 
-# 长安天枢领航
+# 长安天枢
+
+> 概述：长安汽车的 AI 双线——「天枢领航」智驾系统（Pro/Max/Ultra）与「天枢」大模型（国家备案），2026 年末从智驾系统向整车中央大脑 AI 底座扩展（[[changan]]）
 
 ## 概述
 长安汽车2026年发布的智能驾驶系统，分为Pro/Max/Ultra三个版本，Ultra版首次量产搭载VLM视觉语言大模型。
@@ -88,3 +90,9 @@ sources: [memory/2026-06-13.md, memory/2026-06-15.md, raw/articles/2026-11-30-da
 ## 2026-11-30 补充：数据闭环体量首披露（AI日报）
 - **数据闭环具体体量**：半年 12 万条用户反馈、月 350 万条道路数据（11/28 已录）、2500 万段驾驶样本——央企首个一段式端到端的数据底座首次量化
 - 判断：数据体量与头部（[[nio]] NWM 3.0 数据量 7 倍、[[xiaopeng]] RSI）仍有代差——天枢「追平而非领先」，差异化看实测接管率（[[data-loop]]、[[training-loop]]）
+
+## 2026-12-31 更新：天枢大模型获国家备案——座舱主动服务转向（年度收官，AI日报）
+- **天枢大模型获国家备案**（谭瑞牵头）——与 11/28 天枢领航 Ultra 2.0 智驾系统（[[changan]]）并列：长安 AI 双线（智驾 Ultra + 大模型底座）
+- **整车中央大脑多智能体端云协同架构**——从单一智驾 VLM 向整车级多智能体底座演进（[[in-cabin-ai-agent]]）
+- **「超级小安」广州车展升级版：有效交互次数提升一倍**；座舱转向主动服务，面临误触发 / 拒识难题（[[cockpit-ai-evolution]]）
+- 判断：国家备案 = AI 底座合规通行证，长安与吉利（[[geely]] 智能体事业群）同步把 AI 从「成本项」升为「组织/产品变量」——AI 定义汽车从口号进央国企组织架构的最新样本（[[physical-ai]]）

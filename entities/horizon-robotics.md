@@ -1,7 +1,7 @@
 ---
 title: 地平线 (Horizon Robotics)
 created: 2026-09-09
-updated: 2026-12-26
+updated: 2026-12-31
 type: entity
 tags: [chip, adas, ai, tier1]
 sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/2026-08-18.md, raw/articles/2026-09-26-daily-digest.md, memory/2026-09-29.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-12-01-daily-digest.md, raw/articles/2026-12-18-daily-digest.md, daily-news/2026-12-18-gasgoo-evening.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md, raw/articles/2026-12-22-daily-digest.md, raw/articles/2026-12-26-daily-digest.md, daily-news/2026-12-26-gasgoo-evening.md]
@@ -159,6 +159,14 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, memory/
 - **放量确认**：车规芯片累计出货破 **1700 万套**、**2026 交付超 500 万颗**、10 月中国乘用车智驾域控装机份额 **26.3%**（对照 12/20 已录 500 万颗口径，今日给出赛季总量）
 - **余凯观点**：智驾竞争**尚未转向价格战**，「更大算力、更大参数模型的 Scaling Law 才刚开启」——与 12/23 征程7P 物理 AI 叙事互相印证（[[auto-chip-competitive-landscape]]）
 - 判断：1700 万套+26.3% 把地平线从「征程走量」推向「中国智驾域控事实第二极」；2027 征程7P 量产爬坡仍是对英伟达反超的关键变量（[[nvidia]]、[[city-noa-penetration]]）
+
+## 2026-12-31 更新：**登顶中国高阶智驾芯片榜**——单月首超英伟达（年度收官，AI日报）
+
+- **NE时代 11 月榜单：单月 28.2 万颗 / 29.65%，首超英伟达 17.9 万颗 / 18.8%**——国产智驾芯片登顶里程碑（12/26 已录 10 月口径 26.3% vs 30.5% 仍落后，一个月内完成反超）
+- 环比：+31.3% vs 英伟达 -28%；1-11 月征程从 7 万→28.2 万颗，连续 10 个月正增长
+- 走量引擎：比亚迪天神之眼 C / 吉利千里浩瀚 H5 全系标配 **征程 6M**（对照征程 6P 旗舰 12/22 已录 1100 万套——旗舰 6P 打高端、走量 6M 下放主流双弹道）
+- 累计：征程 1700 万套 / 40 品牌 / 近 500 款 / 1000 万车主（12/26 已录 1700 万套，今日补 40 品牌/500 款/1000 万车主端口径）
+- 判断：**「量产普惠的反噬」**——征程 6M 靠全系标配把英伟达从高端挤出主流智驾，兑现 12/23 已录「2027 反超关键变量」（[[auto-chip-competitive-landscape]]、[[nvidia]]）；「座次改写」比「份额渐进」更快，靠的不是旗舰秀肌肉而是板走量渗透
 
 ## 2026-12-23 补充：L4 征程7P 正式发布——国内首款物理 AI 架构智驾芯片（AI日报）
 

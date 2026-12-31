@@ -1,10 +1,10 @@
 ---
 title: 吉利汽车 (Geely Auto)
 created: 2026-08-19
-updated: 2026-12-19
+updated: 2026-12-31
 type: entity
 tags: [oem-cn, strategy, sales]
-sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md]
+sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-08-19-gasgoo-evening.md, memory/2026-09-09.md, daily-news/2026-09-13-gasgoo-evening.md, daily-news/2026-09-16-gasgoo-evening.md, raw/articles/2026-09-19-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-12-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-06-daily-digest.md, daily-news/2026-11-06-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-15-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-20-daily-digest.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, daily-news/2026-12-13-gasgoo-evening.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-31-auto-ai-daily.md]
 ---
 
 # 吉利汽车 (Geely Auto)
@@ -339,6 +339,14 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-01-daily
 - **借雷诺渠道三国分销细则**（12/10-11 协议，待反垄断审批）：巴西分销领克/极氪、韩国分销吉利、阿根廷分销吉利新能源——12/12 已录「新增三国分销」落细（[[renault]]）
 - **银河 E5 登陆加拿大**——北美渗透继续推进（12/12 已录加拿大首款车型）
 - 判断：雷诺渠道 = 吉利在南美/韩国的「零自建」网络——出口首破百万（12/2 已录）后的渠道体系竞争（[[chinese-oem-export]]）：轻资产网络模式（三大出海模式已录）的教科书执行
+
+## 2026-12-31 更新：三大产业军团重组——AI 从口号进组织架构（年度收官，AI日报）
+
+- **能源 / 电子 / 智能体三大产业军团按事业群级重组**，1+3+N AI 科技生态——把 AI 从业务线升级为组织架构变量（[[physical-ai]]、[[ai-in-automotive-rd]]）
+- **超级 Eva 承载汽车 + 具身机器人**（[[geely-super-eva]]）——「汽车 + 机器人」双载体 AI 底座
+- 淦家阅「AI 定义汽车」，2027 使命升级
+- **星睿算力 2.0 达 23.5 EFLOPS，中国车企第一**（对照 [[xiaopeng]]/[[lio]] AI 工厂，[[auto-ai-cloud-market]] 语境）
+- 判断：吉利与长安（[[changan]] 天枢备案）、蔚来（[[nio]]）同步重组的 2026 年末 AI 组织化样本——AI 定义汽车从营销口号进入事业部级资源配置，2027 的军备竞赛从「卷芯片」转向「卷架构 + 算力基座」
 
 ## 2026-12-19 补充：星愿两年破百万 + 大盘口径（晨报）
 

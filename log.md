@@ -2314,3 +2314,24 @@
 - 完整性校验：comm 输出为空 ✅（453 文件 = 453 注册，0 缺失）
 - 今日新增 wikilink 自查：nev-subsidy-policy-2027 出站链全部指向存在页面 ✅（nev-penetration-60-percent/automotive-standard-system-15th-fyp/fangchengbao-ti9/entry-ev-profit-crisis）
 - 遗留（需跟进）：腾势Z COUPE/SPIDER实际订单与交付、天神之眼C OTA推送节奏、宁德×蔚来大圆柱量产车型与时间表、L2强制国标实施细则对低配车型影响、国轩100GWh协议执行（零跑销量 vs 产能消化）
+
+## 2026-12-31 — 每日 Wiki 知识库整理（cron）
+
+**输入**：memory/2026-12-31.md（15:00 汽车AI日报为唯一成功稿件；07:00晨报/20:00盖世晚报均被模型API 406击穿，无产物）
+
+**保存原始素材**：
+- 新增 `raw/articles/2026-12-31-auto-ai-daily.md`（年度收官汽车AI日报综述全文）
+
+**更新页面（5 个，无新增）**：
+- `entities/horizon-robotics.md`：NE时代 11 月榜单——单月 28.2 万颗/29.65% **首超英伟达** 17.9 万颗/18.8%（登顶里程碑；征服6M 全系标配走量）
+- `concepts/auto-chip-competitive-landscape.md`：月度登顶坐实，国产替换从「份额渐进」升级「月度登顶」
+- `entities/yuanrong-qixing.md`：年末裁员风波（N+1 年终奖不发）+以物理AI基座为核心重组（Superfluid Lab+纯视觉预训练线，阮翀统管）
+- `entities/qingzhou.md`：两副总裁离职、部分小组裁员 30-35%（车企自研挤压第三梯队）
+- `concepts/changan-tianshu.md`：天枢大模型获国家备案（整车中央大脑多智能体端云协同+超级小安交互翻倍）
+- `entities/geely.md`：三大产业军团重组（能源/电子/智能体事业群+1+3+N AI生态+超级Eva承载汽车与具身机器人+星睿算力2.0 23.5EFLOPS中国车企第一）
+
+**导航更新**：
+- index.md Last updated 2026-12-30→**2026-12-31**；Total pages 453（无新增，维持 453）；更新 5 个相关页条目摘要
+- 完整性校验：comm 输出为空 ✅（453 文件 = 453 注册，0 缺失）
+
+**遗留跟进**：元戎/轻舟裁员后续 L4 转型进展、吉利三大军团 2027 使命落地细节、地平线 12 月能否延续登顶（英伟达 2027 反攻）、长安天枢备案后的座舱主动服务实际落地

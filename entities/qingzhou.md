@@ -1,10 +1,10 @@
 ---
 title: 轻舟智航
 created: 2026-06-23
-updated: 2026-12-16
+updated: 2026-12-31
 type: entity
 tags: [智驾, adas, 中国, noa]
-sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-06-23.md]
+sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-06-23.md, raw/articles/2026-12-31-auto-ai-daily.md]
 ---
 
 # 轻舟智航 (Qingzhou)
@@ -16,6 +16,11 @@ sources: [raw/articles/2026-10-01-daily-digest.md, memory/2026-06-23.md]
 ### 市场份额
 - **NOA市场份额：30.1%**（2026年Q1）
 - **累计搭载量：突破100万台**（2026年6月）
+
+## 2026-12-31 更新：年末组织调整——两副总裁离职、部分小组裁员 30-35%（年度收官，AI日报）
+
+- **两副总裁离职，部分小组裁员 30-35%**——单征程 6M 城市 NOA（10/20 已录）低价走量虽放量，但利润承压下的组织收缩
+- 判断：轻舟与元戎（[[yuanrong-qixing]]）年末同步裁员 = 车企自研挤压下第三方智驾方案商「第三梯队山雨」的行业级信号（[[adas-self-develop]]）；单征程 6M 走量（[[horizon-robotics]]）与裁员并存——「以价换量 → 量价齐缩」的转型阵痛
 
 ## 2026-10-20 更新：城市NOA打入10-20万价格带——单征程6M方案量产首发
 

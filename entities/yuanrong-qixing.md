@@ -1,10 +1,10 @@
 ---
 title: 元戎启行 (DeepRoute.ai)
 created: 2026-08-18
-updated: 2026-12-21
+updated: 2026-12-31
 type: entity
 tags: [tier1, adas, ai, chip]
-sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-18.md]
+sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-18.md, raw/articles/2026-12-31-auto-ai-daily.md]
 ---
 
 # 元戎启行 (DeepRoute.ai)
@@ -70,6 +70,12 @@ sources: [raw/articles/2026-09-28-daily-digest.md, memory/2026-08-18.md]
 - 探索「端到端量产车跑 Robotaxi」——把智驾量产能力与 L4 运营场景打通
 - 相关：[[qualcomm-auto]]、[[weRide]]、[[pony-ai]]
 
+
+## 2026-12-31 更新：年末组织调整——裁员风波 + 以物理 AI 基座为核心的研发架构升级（年度收官，AI日报）
+
+- **裁员风波**：N+1 年终奖不发（公司否认 30% 比例裁员的说法）——第三方供应商阵痛的具象化（[[auto-chip-competitive-landscape]]）
+- **研发架构升级**：以**物理 AI 基座为核心**，合并 Superfluid Lab + 纯视觉预训练线，由**阮翀**统管——从「高通平台 VLA 量产」向「物理 AI + 纯视觉预训练」的技术主线收敛
+- 判断：车企自研（[[byd-xuanji-a3]]/[[geely]] 千里浩瀚）挤压下，第三方 L2 纯视觉方案商被迫转向 L4 / 物理 AI 新战场，传统 L2 市场收缩是行业级趋势（[[vision-pure-adas-2026]]）；与轻舟智航（[[qingzhou]]）年末同步裁员形成共振——「第三梯队山雨」样本
 
 ## 2026-12-21 更新：AIVA ME7 智驾供应商——客户端多元化拐点（AI日报）
 
