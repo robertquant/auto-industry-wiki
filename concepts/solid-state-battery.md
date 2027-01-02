@@ -1,11 +1,18 @@
 ---
 title: 固态电池技术路线
 created: 2026-05-03
-updated: 2026-12-16
+updated: 2027-01-02
 type: concept
 tags: [battery, solid-state, catl, byd, technology, eve-energy, supply-chain]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, memory/2026-05-03.md, memory/2026-05-06.md, daily-news/2026-05-13-gasgoo-evening.md, memory/2026-05-24.md, memory/2026-06-11.md, raw/articles/2026-09-19-daily-digest.md, memory/2026-09-29.md, daily-news/2026-09-29-gasgoo-evening.md, raw/articles/2026-10-22-daily-digest.md, daily-news/2026-10-26-gasgoo-evening.md, raw/articles/2026-10-31-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-11-21-daily-digest.md, raw/articles/2026-11-25-daily-digest.md]
 ---
+## 2027-01-02 更新：2027 量产元年定调 + 融资/产能双提速（盖世晚报，1/1日报）
+
+- **多家车企与电池厂把 2027 定成全固态量产竞争关键节点**，上游设备厂商先行“暗战”；主流判断**硫化物路线进展快、氧化物/聚合物各有短板**，真正装车放量取决于**良率与成本曲线能否满足车规要求**——部分是实打实产业竞争，部分是抢概念卡位 PR（[[battery-fifteen-five-plan]]）
+- **卫蓝新能源完成 Pre-IPO 融资约 20 亿元**（12/25，注册资本增至 4.52 亿元），重点投向研发与产线建设
+- **清陶固态电池西南基地二期 2027 年 1 月投产**，扩大固态电芯产能供给（[[guangwan-jiyan]]/[[tailan-xinnengyuan]] 产线对照）
+- 判断：2027 = 全固态「量产元年」口径坐实，上游设备/材料与头部电池厂绑定节奏加快，供应链雏形成型（[[solid-state-battery]]）
+
 ## 2026-12-15 补充：中科源本——国内首条车载硫化物全固态产线投产（晚报）
 
 - **中科源本国内首条车载硫化物全固态产线投产**——硫化物路线（[[solid-state-battery]] 三大路线之一：硫化物/氧化物/聚合物）首次有产线级落地；行业口径 **2027 固态装机或达 2.3GWh**

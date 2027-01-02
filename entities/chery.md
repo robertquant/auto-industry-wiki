@@ -1,10 +1,20 @@
 ---
 title: 奇瑞汽车 (Chery)
 created: 2026-09-09
-updated: 2026-12-20
+updated: 2027-01-02
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026\-11\-12\-daily\-digest\.md, raw/articles/2026-09-28-daily-digest.md, memory/2026-09-09.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-10-07-daily-digest.md, raw/articles/2026-10-10-daily-digest.md, raw/articles/2026-10-17-daily-digest.md, raw/articles/2026-10-18-daily-digest.md, raw/articles/2026-10-22-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-10-25-gasgoo-evening.md, raw/articles/2026-10-26-daily-digest.md, raw/articles/2026-10-30-daily-digest.md, raw/articles/2026-10-31-daily-digest.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md, memory/2026-11-07.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-15-daily-digest.md, raw/articles/2026-12-19-daily-digest.md, raw/articles/2026-12-20-daily-digest.md, daily-news/2026-12-20-gasgoo-evening.md]
 ---
+## 2027-01-02 更新：414 批上新 + 越南 iCAUR 双线（盖世晚报）
+
+**① 猎鹰 700 + 激光雷达首次下放混动/燃油平台（工信部 414 批）**
+- **艾瑞泽9**（车长 5 米/轴距 2900mm，C 级轿车）：同步申报 1.6T/2.0T 燃油与 1.5T HEV 混动（申报油耗 5.35L/100km），**可选装顶置激光雷达**；换代**瑞虎8 PLUS 直接搭载猎鹰 700 智驾系统，支持高速+城市领航**——无需外充电的 HEV 也能上城市 NOA（[[lidar-penetration]]/[[city-noa]]）
+- 判断：20 万级 C 级车选装高阶智驾两年前难以想象，**油电用户被智驾平权重新定价**——对纯电车型构成隐性挤压；HEV+城市 NOA 是奇瑞「不充电也能智驾」的差异化切入点
+
+**② iCAUR 越南发布 V23/V27**
+- 奇瑞新能源品牌 iCAUR 越南发布 V23/V27 两款 SUV（86.9 万–136.9 万越南盾），**2027 年 1 月交付**，由 GEL-O&J 贸易体系运营——中国车企对越南从整车出口走向品牌本地化运营（[[chinese-oem-export]]/[[chery-export-dependency]]）
+- 判断：东南亚拼的是渠道速度，品牌本地化运营是出口量见顶后的第二曲线
+
 ## 2026-12-08 更新：前 11 月 277.9 万——完成率 86.8% 自主第一（晨报）
 - **前 11 月 277.9 万辆**、年度目标完成率 **86.8%**（自主头部最高，[[2026-11-china-sales-battle]]）；11 月出口 18.36 万居中国品牌第一（[[china-export-leaders-2026]]）
 - 对照：长城 65.4%（12 月缺口 62 万达标无望，[[great-wall]]）——出口引擎 vs 国内守盘的年终分化

@@ -1,7 +1,7 @@
 ---
 title: 腾势（Denza）
 created: 2026-11-17
-updated: 2026-12-30
+updated: 2027-01-02
 type: entity
 tags: [oem-cn, vehicle, export, strategy]
 sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily-digest.md, daily-news/2026-11-20-gasgoo-evening.md, raw/articles/2026-12-27-daily-digest.md]
@@ -40,6 +40,12 @@ sources: [raw/articles/2026-11-17-daily-digest.md, raw/articles/2026-11-13-daily
 
 - **腾势 Z9GT 澳洲开启预定**：115,990 澳元（约 50.2 万人民币），仅推三电机四驱 Performance 版（三电机独立驱动 + 后轮独立转向 + 超千匹马力），预计 2027 年 2 月首批交付
 - 判断：Z9 GT 出海澳洲 = 比亚迪高端产品加速打入右舵发达国家市场（对照 [[lantu]] 梦想家9右舵香港 12/16 已录）——腾势承担比亚迪体系「海外高端定价」测试职能（[[chinese-oem-export]] 高端线出海语境）
+## 2027-01-02 更新：入印高端——D9/Z9GT 整车进口切入（盖世晚报，1/1日报）
+
+- **比亚迪印度纯电乘用车累计交付破 2 万辆**；**腾势 11 月在孟买发布**，**D9（约 64 万人民币）与 Z9GT（约 111 万人民币）以全进口模式入印，定价达国内三倍**（[[denza]]）
+- Z9GT 搭载刀片电池 + 三电机四驱，**1156 马力、零百 2.7 秒**（[[byd]]/[[fangchengbao-ti9]] 三电机族谱）
+- 判断：规避印度 49% 外资持股限制的**轻资产打法**——高端整车进口试水，而非印度本地建厂重投入（对照 [[india-auto-market]]/[[japanese-india-strategy]]）；腾势全球化同步推进欧洲、东南亚、澳洲、拉美（[[chinese-oem-export]] 高端线语境）
+
 ## 2026-12-21 补充：腾势 Z 纽北纪录——量产电车新标杆（晚报）
 
 - **腾势 Z 纽北圈速 6 分 50 秒 964，创量产电车纪录**（晚报口径）——比亚迪技术旗舰的纽北验证（对照 [[xiaomi-auto]] SU7 Ultra 纽北赛道套件 11/26 已录、[[mercedes-benz]] 纽北性能谱系）

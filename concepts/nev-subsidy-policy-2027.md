@@ -1,13 +1,18 @@
 ---
 title: 2027年新能源汽车补贴政策（国补新政）
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-02
 type: concept
 tags: [policy, trend, sales, pricing]
-sources: [daily-news/2026-12-30-gasgoo-evening.md]
+sources: [daily-news/2026-12-30-gasgoo-evening.md, raw/articles/2027-01-02-daily-digest.md]
 ---
 
 # 2027年汽车补贴新政（发改委/财政部 12/29印发）
+
+## 2027-01-02 更新：湖北率先落地——以旧换新最高补 2 万（盖世晚报）
+
+- **湖北自 2027/1/1 起实施 2027 年以旧换新**，覆盖报废更新与置换更新，**购新能源乘用车最高补贴 2 万元**——全国首个落地省份（[[provincial-nev-policy-race-2026]] 语境）
+- 中央「两新」口径收窄至新能源后（下段已录），**地方资金能否补上燃油车主置换缺口是 Q1 车市关键变量**——湖北样板决定其他省份跟进节奏（[[2026-11-market-weak-start]]）
 
 ## 核心变化（2026-12-29 发改委、财政部《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》）
 

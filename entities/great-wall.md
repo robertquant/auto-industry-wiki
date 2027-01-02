@@ -1,7 +1,7 @@
 ---
 title: 长城汽车 (Great Wall Motor)
 created: 2026-10-03
-updated: 2026-12-15
+updated: 2027-01-02
 type: entity
 tags: [oem-cn, export, sales, ev-tech]
 sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily-digest.md, raw/articles/2026-09-23-daily-digest.md, raw/articles/2026-09-26-daily-digest.md, raw/articles/2026-09-28-daily-digest.md, raw/articles/2026-09-29-daily-digest.md, raw/articles/2026-10-25-daily-digest.md, daily-news/2026-11-10-gasgoo-evening.md, raw/articles/2026-11-30-daily-digest.md, raw/articles/2026-12-06-daily-digest.md, raw/articles/2026-12-08-daily-digest.md, raw/articles/2026-12-13-daily-digest.md, raw/articles/2026-12-15-daily-digest.md]
@@ -116,6 +116,12 @@ sources: [raw/articles/2026-11-24-daily-digest.md, raw/articles/2026-10-03-daily
 - 补贴背景：**俄罗斯报废税本地化返还**；2026 前三季归母净利仅 38.26 亿元、**行业平均利润率仅 3.3%**（9 月单月 1.4%）——补贴规模约等于全年净利，反映行业主业盈利极度承压
 - 前 11 月累计售 117.68 万辆（12/8 已录完成率 65.4% 垫底语境）
 - 判断：41.74 亿 ≈ 净利的 42.3% = 长城「产业盈利靠补贴、海外利润输血国内」的结构曝光——补贴一撤，高端化（魏牌/坦克失速，12/2 已录）的财务地基即弱化（[[chinese-oem-export]]、[[new-forces-landscape-2026]]）
+
+## 2027-01-02 更新：坦克第 100 万台下线——硬派越野市占 63.5%（盖世晚报，1/1日报）
+
+- **坦克品牌第 100 万台量产车（坦克700）下线**：国产越野车型市占率从 2020 年 27% 升至 2026 前三季 **83%**，**坦克在 20 万以上豪华硬派赛道市占率 63.5%**；2026 前七个月新能源车型占品牌销量六成以上，**全系单车毛利率稳定在 21%**（[[great-wall]]）
+- 下一步：普及 **Hi4-Z 超 200km 纯电续航 + Coffee Pilot 4 高阶智驾**，补电动化体验短板（[[powertrain-tech-routes-2027]]）
+- 判断：坦克是长城内销失速（魏牌 12/2 已录）中的结构性亮点——**豪华硬派 + 高毛利**单一品类深耕的样本，但与魏牌的高端化短板同源（智驾/电动化体验，[[lidar-penetration]] 语境）
 
 ## 2026-12-15 补充：海外累计突破 60 万台（晚报）
 

@@ -1,7 +1,7 @@
 ---
 title: 英飞凌 (Infineon)
 created: 2026-10-21
-updated: 2026-11-11
+updated: 2027-01-02
 type: entity
 tags: [chip, tier1, supply-chain, oem-eu]
 sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-21-daily-digest.md, concepts/risc-v-automotive.md, concepts/power-module-market-2026.md, daily-news/2026-10-25-gasgoo-evening.md, daily-news/2026-11-06-gasgoo-evening.md, daily-news/2026-11-07-gasgoo-evening.md]
@@ -10,6 +10,12 @@ sources: [raw/articles/2026-11-11-daily-digest.md, raw/articles/2026-10-21-daily
 # 英飞凌 (Infineon)
 
 德国车规半导体龙头，全球汽车 MCU（AURIX 系列）与功率半导体（IGBT/SiC）核心供应商。中国功率模块市场与中车时代并列第二（各10.3%，2026年1-7月，见 [[power-module-market-2026]]）；下一代汽车 MCU 采用 RISC-V 架构（见 [[risc-v-automotive]]）。
+
+## 2027-01-02 更新：RISC-V 车规 MCU 平台发布——联合推进量产落地（盖世晚报，1/1日报）
+
+- **英飞凌 × 车百会研究院联合发布首款基于 RISC-V 架构的车规级 MCU 平台**，同步成立行业协同社群；奇瑞、零跑、吉利、小米等整车厂及联合电子、立讯精密、东软睿驰等 Tier1 悉数到场（[[risc-v-automotive]]）
+- **讨论焦点已从技术可行性转向量产落地**——谁能率先装车、排期如何，是国产芯片替代关键一役
+- 判断：英飞凌把 RISC-V 车规 MCU 做成「行业协同平台」而非单点产品——借开源指令集生态巩固其在车规 MCU 的既有份额（[[auto-chip-competitive-landscape]]/[[infineon]]）
 
 ## 2026-10-21 更新：×大众 CARIAD/VCTC 合肥创新应用中心挂牌
 

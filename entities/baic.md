@@ -1,7 +1,7 @@
 ---
 title: 北汽集团 (BAIC)
 created: 2026-10-23
-updated: 2026-12-14
+updated: 2027-01-02
 type: entity
 tags: [oem-cn, sales, strategy, policy]
 sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entities/baic-xingtan-5x.md, concepts/l3-mass-production-2026.md, raw/articles/2026-11-05-daily-digest.md, daily-news/2026-11-05-gasgoo-evening.md, raw/articles/2026-11-14-daily-digest.md, daily-news/2026-11-14-gasgoo-evening.md, raw/articles/2026-11-16-daily-digest.md, daily-news/2026-11-16-gasgoo-evening.md]
@@ -11,6 +11,13 @@ sources: [daily-news/2026-10-23-gasgoo-evening.md, memory/2026-10-23.md, entitie
 
 ## 概述
 北京市属汽车集团，旗下拥有北京奔驰（合资）、北京现代（合资）、极狐、北京汽车等板块。2026 年自主板块进入放量期：1-9 月自主销量破 80 万辆、新能源 +43.2%；极狐为首批 L3 准入车企之一，并承接华为智选车合作（享界，见 [[xiangjie]]）。
+
+## 2027-01-02 更新：2027 新年致辞——物理 AI 加码 + 300 万辆目标（盖世晚报）
+
+- **2026 年北汽自主新能源销量 +35%、占自主比重升至 41%**；福田新能源 +43%（[[foton]]）
+- **2027 年为「三年跃升行动」收官年，目标整车 300 万辆**（2025 基数 175.2 万）——五年从 175 冲 300 万辆、自主从 107 冲 200 万，激进赌注
+- 张建勇明确新一年加码**全固态电池、具身智能、先进芯片、端侧大模型**；**北汽元启挂牌增资（拟募不超 8 亿元）**，并与**千里科技签署物理 AI 战略合作**（[[physical-ai]]/[[qianli-tech]]）
+- 判断：北汽把宝押在**新一代智能体座舱车型**上，物理 AI 从概念（12/31 表态）落进组织与资本动作；300 万辆目标执行力待验证，智能化是唯一变量（对照 [[baic]] 既有 L3/换电/智驾合资三线）
 
 ## 2026-10 关键动态
 - **1-9 月自主销量破 80 万辆，新能源同比 +43.2%**；董事长张建勇以「三智」（智能座舱/智驾/智造）阵地仗破局差异化竞争，极狐海外出口创新高
